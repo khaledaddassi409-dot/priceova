@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priceova | برايسوفا — أفضل العروض والكوبونات للعرب بالخارج</title>
+  <meta
+    name="description"
+    content="برايسوفا (Priceova) منصتك العربية الموثوقة لاكتشاف أقوى العروض والخصومات وكوبونات التوفير الحقيقية في الخليج وأوروبا وأمريكا مع مقارنة أسعار المنافسين."
+  />
+  <meta
+    name="keywords"
+    content="برايسوفا, Priceova, كوبونات خصم, عروض الخليج, عروض أوروبا, عروض أمريكا, خصومات أمازون, كوبونات نون, تسوق أونلاين"
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#059669" />
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:site_name" content="Priceova | برايسوفا" />
+  <meta property="og:title" content="Priceova | برايسوفا — أفضل العروض والكوبونات للعرب بالخارج" />
+  <meta
+    property="og:description"
+    content="وفّر بذكاء مع صفقات محدثة يومياً ومقارنة أسعار شفافة من أشهر المتاجر العالمية والعربية في الخليج وأوروبا وأمريكا."
+  />
+  <meta
+    property="og:image"
+    content="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1200&q=80"
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Priceova | برايسوفا — أفضل العروض والكوبونات" />
+  <meta
+    name="twitter:description"
+    content="أقوى الكوبونات والخصومات الموثوقة للجمهور العربي في الخليج وأوروبا وأمريكا."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- الشريط العلوي (Navbar) -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="Priceova الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#brandGrad)" />
+            <path
+              d="M11 24V12H18.5C21.5 12 23.5 13.7 23.5 16.4C23.5 19.1 21.5 20.8 18.5 20.8H14.5V24H11ZM14.5 17.8H18.1C19.4 17.8 20.1 17.3 20.1 16.4C20.1 15.5 19.4 15 18.1 15H14.5V17.8Z"
+              fill="white"
+            />
+            <circle cx="25.5" cy="23.5" r="3" fill="#FBBF24" />
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#059669" />
+                <stop offset="1" stop-color="#0F766E" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Priceova</span>
+          <span class="brand-sub">برايسوفا للعروض</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#hot-deals">صفقات اليوم</a>
+        <a href="#latest-deals">أحدث العروض</a>
+        <a href="#newsletter-section">تواصل واشتراك</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="region-control">
+          <label for="regionSelect" class="sr-only">اختر الدولة أو المنطقة</label>
+          <span class="region-icon" aria-hidden="true">🌍</span>
+          <select id="regionSelect" class="region-select" aria-label="اختر الدولة أو المنطقة">
+            <option value="all">جميع المناطق (الكل)</option>
+            <option value="gulf">الخليج العربي</option>
+            <option value="europe">أوروبا</option>
+            <option value="usa">أمريكا</option>
+          </select>
+        </div>
+
+        <button type="button" id="savedDealsToggleBtn" class="btn btn-outline btn-saved" aria-pressed="false">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+          </svg>
+          <span>محفوظاتي</span>
+          <span class="saved-count-badge" id="savedCountBadge">0</span>
+        </button>
+
+        <button type="button" id="openAlertsBtn" class="btn btn-primary btn-alert">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+          </svg>
+          <span>اشترك في التنبيهات</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- القسم الترحيبي (Hero Section) -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>عروض محدثة يومياً في الخليج وأوروبا وأمريكا</span>
+        </div>
+
+        <h1 class="hero-title">
+          وفّر بذكاء مع أقوى
+          <span class="highlight">العروض والكوبونات</span>
+          أينما كنت
+        </h1>
+
+        <p class="hero-subtitle">
+          نجمع للجمهور العربي بالخارج وفي الخليج صفقات موثوقة ومختارة بعناية من أشهر المتاجر العالمية والمحلية — بدون عناء البحث، وبخصومات حقيقية.
+        </p>
+
+        <!-- شريط البحث الفوري -->
+        <div class="search-wrapper" role="search">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+            </span>
+            <label for="searchInput" class="sr-only">ابحث عن منتج، متجر أو كود خصم</label>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="ابحث عن منتج، متجر (مثل Amazon، Noon، Zalando، Apple)..."
+              autocomplete="off"
+            />
+            <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" aria-label="مسح البحث">
+              ✕
+            </button>
+          </div>
+        </div>
+
+        <!-- أزرار الفلترة السريعة حسب الفئة -->
+        <div class="category-filters" role="group" aria-label="تصفية العروض حسب الفئة">
+          <button type="button" class="filter-chip active" data-category="all">
+            <span aria-hidden="true">✨</span>
+            <span>الكل</span>
+          </button>
+          <button type="button" class="filter-chip" data-category="electronics">
+            <span aria-hidden="true">💻</span>
+            <span>إلكترونيات</span>
+          </button>
+          <button type="button" class="filter-chip" data-category="fashion">
+            <span aria-hidden="true">👟</span>
+            <span>أزياء</span>
+          </button>
+          <button type="button" class="filter-chip" data-category="travel">
+            <span aria-hidden="true">✈️</span>
+            <span>سفر</span>
+          </button>
+          <button type="button" class="filter-chip" data-category="software">
+            <span aria-hidden="true">⚡</span>
+            <span>برمجيات واشتراكات</span>
+          </button>
+        </div>
+
+        <!-- شريط حالة الفلترة السريع -->
+        <div class="active-filter-bar" id="activeFilterBar" aria-live="polite">
+          <span id="resultsSummary">عرض جميع العروض المتاحة</span>
+          <button type="button" id="resetAllFiltersBtn" class="reset-link hidden">
+            إعادة ضبط الفلاتر
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- دليل المتاجر (Stores Filter Bar) -->
+    <section class="stores-directory" id="storesDirectory" aria-label="دليل المتاجر">
+      <div class="container stores-directory-inner">
+        <div class="stores-bar-header">
+          <span class="stores-bar-label">🏬 تصفح حسب المتجر:</span>
+          <button type="button" id="clearStoreBtn" class="reset-link hidden">
+            العودة إلى جميع المتاجر
+          </button>
+        </div>
+        <div class="stores-bar" id="storesBar" role="group" aria-label="تصفية العروض حسب المتجر"></div>
+      </div>
+    </section>
+
+    <!-- قسم صفقات اليوم الساخنة (Hot Deals) -->
+    <section class="section hot-deals-section" id="hot-deals">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <span class="section-pill pill-hot">🔥 الأكثر طلباً اليوم</span>
+            <h2 class="section-title">صفقات اليوم الساخنة</h2>
+            <p class="section-desc">خصومات محدودة المدة بأعلى نسب توفير في متاجر مختارة</p>
+          </div>
+          <span class="section-count" id="hotDealsCount"></span>
+        </div>
+
+        <div class="deals-grid hot-grid" id="hotDealsGrid"></div>
+      </div>
+    </section>
+
+    <!-- قسم أحدث العروض المضافة (Latest Deals) -->
+    <section class="section latest-deals-section" id="latest-deals">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <span class="section-pill pill-fresh">🆕 تحديث مستمر</span>
+            <h2 class="section-title">أحدث العروض المضافة</h2>
+            <p class="section-desc">تشكيلة متنوعة من الكوبونات والتخفيضات المختارة بعناية لليوم</p>
+          </div>
+
+          <div class="latest-controls">
+            <label for="sortSelect" class="sr-only">ترتيب العروض</label>
+            <select id="sortSelect" class="sort-select" aria-label="ترتيب العروض">
+              <option value="newest">الأحدث إضافة</option>
+              <option value="discount">الأعلى نسبة خصم</option>
+              <option value="price-asc">الأقل سعراً</option>
+            </select>
+            <span class="section-count" id="latestDealsCount"></span>
+          </div>
+        </div>
+
+        <div class="deals-grid latest-grid" id="latestDealsGrid"></div>
+
+        <!-- حالة عدم وجود نتائج -->
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-icon" id="emptyStateIcon" aria-hidden="true">🔍</div>
+          <h3 id="emptyStateTitle">لم نعثر على عروض مطابقة لبحثك</h3>
+          <p id="emptyStateDesc">جرّب تعديل كلمات البحث، أو تغيير المنطقة أو الفئة المختارة لعرض مزيد من الصفقات.</p>
+          <button type="button" id="emptyResetBtn" class="btn btn-primary">عرض جميع العروض</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل (Footer) -->
+  <footer class="footer" id="newsletter-section">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#top" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="url(#footerGrad)" />
+              <path
+                d="M11 24V12H18.5C21.5 12 23.5 13.7 23.5 16.4C23.5 19.1 21.5 20.8 18.5 20.8H14.5V24H11ZM14.5 17.8H18.1C19.4 17.8 20.1 17.3 20.1 16.4C20.1 15.5 19.4 15 18.1 15H14.5V17.8Z"
+                fill="white"
+              />
+              <circle cx="25.5" cy="23.5" r="3" fill="#FBBF24" />
+              <defs>
+                <linearGradient id="footerGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#10B981" />
+                  <stop offset="1" stop-color="#0D9488" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Priceova</span>
+            <span class="brand-sub">برايسوفا</span>
+          </span>
+        </a>
+        <p class="footer-about">
+          منصة عربية ذكية لمتابعة أفضل العروض والكوبونات الموثوقة للمتسوقين العرب في الخليج وأوروبا وأمريكا.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">روابط سريعة</h3>
+        <ul class="footer-links">
+          <li><a href="#hot-deals">صفقات اليوم الساخنة</a></li>
+          <li><a href="#latest-deals">أحدث العروض المضافة</a></li>
+          <li><a href="#top" data-quick-region="gulf">عروض الخليج</a></li>
+          <li><a href="#top" data-quick-region="europe">عروض أوروبا</a></li>
+          <li><a href="#top" data-quick-region="usa">عروض أمريكا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">عن برايسوفا والقانون</h3>
+        <ul class="footer-links">
+          <li><button type="button" class="footer-link-btn" data-info-modal="about">من نحن (About Priceova)</button></li>
+          <li><button type="button" class="footer-link-btn" data-info-modal="privacy">سياسة الخصوصية</button></li>
+          <li><button type="button" class="footer-link-btn" id="openContactModalBtn">أضف عرضاً / تواصل معنا</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h3 class="footer-heading">نشرة الخصومات البريدية</h3>
+        <p class="footer-newsletter-desc">
+          احصل على ملخص أسبوعي بأقوى الكوبونات والصفقات الحصرية مباشرة إلى بريدك.
+        </p>
+        <form id="footerNewsletterForm" class="newsletter-form" novalidate>
+          <label for="footerEmail" class="sr-only">البريد الإلكتروني</label>
+          <input
+            type="email"
+            id="footerEmail"
+            class="newsletter-input"
+            placeholder="أدخل بريدك الإلكتروني..."
+            required
+          />
+          <button type="submit" class="btn btn-accent">اشتراك</button>
+        </form>
+        <p class="form-feedback hidden" id="footerFormFeedback" role="status"></p>
+      </div>
+    </div>
+
+    <div class="footer-disclosure">
+      <div class="container">
+        <p class="disclosure-text">
+          <strong>إفصاح التسويق بالعمولة (Affiliate Disclosure):</strong> قد يحصل موقع Priceova (برايسوفا) على عمولة تسويقية بسيطة من المتاجر الشريكة عند إتمامك لعملية شراء عبر الروابط الموجودة في الموقع، وذلك دون أي تكلفة إضافية عليك — بل يساعدنا ذلك على التحقق المستمر من العروض وتقديم الخدمة مجاناً.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 Priceova (برايسوفا). جميع الحقوق محفوظة.</p>
+        <p class="footer-note">جميع الأسعار ونسب الخصم محدثة دورياً — تأكد دائماً من السعر النهائي في صفحة المتجر.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- نافذة تفاصيل العرض والكوبون (Deal Modal) -->
+  <div class="modal-backdrop hidden" id="dealModal" role="dialog" aria-modal="true" aria-labelledby="dealModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeDealModal" aria-label="إغلاق النافذة">✕</button>
+
+      <div class="modal-top">
+        <div class="modal-visual" id="dealModalVisual">
+          <img id="dealModalImage" src="" alt="" />
+        </div>
+        <div class="modal-meta">
+          <div class="modal-badges" id="dealModalBadges"></div>
+          <p class="modal-store" id="dealModalStore"></p>
+          <h2 class="modal-title" id="dealModalTitle"></h2>
+        </div>
+      </div>
+
+      <div class="modal-trust-row">
+        <span class="badge-verified" id="dealModalVerified"></span>
+        <span class="modal-expiry-pill" id="dealModalExpiry"></span>
+      </div>
+
+      <div class="modal-pricing">
+        <div class="modal-price-group">
+          <span class="modal-price-now" id="dealModalPriceNow"></span>
+          <span class="modal-price-old" id="dealModalPriceOld"></span>
+        </div>
+        <span class="modal-savings-badge" id="dealModalSavings"></span>
+      </div>
+
+      <div class="modal-comparison-box" id="dealModalComparison"></div>
+
+      <div class="coupon-box" id="dealCouponBox">
+        <div class="coupon-info">
+          <span class="coupon-label">كود الخصم المخصص</span>
+          <code class="coupon-code" id="dealModalCode"></code>
+        </div>
+        <button type="button" class="btn btn-primary" id="copyCouponBtn">
+          نسخ الكود
+        </button>
+      </div>
+
+      <div class="direct-deal-note hidden" id="directDealNote">
+        <span>✅ خصم تلقائي بدون كود — انتقل مباشرة إلى المتجر للاستفادة من السعر المخفض.</span>
+      </div>
+
+      <!-- شروط وأحكام العرض -->
+      <div class="terms-box" id="dealModalTermsBox">
+        <h3 class="terms-heading">📋 شروط وأحكام العرض</h3>
+        <ul class="terms-list" id="dealModalTermsList"></ul>
+      </div>
+
+      <div class="modal-footer-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-full" id="dealExternalLink">
+          الانتقال المباشر للعرض ↗
+        </a>
+      </div>
+
+      <!-- أزرار المشاركة الفورية -->
+      <div class="share-deal-box">
+        <span class="share-deal-label">شارك العرض مع أصدقائك:</span>
+        <div class="share-deal-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-share btn-share-wa" id="shareWhatsappBtn">
+            واتساب
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-share btn-share-tg" id="shareTelegramBtn">
+            تيليجرام
+          </a>
+          <button type="button" class="btn-share btn-share-copy" id="copyShareTextBtn">
+            نسخ نص العرض
+          </button>
+        </div>
+      </div>
+
+      <!-- مؤشر موثوقية العرض التفاعلي -->
+      <div class="reliability-box" id="dealReliabilityBox">
+        <div class="reliability-header">
+          <span class="reliability-question">هل نجح العرض معك؟</span>
+          <span class="reliability-summary" id="reliabilitySummary"></span>
+        </div>
+        <div class="reliability-actions">
+          <button type="button" class="btn-vote btn-vote-worked" id="voteWorkedBtn" data-vote="worked">
+            <span>👍 نعم، يعمل</span>
+            <span class="vote-count" id="workedCount">0</span>
+          </button>
+          <button type="button" class="btn-vote btn-vote-expired" id="voteExpiredBtn" data-vote="expired">
+            <span>⚠️ انتهى العرض</span>
+            <span class="vote-count" id="expiredCount">0</span>
+          </button>
+        </div>
+        <p class="reliability-note hidden" id="reliabilityNote" role="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة الاشتراك في التنبيهات (Alerts Modal) -->
+  <div class="modal-backdrop hidden" id="alertsModal" role="dialog" aria-modal="true" aria-labelledby="alertsModalTitle">
+    <div class="modal-card modal-card-sm">
+      <button type="button" class="modal-close" id="closeAlertsModal" aria-label="إغلاق النافذة">✕</button>
+
+      <div class="alerts-header">
+        <span class="alerts-icon" aria-hidden="true">🔔</span>
+        <h2 class="modal-title" id="alertsModalTitle">اشترك في تنبيهات الصفقات الفورية</h2>
+        <p class="modal-desc">
+          اختر منطقتك والفئة التي تهمك، وسنرسل لك إشعاراً فور توفر خصم قوي أو كوبون جديد.
+        </p>
+      </div>
+
+      <form id="alertsModalForm" class="alerts-form" novalidate>
+        <div class="form-group">
+          <label for="alertEmail">البريد الإلكتروني</label>
+          <input
+            type="email"
+            id="alertEmail"
+            placeholder="name@example.com"
+            required
+          />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="alertRegion">المنطقة المفضلة</label>
+            <select id="alertRegion">
+              <option value="all">جميع المناطق</option>
+              <option value="gulf">الخليج العربي</option>
+              <option value="europe">أوروبا</option>
+              <option value="usa">أمريكا</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="alertCategory">الفئة المفضلة</label>
+            <select id="alertCategory">
+              <option value="all">جميع الفئات</option>
+              <option value="electronics">إلكترونيات</option>
+              <option value="fashion">أزياء</option>
+              <option value="travel">سفر</option>
+              <option value="software">برمجيات واشتراكات</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">تفعيل التنبيهات المجانية</button>
+        <p class="form-feedback hidden" id="alertsFormFeedback" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- نافذة المعلومات والخصوصية (About / Privacy Modal) -->
+  <div class="modal-backdrop hidden" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeInfoModal" aria-label="إغلاق النافذة">✕</button>
+      <div class="info-modal-header">
+        <span class="alerts-icon" id="infoModalIcon" aria-hidden="true">ℹ️</span>
+        <h2 class="modal-title" id="infoModalTitle"></h2>
+      </div>
+      <div class="info-modal-body" id="infoModalBody"></div>
+    </div>
+  </div>
+
+  <!-- نافذة أضف عرضاً / تواصل معنا (Submit Deal / Contact Modal) -->
+  <div class="modal-backdrop hidden" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-card modal-card-sm">
+      <button type="button" class="modal-close" id="closeContactModal" aria-label="إغلاق النافذة">✕</button>
+
+      <div class="alerts-header">
+        <span class="alerts-icon" aria-hidden="true">🤝</span>
+        <h2 class="modal-title" id="contactModalTitle">أضف عرضاً أو تواصل معنا</h2>
+        <p class="modal-desc">
+          هل وجدت عرضاً قوياً أو ترغب في شراكة متجر مع Priceova؟ أرسل التفاصيل وسيراجعها فريقنا سريعاً.
+        </p>
+      </div>
+
+      <form id="contactModalForm" class="alerts-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactStore">اسم المتجر</label>
+            <input type="text" id="contactStore" placeholder="مثال: Amazon.de أو Noon" required />
+          </div>
+          <div class="form-group">
+            <label for="contactRegion">المنطقة</label>
+            <select id="contactRegion">
+              <option value="all">عالمي (جميع المناطق)</option>
+              <option value="gulf">الخليج العربي</option>
+              <option value="europe">أوروبا</option>
+              <option value="usa">أمريكا</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactDealTitle">عنوان العرض أو المنتج</label>
+          <input type="text" id="contactDealTitle" placeholder="مثال: خصم 30% على سماعات سوني" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactUrl">رابط العرض</label>
+            <input type="url" id="contactUrl" placeholder="https://..." required />
+          </div>
+          <div class="form-group">
+            <label for="contactCoupon">كود الخصم (اختياري)</label>
+            <input type="text" id="contactCoupon" placeholder="SAVE20" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactEmail">بريدك الإلكتروني للتواصل (اختياري)</label>
+          <input type="email" id="contactEmail" placeholder="name@example.com" />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">إرسال العرض للمراجعة</button>
+        <p class="form-feedback hidden" id="contactFormFeedback" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- إشعار Toast سريع -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

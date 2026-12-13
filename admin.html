@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة إدارة العروض | Priceova Admin</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body class="admin-body">
+  <!-- الشريط العلوي للوحة الإدارة -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand" aria-label="العودة لموقع Priceova">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#adminBrandGrad)" />
+            <path
+              d="M11 24V12H18.5C21.5 12 23.5 13.7 23.5 16.4C23.5 19.1 21.5 20.8 18.5 20.8H14.5V24H11ZM14.5 17.8H18.1C19.4 17.8 20.1 17.3 20.1 16.4C20.1 15.5 19.4 15 18.1 15H14.5V17.8Z"
+              fill="white"
+            />
+            <circle cx="25.5" cy="23.5" r="3" fill="#FBBF24" />
+            <defs>
+              <linearGradient id="adminBrandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#059669" />
+                <stop offset="1" stop-color="#0F766E" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Priceova Admin</span>
+          <span class="brand-sub">مولّد أكواد العروض السريع</span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-outline">العودة للموقع الرئيسي ↗</a>
+        <button type="button" id="lockAdminBtn" class="btn btn-accent hidden">
+          🔒 قفل اللوحة
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- شاشة الحماية برمز المرور -->
+  <main class="container admin-main">
+    <section class="auth-gate" id="authGate" aria-labelledby="authTitle">
+      <div class="auth-card">
+        <div class="auth-icon" aria-hidden="true">🔐</div>
+        <h1 class="auth-title" id="authTitle">دخول إدارة Priceova</h1>
+        <p class="auth-desc">
+          أدخل رمز المرور للوصول إلى أداة إنشاء ومعاينة وتوليد أكواد العروض لملف <code>js/data.js</code>.
+        </p>
+
+        <form id="authForm" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="passcodeInput">رمز المرور</label>
+            <input
+              type="password"
+              id="passcodeInput"
+              inputmode="numeric"
+              placeholder="أدخل رمز المرور..."
+              autocomplete="current-password"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">فتح لوحة الإدارة</button>
+          <p class="form-feedback hidden" id="authError" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- مساحة عمل الإدارة (تظهر بعد إدخال الرمز الصحيح) -->
+    <section class="admin-workspace hidden" id="adminWorkspace">
+      <div class="admin-intro">
+        <div>
+          <span class="section-pill pill-fresh">⚡ بدون كتابة كود يدوياً</span>
+          <h1 class="section-title">إضافة وتوليد عرض جديد</h1>
+          <p class="section-desc">
+            املأ بيانات العرض لمعاينة البطاقة فوراً، ثم اضغط <strong>توليد كود العرض</strong> وانسخه مباشرة إلى مصفوفة <code>DEALS_DATA</code>.
+          </p>
+        </div>
+        <button type="button" id="resetFormBtn" class="btn btn-outline">
+          إفراغ النموذج لعرض جديد
+        </button>
+      </div>
+
+      <div class="admin-grid">
+        <!-- العمود الأيمن: نموذج الإدخال -->
+        <div class="admin-panel">
+          <form id="dealGeneratorForm" class="deal-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="dealId">المعرف الفريد (id)</label>
+                <input type="number" id="dealId" min="1" required />
+              </div>
+              <div class="form-group">
+                <label for="dealStore">اسم المتجر (store) *</label>
+                <input type="text" id="dealStore" placeholder="مثال: Amazon.de أو Noon" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="dealTitle">اسم المنتج أو العرض (title) *</label>
+              <input
+                type="text"
+                id="dealTitle"
+                placeholder="مثال: سماعات Apple AirPods Pro 2 اللاسلكية"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="dealCategory">الفئة (category)</label>
+                <select id="dealCategory">
+                  <option value="electronics">إلكترونيات (electronics)</option>
+                  <option value="fashion">أزياء (fashion)</option>
+                  <option value="travel">سفر (travel)</option>
+                  <option value="software">برمجيات واشتراكات (software)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="dealRegion">المنطقة (region)</label>
+                <select id="dealRegion">
+                  <option value="all">جميع المناطق (all)</option>
+                  <option value="gulf">الخليج العربي (gulf)</option>
+                  <option value="europe">أوروبا (europe)</option>
+                  <option value="usa">أمريكا (usa)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- الأسعار والعملة ونسبة الخصم التلقائية -->
+            <div class="form-fieldset">
+              <div class="fieldset-header">
+                <span>💰 التسعير والتوفير</span>
+                <span class="auto-discount-pill" id="autoDiscountBadge">نسبة التوفير: 0%</span>
+              </div>
+
+              <div class="form-row-3">
+                <div class="form-group">
+                  <label for="dealOriginalPrice">السعر الأصلي *</label>
+                  <input type="number" id="dealOriginalPrice" min="0" step="any" placeholder="399" required />
+                </div>
+                <div class="form-group">
+                  <label for="dealDiscountedPrice">السعر بعد الخصم *</label>
+                  <input type="number" id="dealDiscountedPrice" min="0" step="any" placeholder="269" required />
+                </div>
+                <div class="form-group">
+                  <label for="dealCurrency">العملة</label>
+                  <select id="dealCurrency">
+                    <option value="USD">USD ($)</option>
+                    <option value="EUR">EUR (€)</option>
+                    <option value="SAR">SAR (ر.س)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- مقارنة المنافس -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="competitorStore">اسم المتجر المنافس *</label>
+                <input type="text" id="competitorStore" placeholder="مثال: MediaMarkt" required />
+              </div>
+              <div class="form-group">
+                <label for="competitorPrice">سعر المنافس *</label>
+                <input type="number" id="competitorPrice" min="0" step="any" placeholder="349" required />
+              </div>
+            </div>
+
+            <!-- الكوبون ورابط الأفلييت -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="dealCoupon">كود الخصم (اختياري)</label>
+                <input type="text" id="dealCoupon" placeholder="اتركه فارغاً للخصم التلقائي (null)" />
+              </div>
+              <div class="form-group">
+                <label for="dealAffiliateUrl">رابط العرض / الأفلييت *</label>
+                <input type="url" id="dealAffiliateUrl" placeholder="https://..." required />
+              </div>
+            </div>
+
+            <!-- رابط الصورة + معاينة فورية للصورة -->
+            <div class="form-group">
+              <label for="dealImageUrl">رابط صورة المنتج (imageUrl) *</label>
+              <div class="image-input-row">
+                <input
+                  type="url"
+                  id="dealImageUrl"
+                  placeholder="https://images.unsplash.com/..."
+                  required
+                />
+                <div class="image-thumb-box" title="معاينة الصورة الفورية">
+                  <img id="imageUrlPreview" src="" alt="معاينة صورة المنتج" />
+                </div>
+              </div>
+              <span class="field-hint" id="imageStatusHint">الصق رابط الصورة للمعاينة الفورية.</span>
+            </div>
+
+            <!-- شروط العرض ومدة الانتهاء -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="dealExpiresIn">مدة الانتهاء (expiresIn)</label>
+                <input type="text" id="dealExpiresIn" value="ينتهي خلال 48 ساعة" required />
+              </div>
+              <div class="form-group">
+                <label for="dealVerifiedAt">حالة التحقق (verifiedAt)</label>
+                <input type="text" id="dealVerifiedAt" value="تم التحقق اليوم" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="dealTerms">شروط وأحكام العرض (كل شرط في سطر)</label>
+              <textarea
+                id="dealTerms"
+                rows="3"
+                placeholder="شامل الشحن المجاني&#10;يسري على الطلبات فوق 50 USD للمستخدمين الجدد"
+              ></textarea>
+            </div>
+
+            <!-- خيار صفقة ساخنة -->
+            <label class="hot-toggle-card" for="dealIsHot">
+              <input type="checkbox" id="dealIsHot" />
+              <div>
+                <strong>🔥 تعيين كـ "صفقة اليوم الساخنة" (isHotDeal)</strong>
+                <span>عند تفعيلها يظهر العرض في القسم المميز أعلى الصفحة الرئيسية.</span>
+              </div>
+            </label>
+
+            <p class="form-feedback hidden" id="formValidationFeedback" role="alert"></p>
+
+            <button type="submit" class="btn btn-primary btn-full btn-generate">
+              ⚡ توليد كود العرض
+            </button>
+          </form>
+        </div>
+
+        <!-- العمود الأيسر: المعاينة الحية والكود الناتج -->
+        <div class="admin-output-col">
+          <div class="admin-panel">
+            <div class="panel-header">
+              <h2>👁️ معاينة حية لبطاقة العرض</h2>
+              <span class="panel-badge">مطابقة للموقع</span>
+            </div>
+            <div class="live-preview-stage" id="liveCardPreview"></div>
+          </div>
+
+          <div class="admin-panel">
+            <div class="panel-header">
+              <h2>🧩 الكود البرمجي الجاهز (JavaScript)</h2>
+              <button type="button" id="copyGeneratedCodeBtn" class="btn btn-accent btn-sm">
+                نسخ الكود
+              </button>
+            </div>
+            <p class="code-instructions">
+              انسخ الكود التالي وألصقه داخل مصفوفة <code>DEALS_DATA</code> في ملف <code>js/data.js</code>:
+            </p>
+            <pre class="code-output" dir="ltr"><code id="generatedCodeOutput">// اضغط "توليد كود العرض" لعرض الكائن البرمجي الجاهز هنا...</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
