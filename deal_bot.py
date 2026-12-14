@@ -2,7 +2,7 @@
 Priceova Automated Deals Bot
 ----------------------------
 يسحب عروضاً جديدة من خلاصات RSS، يعالجها عبر Gemini API (عند توفر GEMINI_API_KEY)
-أو عبر محلل محلي بديل (Fallback)، ثم يحدث ملف ../deals.json بشكل آمن دون تكرار.
+أو عبر محلل محلي بديل (Fallback)، ثم يحدّث ملف deals.json في الجذر الرئيسي للمستودع بشكل آمن دون تكرار.
 """
 
 from __future__ import annotations
@@ -45,7 +45,7 @@ VALID_CATEGORIES = ("electronics", "fashion", "travel", "software")
 VALID_REGIONS = ("all", "gulf", "europe", "usa")
 VALID_CURRENCIES = ("USD", "EUR", "SAR")
 
-DEALS_JSON_PATH = Path(__file__).resolve().parent.parent / "deals.json"
+DEALS_JSON_PATH = Path("deals.json")
 
 CATEGORY_FALLBACK_IMAGES = {
     "electronics": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
@@ -122,14 +122,15 @@ def load_existing_deals(path: Path) -> list[dict[str, Any]]:
 
 def save_deals_atomically(path: Path, deals: list[dict[str, Any]]) -> None:
     """حفظ deals.json بشكل ذري وآمن للحفاظ على صحة صيغة JSON."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp_name = tempfile.mkstemp(prefix=".deals_", suffix=".tmp", dir=str(path.parent))
+    target = path.resolve()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=".deals_", suffix=".tmp", dir=str(target.parent))
     tmp_path = Path(tmp_name)
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as handle:
             json.dump(deals, handle, ensure_ascii=False, indent=2)
             handle.write("\n")
-        os.replace(tmp_path, path)
+        os.replace(tmp_path, target)
     except Exception:
         if tmp_path.exists():
             tmp_path.unlink(missing_ok=True)
@@ -475,12 +476,20 @@ def run_bot() -> int:
             next_id += 1
 
     if not new_deals:
+        resolved_path = DEALS_JSON_PATH.resolve()
+        file_size = resolved_path.stat().st_size if resolved_path.exists() else 0
         print("✅ لا توجد عروض جديدة لإضافتها حالياً.")
+        print(f"📁 المسار الكامل: {resolved_path}")
+        print(f"📦 عدد العروض المحفوظة: {len(existing_deals)} | 📏 حجم الملف: {file_size} بايت")
         return 0
 
     merged_deals = (new_deals + existing_deals)[:MAX_TOTAL_DEALS_IN_FILE]
     save_deals_atomically(DEALS_JSON_PATH, merged_deals)
-    print(f"🎉 تم إضافة {len(new_deals)} عرضاً جديداً إلى {DEALS_JSON_PATH.name} (الإجمالي: {len(merged_deals)}).")
+    resolved_path = DEALS_JSON_PATH.resolve()
+    file_size = resolved_path.stat().st_size
+    print(f"🎉 تم إضافة {len(new_deals)} عرضاً جديداً إلى {DEALS_JSON_PATH.name}.")
+    print(f"📁 المسار الكامل: {resolved_path}")
+    print(f"📦 عدد العروض المحفوظة: {len(merged_deals)} | 📏 حجم الملف: {file_size} بايت")
     return len(new_deals)
 
 
