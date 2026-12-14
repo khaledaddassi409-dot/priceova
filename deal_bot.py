@@ -242,4 +242,101 @@ def extract_prices(text: str, default_currency: str) -> tuple[float, float, str,
         return original, discounted, currency, pct
 
     pct = explicit_pct if 5 <= explicit_pct <= 90 else 25
-    return 100.0, float(100 -
+    return 100.0, float(100 - pct), currency, pct
+
+
+def extract_coupon(text: str) -> str | None:
+    """البحث عن كود كوبون محتمل داخل نص العرض."""
+    match = re.search(r"(?:code|coupon|promo)[:\s]+([A-Z0-9]{4,16})", text, re.IGNORECASE)
+    return match.group(1).upper() if match else None
+
+
+def build_fallback_deal(
+    raw_title: str,
+    raw_summary: str,
+    link: str,
+    feed_cfg: dict[str, str],
+) -> dict[str, Any]:
+    """صياغة بيانات العرض محلياً دون الحاجة إلى Gemini API."""
+    combined = f"{raw_title} {raw_summary}"
+    category = infer_category(combined)
+    region = infer_region(combined, feed_cfg.get("default_region", "usa"))
+    store = infer_store(combined, link)
+    original_price, discounted_price, currency, discount_pct = extract_prices(
+        combined, feed_cfg.get("default_currency", "USD")
+    )
+    coupon = extract_coupon(combined)
+
+    clean_title = re.sub(r"\s*-\s*Slickdeals.*$", "", raw_title, flags=re.IGNORECASE).strip()
+    arabic_title = f"عرض {store}: {clean_title}" if clean_title else f"صفقة مميزة من {store}"
+
+    terms = [
+        "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+        f"متاح عبر متجر {store} لفترة محدودة حتى نفاد الكمية",
+    ]
+    if coupon:
+        terms.append(f"أدخل الكود {coupon} عند إتمام الدفع لتفعيل الخصم")
+
+    return {
+        "title": arabic_title,
+        "store": store,
+        "category": category,
+        "region": region,
+        "originalPrice": original_price,
+        "discountedPrice": discounted_price,
+        "currency": currency,
+        "discountPercentage": discount_pct,
+        "couponCode": coupon,
+        "terms": terms,
+    }
+
+
+def enrich_with_gemini(
+    raw_title: str,
+    raw_summary: str,
+    link: str,
+    feed_cfg: dict[str, str],
+) -> dict[str, Any] | None:
+    """استخدام Gemini API لصياغة العرض بالعربية واستخراج الحقول المهيكلة."""
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        return None
+
+    try:
+        from google import genai
+    except ImportError:
+        print("ℹ️ حزمة google-genai غير مثبتة؛ سيتم استخدام المحلل المحلي البديل.")
+        return None
+
+    prompt = f"""
+أنت محرر عروض محترف لمنصة التسوق العربية Priceova.
+حلل العرض التالي المستخرج من RSS وأرجع كائن JSON صالحاً فقط (بدون Markdown أو نص إضافي) بالبنية التالية:
+{{
+  "title": "عنوان عربي جذاب وواضح للمنتج أو العرض",
+  "store": "اسم المتجر بالإنجليزية أو العربية",
+  "category": "واحدة فقط من: electronics, fashion, travel, software",
+  "region": "واحدة فقط من: all, gulf, europe, usa",
+  "originalPrice": 100,
+  "discountedPrice": 75,
+  "currency": "واحدة فقط من: USD, EUR, SAR",
+  "discountPercentage": 25,
+  "couponCode": "الكود إن وجد أو null",
+  "terms": ["شرط مختصر بالعربية 1", "شرط مختصر بالعربية 2"]
+}}
+
+بيانات العرض:
+- العنوان: {raw_title}
+- الوصف: {raw_summary[:600]}
+- الرابط: {link}
+- المنطقة الافتراضية: {feed_cfg.get("default_region", "usa")}
+- العملة الافتراضية: {feed_cfg.get("default_currency", "USD")}
+""".strip()
+
+    try:
+        client = genai.Client(api_key=api_key)
+        response = client.models.generate_content(
+            model=GEMINI_MODEL,
+            contents=prompt,
+        )
+        text = (response.text or "").strip()
+        text = re.sub(r"^```(?:json)?\
