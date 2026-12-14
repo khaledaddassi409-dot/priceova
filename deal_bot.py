@@ -2,7 +2,7 @@
 Priceova Automated Deals Bot
 ----------------------------
 يسحب عروضاً جديدة من خلاصات RSS، يعالجها عبر Gemini API (عند توفر GEMINI_API_KEY)
-أو عبر محلل محلي بديل (Fallback)، ثم يحدث ملف ../deals.json بشكل آمن دون تكرار.
+أو عبر محلل محلي بديل (Fallback)، ثم يحدث ملف /deals.json بشكل آمن دون تكرار.
 """
 
 from __future__ import annotations
