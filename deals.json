@@ -1,5 +1,476 @@
 [
   {
+    "id": 255,
+    "title": "عرض Amazon: $50 PetSmart eGift Card (Email Delivery) $42.50",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 50.0,
+    "discountedPrice": 42.5,
+    "currency": "USD",
+    "discountPercentage": 15,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20530833-50-petsmart-gift-card-digital-42-50-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 50.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$50 PetSmart eGift Card (Email Delivery) $42.50"
+  },
+  {
+    "id": 256,
+    "title": "عرض Newegg: 6-Months Microsoft Xbox Game Pass Essential Membership (Email Delivery) $33",
+    "store": "Newegg",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 33.0,
+    "discountedPrice": 32.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20528898-32-99-xbox-game-pass-essential-6-month-membership-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 33.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Newegg لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "6-Months Microsoft Xbox Game Pass Essential Membership (Email Delivery) $33"
+  },
+  {
+    "id": 257,
+    "title": "عرض Amazon: 512GB Samsung P9 microSD Express Memory Card $90 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 90.0,
+    "discountedPrice": 89.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535090-512gb-samsung-p9-microsd-express-memory-card-90-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 90.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "512GB Samsung P9 microSD Express Memory Card $90 + Free S&H"
+  },
+  {
+    "id": 258,
+    "title": "عرض Amazon: 6-Pc VEVOR Stainless Steel Drywall Knife Set $19.65",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 19.65,
+    "discountedPrice": 19.63,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535219-6-pc-vevor-stainless-steel-drywall-knife-set-19-65?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 19.65
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "6-Pc VEVOR Stainless Steel Drywall Knife Set $19.65"
+  },
+  {
+    "id": 259,
+    "title": "عرض Slickdeals: Select Stores: Nice! For You Roasted Nuts (Select Flavors, 8.75-Oz.-10.3-Oz.) $2.70 each + Free Pickup $10+ Orders",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 10.0,
+    "discountedPrice": 2.7,
+    "currency": "USD",
+    "discountPercentage": 73,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20531427-nice-for-you-roasted-deluxe-mixed-nuts-sea-salt-8-0-oz-other-mixed-nut-varieties-available-2-69?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Select Stores: Nice! For You Roasted Nuts (Select Flavors, 8.75-Oz.-10.3-Oz.) $2.70 each + Free Pickup $10+ Orders"
+  },
+  {
+    "id": 260,
+    "title": "عرض Adidas: $100 adidas eGift Card (Email Delivery) $75",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20534835-adidas-100-e-gift-card-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$100 adidas eGift Card (Email Delivery) $75"
+  },
+  {
+    "id": 261,
+    "title": "عرض Amazon: $50 Outback Steakhouse Gift Card (Physical Card) $40 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 50.0,
+    "discountedPrice": 40.0,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20530482-outback-steakhouse-50-gift-card-40-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 50.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$50 Outback Steakhouse Gift Card (Physical Card) $40 + Free S&H"
+  },
+  {
+    "id": 262,
+    "title": "عرض Nike: Nike Men's Air Max 270 Shoes (Black/White) $85 + Free S&H",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 85.0,
+    "discountedPrice": 84.9,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20531967-nike-men-s-air-max-270-shoes-black-white-85-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 85.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Nike Men's Air Max 270 Shoes (Black/White) $85 + Free S&H"
+  },
+  {
+    "id": 263,
+    "title": "عرض Amazon: 2-Pk wegear 30W 2-Port USB-C/USB-A GaN Wall Chargers w/ Foldable Plug & Cables $10",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 18.99,
+    "discountedPrice": 10.0,
+    "currency": "USD",
+    "discountPercentage": 47,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20527170-2-pk-wegear-30w-2-port-usb-c-usb-a-gan-wall-chargers-w-foldable-plug-cables-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 18.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "2-Pk wegear 30W 2-Port USB-C/USB-A GaN Wall Chargers w/ Foldable Plug & Cables $10"
+  },
+  {
+    "id": 264,
+    "title": "عرض Walmart: Chaps Men's Sport Coat: Green $30.80 or Blue Plaid $30",
+    "store": "Walmart",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 30.8,
+    "discountedPrice": 30.0,
+    "currency": "USD",
+    "discountPercentage": 3,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20532603-chaps-men-s-classic-fit-sport-coat-2-colors-from-29-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 30.8
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Chaps Men's Sport Coat: Green $30.80 or Blue Plaid $30"
+  },
+  {
+    "id": 265,
+    "title": "عرض Slickdeals: $169.99 ASUS TUF Gaming 32\" FHD VA 250Hz 0.5ms Curved Gaming Monitor with FreeSync Premium and HDR (DisplayPort, HDMI) - Black",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 226.65,
+    "discountedPrice": 169.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535522-169-99-asus-tuf-gaming-32-fhd-va-250hz-0-5ms-curved-gaming-monitor-with-freesync-premium-and-hdr-displayport-hdmi-black?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 226.65
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$169.99 ASUS TUF Gaming 32\" FHD VA 250Hz 0.5ms Curved Gaming Monitor with FreeSync Premium and HDR (DisplayPort, HDMI) - Black"
+  },
+  {
+    "id": 266,
+    "title": "عرض Amazon: $59.99: Osprey Sojourn Porter Travel Pack 30L Moss, Green OS at Woot!",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535471-59-99-osprey-sojourn-porter-travel-pack-30l-moss-green-os-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$59.99: Osprey Sojourn Porter Travel Pack 30L Moss, Green OS at Woot!"
+  },
+  {
+    "id": 267,
+    "title": "عرض Amazon: Mattel Games UNO Dare Card Game $4.89 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 4.89,
+    "currency": "USD",
+    "discountPercentage": 86,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535294-mattel-games-uno-dare-card-game-4-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Mattel Games UNO Dare Card Game $4.89 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 268,
+    "title": "عرض Best Buy: j5create 10000mAh 100W 2-Port Power Bank w/ Retractable USB-C Cable (Space Gray) $29.99 + Free Store Pickup at Best Buy",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535273-j5create-10000mah-100w-2-port-power-bank-w-retractable-usb-c-cable-space-gray-29-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "j5create 10000mAh 100W 2-Port Power Bank w/ Retractable USB-C Cable (Space Gray) $29.99 + Free Store Pickup at Best Buy"
+  },
+  {
+    "id": 269,
+    "title": "عرض Amazon: Chernobyl (4K UHD + Blu-ray) $15.99 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 15.99,
+    "currency": "USD",
+    "discountPercentage": 54,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535222-chernobyl-4k-uhd-blu-ray-15-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Chernobyl (4K UHD + Blu-ray) $15.99 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 270,
+    "title": "عرض Slickdeals: Samsonite Paralux Everyday Laptop & Tablet Backpack w/ Removable TecKit Pouch (Stone Grey) $69.99 + Free Shipping w/ Prime or $6 Fee per Order",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 69.99,
+    "discountedPrice": 6.0,
+    "currency": "USD",
+    "discountPercentage": 91,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20534712-samsonite-paralux-everyday-laptop-tablet-backpack-w-removable-teckit-pouch-stone-grey-69-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 69.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Samsonite Paralux Everyday Laptop & Tablet Backpack w/ Removable TecKit Pouch (Stone Grey) $69.99 + Free Shipping w/ Prime or $6 Fee per Order"
+  },
+  {
+    "id": 271,
+    "title": "عرض Amazon: COZY KISS 20\" Donut Cat Bed w/ Washable Cover (Cream or Dark Gray) from $15.12 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 15.12,
+    "currency": "USD",
+    "discountPercentage": 57,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20534565-cozy-kiss-20-donut-cat-bed-w-washable-cover-cream-or-dark-gray-from-15-12-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "COZY KISS 20\" Donut Cat Bed w/ Washable Cover (Cream or Dark Gray) from $15.12 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 272,
+    "title": "عرض Amazon: 50\" Hisense E7 Cinema Series Hi-QLED Mini-LED 4K UHD 144Hz Smart Fire TV $347.99 + Free Shipping",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20534520-50-hisense-e7-cinema-series-hi-qled-mini-led-4k-uhd-144hz-smart-fire-tv-347-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "50\" Hisense E7 Cinema Series Hi-QLED Mini-LED 4K UHD 144Hz Smart Fire TV $347.99 + Free Shipping"
+  },
+  {
     "id": 240,
     "title": "عرض Amazon: 32-in-1 Wesdut T-Handle Magnetic Ratchet Screwdriver Set $12.80",
     "store": "Amazon",
