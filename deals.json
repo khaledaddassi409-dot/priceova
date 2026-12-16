@@ -1,5 +1,370 @@
 [
   {
+    "id": 337,
+    "title": "عرض eBay: Crocs Adult Baya Lined Clogs (various colors/sizes) $24 + Free S&H",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 24.0,
+    "discountedPrice": 23.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20533137-crocs-adult-baya-lined-clogs-23-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 24.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Crocs Adult Baya Lined Clogs (various colors/sizes) $24 + Free S&H"
+  },
+  {
+    "id": 338,
+    "title": "عرض Amazon: PC Gaming Accessories: Razer Wolverine V2 Chroma Controller $104 & More + Free S&H w/ Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 130.0,
+    "discountedPrice": 104.0,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": "PCGAMING",
+    "affiliateUrl": "https://slickdeals.net/f/20534643-pc-gaming-accessories-razer-wolverine-v2-chroma-controller-104-more-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 130.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود PCGAMING عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "PC Gaming Accessories: Razer Wolverine V2 Chroma Controller $104 & More + Free S&H w/ Prime"
+  },
+  {
+    "id": 339,
+    "title": "عرض Target: 46mm Apple Watch Series 11 GPS + Cellular Slate Titanium Case w/ Black Sport Band $350 + Free S&H",
+    "store": "Target",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 399.99,
+    "discountedPrice": 350.0,
+    "currency": "USD",
+    "discountPercentage": 12,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20539710-46mm-apple-watch-series-11-gps-cellular-slate-titanium-case-w-black-sport-band-350-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 399.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Target لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "46mm Apple Watch Series 11 GPS + Cellular Slate Titanium Case w/ Black Sport Band $350 + Free S&H"
+  },
+  {
+    "id": 340,
+    "title": "عرض Amazon: Yeti Tundra 45 Rotomolded Hard Insulated Ice Chest Cooler (Pace Purple/Blue) $211.25 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20532093-yeti-tundra-45-rotomolded-hard-cooler-pace-purple-blue-211-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Yeti Tundra 45 Rotomolded Hard Insulated Ice Chest Cooler (Pace Purple/Blue) $211.25 + Free S&H"
+  },
+  {
+    "id": 341,
+    "title": "عرض Slickdeals: Sonic Frontiers (PS5) $13 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 13.0,
+    "discountedPrice": 12.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540664-12-99-sonic-frontiers-playstation-5-at-bestbuy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 13.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Sonic Frontiers (PS5) $13 + Free S&H"
+  },
+  {
+    "id": 342,
+    "title": "عرض Walmart: Dockers Mens Carlton Chukka Boot $25",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 25.0,
+    "discountedPrice": 24.0,
+    "currency": "USD",
+    "discountPercentage": 4,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20537928-dockers-mens-carlton-chukka-boot-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 25.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Dockers Mens Carlton Chukka Boot $25"
+  },
+  {
+    "id": 343,
+    "title": "عرض Amazon: 30-Count Rayovac Fusion AAA Alkaline Batteries $6.90 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 12.5,
+    "discountedPrice": 6.9,
+    "currency": "USD",
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540190-30-count-rayovac-fusion-aaa-alkaline-batteries-6-87-0-23-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 12.5
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "30-Count Rayovac Fusion AAA Alkaline Batteries $6.90 w/ S&S"
+  },
+  {
+    "id": 344,
+    "title": "عرض Slickdeals: AKG N9 Hybrid ANC Wireless Over-Ear Bluetooth Headphones (Black) $200 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 200.0,
+    "discountedPrice": 199.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20531580-akg-n9-hybrid-wireless-over-ear-bluetooth-headphones-w-adaptive-noise-cancelling-199-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 200.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "AKG N9 Hybrid ANC Wireless Over-Ear Bluetooth Headphones (Black) $200 + Free S&H"
+  },
+  {
+    "id": 345,
+    "title": "عرض Slickdeals: Philips Norelco Shaver 5000X Rechargeable Wet & Dry Shaver $40 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 40.0,
+    "discountedPrice": 39.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20534589-philips-norelco-shaver-5000x-rechargeable-wet-dry-shaver-with-precision-trimmer-silver-black-39-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 40.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Philips Norelco Shaver 5000X Rechargeable Wet & Dry Shaver $40 + Free S&H"
+  },
+  {
+    "id": 346,
+    "title": "عرض Slickdeals: Assassin's Creed Valhalla: Complete Edition (PC / Steam Digital Download) $14 & More",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 14.0,
+    "discountedPrice": 13.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20538510-assassin-s-creed-valhalla-steam-complete-13-99-ragnarok-9-99-deluxe-7-99-standard-5-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 14.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Assassin's Creed Valhalla: Complete Edition (PC / Steam Digital Download) $14 & More"
+  },
+  {
+    "id": 347,
+    "title": "عرض Slickdeals: ASUS - V16 16\" 2K Gaming Laptop - Intel Core 5 Processor 210H with NVIDIA GeForce RTX 3050 - 8GB Memory - 512GB SSD - Black $649.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 866.65,
+    "discountedPrice": 649.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540661-asus-v16-16-2k-gaming-laptop-intel-core-5-processor-210h-with-nvidia-geforce-rtx-3050-8gb-memory-512gb-ssd-black-649-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 866.65
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "ASUS - V16 16\" 2K Gaming Laptop - Intel Core 5 Processor 210H with NVIDIA GeForce RTX 3050 - 8GB Memory - 512GB SSD - Black $649.99"
+  },
+  {
+    "id": 348,
+    "title": "عرض Slickdeals: Fender Link I/O Portable Usb-C Audio Interface $49.99 + Free Shipping w/ Prime or $6 Fee per Order",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 49.99,
+    "discountedPrice": 6.0,
+    "currency": "USD",
+    "discountPercentage": 88,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540547-fender-link-i-o-portable-usb-c-audio-interface-49-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 49.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Fender Link I/O Portable Usb-C Audio Interface $49.99 + Free Shipping w/ Prime or $6 Fee per Order"
+  },
+  {
+    "id": 349,
+    "title": "عرض Slickdeals: Carhartt Crossbody Zip Bag (Black or Carhartt Brown) $19.79 + Free Shipping",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540388-carhartt-crossbody-zip-bag-black-or-carhartt-brown-19-79-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Carhartt Crossbody Zip Bag (Black or Carhartt Brown) $19.79 + Free Shipping"
+  },
+  {
+    "id": 350,
+    "title": "عرض Amazon: 12-Pack 16.9-Oz Pedialyte Electrolyte Solution, Apple, Coconut or Grape $19.74 ($1.65 Each) w/ S&S + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 19.74,
+    "discountedPrice": 1.65,
+    "currency": "USD",
+    "discountPercentage": 92,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20539440-12-pack-16-9-oz-pedialyte-electrolyte-solution-apple-coconut-or-grape-19-74-1-65-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 19.74
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "12-Pack 16.9-Oz Pedialyte Electrolyte Solution, Apple, Coconut or Grape $19.74 ($1.65 Each) w/ S&S + Free Shipping w/ Prime or on $35+"
+  },
+  {
     "id": 320,
     "title": "عرض Walmart: Star Wars The Mandalorian Mando Landscape Men's Graphic Short-Sleeve Button-Up Shirt from $5.30",
     "store": "Walmart",
@@ -2250,371 +2615,5 @@
       "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
     ],
     "sourceTitle": "Nike Unisex React HyperSet Volleyball Shoes (White/ Gum Light Brown/ Black) $55.50 + Free S&H"
-  },
-  {
-    "id": 244,
-    "title": "عرض Walmart: Men's Relaxed Fit Button-Up Shirt w/ Short Sleeves (Inside Out or Disney) $6.50",
-    "store": "Walmart",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 6.51,
-    "discountedPrice": 6.5,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20531358-men-s-relaxed-fit-button-up-shirt-w-short-sleeves-inside-out-or-disney-6-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 6.51
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Men's Relaxed Fit Button-Up Shirt w/ Short Sleeves (Inside Out or Disney) $6.50"
-  },
-  {
-    "id": 245,
-    "title": "عرض Amazon: Silent Hill: Townfall Day One Edition (PS5) $23",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 23.0,
-    "discountedPrice": 22.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20533185-silent-hill-townfall-day-one-edition-ps5-22-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 23.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Silent Hill: Townfall Day One Edition (PS5) $23"
-  },
-  {
-    "id": 246,
-    "title": "عرض Amazon: 3-Port wegear 100W GaN Slim USB-C Wall Charger w/ Foldable Plug $17 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 34.99,
-    "discountedPrice": 17.0,
-    "currency": "USD",
-    "discountPercentage": 51,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20527896-prime-100w-wegear-gan-3-port-usb-c-wall-charger-w-foldable-pins-silver-or-black-16-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 34.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3-Port wegear 100W GaN Slim USB-C Wall Charger w/ Foldable Plug $17 + Free S&H"
-  },
-  {
-    "id": 247,
-    "title": "عرض Slickdeals: Refurb: 43mm Citizen Men's Sport Date Solar Powered Eco-Drive Watch $120 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 160.0,
-    "discountedPrice": 120.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20526855-refurbished-citizen-men-s-eco-drive-watch-43mm-120?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 160.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Refurb: 43mm Citizen Men's Sport Date Solar Powered Eco-Drive Watch $120 + Free S&H"
-  },
-  {
-    "id": 248,
-    "title": "عرض Slickdeals: Walgreens Photo: Everything Photo 40% Off + Free Pickup",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 60.0,
-    "currency": "USD",
-    "discountPercentage": 40,
-    "couponCode": "CIDER40",
-    "affiliateUrl": "https://slickdeals.net/f/20527851-walgreens-40-off-everything-photo-enter-code-cider40-at-checkout-thru-december-19?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CIDER40 عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Walgreens Photo: Everything Photo 40% Off + Free Pickup"
-  },
-  {
-    "id": 249,
-    "title": "عرض Slickdeals: Milwaukee M18 Brushless 18V 120 MPH/450 CFM Leaf Blower (Tool-Only) w/ Safety Glasses $99 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20530611-milwaukee-m18-brushless-18v-cordless-leaf-blower-120-mph-450-cfm-tool-only-w-safety-glasses-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Milwaukee M18 Brushless 18V 120 MPH/450 CFM Leaf Blower (Tool-Only) w/ Safety Glasses $99 + Free S&H"
-  },
-  {
-    "id": 250,
-    "title": "عرض Amazon: Goodnight Universe (Switch 2) $18.44 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 18.44,
-    "currency": "USD",
-    "discountPercentage": 47,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20533986-goodnight-universe-switch-2-18-44-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Goodnight Universe (Switch 2) $18.44 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 251,
-    "title": "عرض Amazon: WEOLULI 4000A 7-in-1 Portable Jump Starter & Air Compressor w/ 8000mAh Battery & 150 PSI Inflator $29.99 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 29.99,
-    "currency": "USD",
-    "discountPercentage": 14,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20533977-weoluli-4000a-7-in-1-portable-jump-starter-air-compressor-w-8000mah-battery-150-psi-inflator-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "WEOLULI 4000A 7-in-1 Portable Jump Starter & Air Compressor w/ 8000mAh Battery & 150 PSI Inflator $29.99 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 252,
-    "title": "عرض Walmart: HP HyperX OMEN: 15\" FHD+ IPS 165Hz, Intel Ultra 7 255H, RTX 5060, 16GB DDR5, 1TB SSD $1199",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1598.67,
-    "discountedPrice": 1199.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20533359-hp-hyperx-omen-15-fhd-ips-165hz-intel-ultra-7-255h-rtx-5060-16gb-ddr5-1tb-ssd-1199?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1598.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "HP HyperX OMEN: 15\" FHD+ IPS 165Hz, Intel Ultra 7 255H, RTX 5060, 16GB DDR5, 1TB SSD $1199"
-  },
-  {
-    "id": 253,
-    "title": "عرض Best Buy: Shokz OpenMove Bone Conduction Open-Ear Bluetooth Headphones (Gray) $54.99 + Free Shipping",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20533293-shokz-openmove-bone-conduction-open-ear-bluetooth-headphones-gray-54-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Shokz OpenMove Bone Conduction Open-Ear Bluetooth Headphones (Gray) $54.99 + Free Shipping"
-  },
-  {
-    "id": 254,
-    "title": "عرض Slickdeals: ASUS VivoBook 18: 18\" FHD+ IPS 144Hz, Ryzen AI 9 465, 16GB DDR5, 512GB SSD $799.99",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1066.65,
-    "discountedPrice": 799.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20531328-asus-vivobook-18-18-fhd-ips-144hz-ryzen-ai-9-465-16gb-ddr5-512gb-ssd-799-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1066.65
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "ASUS VivoBook 18: 18\" FHD+ IPS 144Hz, Ryzen AI 9 465, 16GB DDR5, 512GB SSD $799.99"
-  },
-  {
-    "id": 221,
-    "title": "عرض Slickdeals: 450-Lumen Milwaukee LED Spot/Flood Headlamp $30 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 40.0,
-    "discountedPrice": 30.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20521119-milwaukee-450-lumens-led-spot-flood-headlamp-home-depot-29-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 40.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "450-Lumen Milwaukee LED Spot/Flood Headlamp $30 + Free S&H"
-  },
-  {
-    "id": 222,
-    "title": "عرض Slickdeals: Metal Gear Solid: Master Collection Vol.2 (PS5, Nintendo Switch / Switch 2) $30 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 40.0,
-    "discountedPrice": 30.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20528187-metal-gear-solid-master-collection-vol-2-ps5-xsx-switch-1-2-29-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 40.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Metal Gear Solid: Master Collection Vol.2 (PS5, Nintendo Switch / Switch 2) $30 + Free S&H"
-  },
-  {
-    "id": 223,
-    "title": "عرض Target: 42-Pc LEGO Harry Potter Dumbledore's Office Building Set (30724) $4 + Free Store Pickup",
-    "store": "Target",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 5.33,
-    "discountedPrice": 4.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20529114-lego-harry-potter-dumbledore-s-office-with-harry-potter-30724-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 5.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Target لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "42-Pc LEGO Harry Potter Dumbledore's Office Building Set (30724) $4 + Free Store Pickup"
   }
 ]
