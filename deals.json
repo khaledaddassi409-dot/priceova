@@ -1,5 +1,448 @@
 [
   {
+    "id": 320,
+    "title": "عرض Walmart: Star Wars The Mandalorian Mando Landscape Men's Graphic Short-Sleeve Button-Up Shirt from $5.30",
+    "store": "Walmart",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 7.07,
+    "discountedPrice": 5.3,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20533671-star-wars-men-s-and-big-men-s-the-mandalorian-mando-landscape-graphic-button-up-shirt-5-30?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 7.07
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Star Wars The Mandalorian Mando Landscape Men's Graphic Short-Sleeve Button-Up Shirt from $5.30"
+  },
+  {
+    "id": 321,
+    "title": "عرض Amazon: 7.3-Oz Maille Old Style Whole Grain Mustard $2.40 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 4.38,
+    "discountedPrice": 2.4,
+    "currency": "USD",
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20538096-7-3-oz-maille-old-style-mustard-2-41-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 4.38
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "7.3-Oz Maille Old Style Whole Grain Mustard $2.40 w/ S&S"
+  },
+  {
+    "id": 322,
+    "title": "عرض Amazon: Bosch GLL50-20 Self-Leveling Cross-Line Laser $35",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 34.97,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20539536-34-97-bosch-pro-gll50-20-self-leveling-cross-line-laser-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Bosch GLL50-20 Self-Leveling Cross-Line Laser $35"
+  },
+  {
+    "id": 323,
+    "title": "عرض Amazon: Thermalright Mjolnir Vision 360 ARGB White CPU Water Cooler w/ 3 Fans & 3.5\" LCD $43 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 43.0,
+    "discountedPrice": 42.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20536617-thermalright-mjolnir-vision-360-argb-white-cpu-water-cooler-42-99-lowest-price-ever-3-5-lcd?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 43.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Thermalright Mjolnir Vision 360 ARGB White CPU Water Cooler w/ 3 Fans & 3.5\" LCD $43 + Free S&H"
+  },
+  {
+    "id": 324,
+    "title": "عرض Amazon: Chernobyl (4K UHD + Blu-ray) $16",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 16.0,
+    "discountedPrice": 15.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20535222-chernobyl-4k-uhd-blu-ray-15-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 16.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Chernobyl (4K UHD + Blu-ray) $16"
+  },
+  {
+    "id": 325,
+    "title": "عرض Amazon: Minthouz 12-in-1 USB-C Laptop Docking Station w/ Triple 4K Displays & 100W PD $27.30 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 54.59,
+    "discountedPrice": 27.3,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20536860-minthouz-12-in-1-usb-c-docking-station-w-triple-4k-display-100w-pd-gigabit-ethernet-27-29-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 54.59
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Minthouz 12-in-1 USB-C Laptop Docking Station w/ Triple 4K Displays & 100W PD $27.30 + Free S&H"
+  },
+  {
+    "id": 326,
+    "title": "عرض Amazon: 17-Oz McCormick Culinary Dried Minced Onion Flakes $6.65 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 7.4,
+    "discountedPrice": 6.65,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20514822-17-oz-mccormick-culinary-dried-minced-onion-flakes-6-66-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 7.4
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "17-Oz McCormick Culinary Dried Minced Onion Flakes $6.65 w/ S&S"
+  },
+  {
+    "id": 327,
+    "title": "عرض Walmart: Star Wars Men's Mandalorian Graphic Cosplay Tee and Beanie Set $4.15",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 4.15,
+    "discountedPrice": 4.14,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20533746-star-wars-men-s-and-big-men-s-mandalorian-graphic-cosplay-tee-and-beanie-set-2-piece-4-14?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 4.15
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Star Wars Men's Mandalorian Graphic Cosplay Tee and Beanie Set $4.15"
+  },
+  {
+    "id": 328,
+    "title": "عرض Amazon: Just Dance: Decades of Hits Limited Edition (Nintendo Switch, Code in Box) $15",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 15.0,
+    "discountedPrice": 14.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20539596-just-dance-2027-decades-of-hits-limited-edition-switch-code-in-box-14-99-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 15.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Just Dance: Decades of Hits Limited Edition (Nintendo Switch, Code in Box) $15"
+  },
+  {
+    "id": 329,
+    "title": "عرض Amazon: Select Accounts: 12-Oz Taco Bell Creamy Sauce (Chipotle) $1.60 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 2.27,
+    "discountedPrice": 1.6,
+    "currency": "USD",
+    "discountPercentage": 30,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20503428-12-oz-taco-bell-creamy-avocado-ranch-or-chipotle-sauce-1-59-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 2.27
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Accounts: 12-Oz Taco Bell Creamy Sauce (Chipotle) $1.60 w/ S&S"
+  },
+  {
+    "id": 330,
+    "title": "عرض Amazon: 8.3-Oz Sir Kensington's Everything Sauce (Garlic or Gochujang) $2.36 w/ S&S + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 2.36,
+    "currency": "USD",
+    "discountPercentage": 93,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540586-8-3-oz-sir-kensington-s-everything-sauce-garlic-or-gochujang-2-36-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "8.3-Oz Sir Kensington's Everything Sauce (Garlic or Gochujang) $2.36 w/ S&S + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 331,
+    "title": "عرض Slickdeals: 45L Carhartt Nylon Internal Frame Hiking Backpack (Carhartt Brown) $109.99 + Free Shipping",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540457-45l-carhartt-nylon-internal-frame-hiking-backpack-carhartt-brown-109-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "45L Carhartt Nylon Internal Frame Hiking Backpack (Carhartt Brown) $109.99 + Free Shipping"
+  },
+  {
+    "id": 332,
+    "title": "عرض Walmart: Fruit of the Loom Men's Microsuede Clog Slippers w/ Sherpa Lining (Black Or Brown) $6.99 + Free Shipping w/ Walmart+ or on $35+",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 6.99,
+    "currency": "USD",
+    "discountPercentage": 80,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20540016-fruit-of-the-loom-men-s-microsuede-clog-slippers-w-sherpa-lining-black-or-brown-6-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Fruit of the Loom Men's Microsuede Clog Slippers w/ Sherpa Lining (Black Or Brown) $6.99 + Free Shipping w/ Walmart+ or on $35+"
+  },
+  {
+    "id": 333,
+    "title": "عرض Amazon: 16.1-Oz Campbell's Protein Soup (Homestyle Chicken & Rotini or Italian Style Wedding) & More from $1.35 w/ S&S + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 1.35,
+    "currency": "USD",
+    "discountPercentage": 95,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20539842-16-1-oz-campbell-s-protein-soup-homestyle-chicken-rotini-or-italian-style-wedding-more-from-1-35-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "16.1-Oz Campbell's Protein Soup (Homestyle Chicken & Rotini or Italian Style Wedding) & More from $1.35 w/ S&S + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 334,
+    "title": "عرض eBay: ECO-WORTHY 24V 100Ah LiFePO4 Battery & 3KW Pure Sine Wave Inverter Charger Kit $575.99 + Free Shipping",
+    "store": "eBay",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 719.99,
+    "discountedPrice": 575.99,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20539353-eco-worthy-24v-100ah-lifepo4-battery-3kw-pure-sine-wave-inverter-charger-kit-575-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 719.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "ECO-WORTHY 24V 100Ah LiFePO4 Battery & 3KW Pure Sine Wave Inverter Charger Kit $575.99 + Free Shipping"
+  },
+  {
+    "id": 335,
+    "title": "عرض B&H: ASUS Republic of Gamers Strix OLED XG27AQWMG 27\" 1440p HDR 280 Hz Gaming Monitor - $399 @B&H Photo",
+    "store": "B&H",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20539341-asus-republic-of-gamers-strix-oled-xg27aqwmg-27-1440p-hdr-280-hz-gaming-monitor-399-b-h-photo?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر B&H لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "ASUS Republic of Gamers Strix OLED XG27AQWMG 27\" 1440p HDR 280 Hz Gaming Monitor - $399 @B&H Photo"
+  },
+  {
+    "id": 336,
+    "title": "عرض Walmart: Ugreen Revodok Pro 312 12-in-1 Docking Station w/ Triple Monitor, Dual HDMI & DisplayPort 8K, 100W PD & 10Gbps $99.99 + Free Shipping",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20539275-ugreen-revodok-pro-312-12-in-1-docking-station-w-triple-monitor-dual-hdmi-displayport-8k-100w-pd-10gbps-99-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Ugreen Revodok Pro 312 12-in-1 Docking Station w/ Triple Monitor, Dual HDMI & DisplayPort 8K, 100W PD & 10Gbps $99.99 + Free Shipping"
+  },
+  {
     "id": 306,
     "title": "عرض Amazon: 151-Pc LEGO Star Wars Clone Shock Trooper Mech Building Set (75448) $9.60",
     "store": "Amazon",
@@ -2173,451 +2616,5 @@
       "متاح عبر متجر Target لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "42-Pc LEGO Harry Potter Dumbledore's Office Building Set (30724) $4 + Free Store Pickup"
-  },
-  {
-    "id": 224,
-    "title": "عرض Best Buy: 55\" Pioneer 4K UHD Smart Roku TV $180 + Free S&H",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 180.0,
-    "discountedPrice": 179.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20528031-pioneer-55-class-led-4k-uhd-smart-roku-tv-179-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 180.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "55\" Pioneer 4K UHD Smart Roku TV $180 + Free S&H"
-  },
-  {
-    "id": 225,
-    "title": "عرض Slickdeals: 45mm Garmin Instinct 2 Solar Rugged Outdoor GPS Smartwatch (Graphite) $200 + Free S&H w/ Prime",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 266.67,
-    "discountedPrice": 200.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20529777-new-garmin-instinct-2-solar-rugged-outdoor-watch-with-gps-199-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 266.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "45mm Garmin Instinct 2 Solar Rugged Outdoor GPS Smartwatch (Graphite) $200 + Free S&H w/ Prime"
-  },
-  {
-    "id": 226,
-    "title": "عرض Amazon: Predator 4-Movie Collection (4K Ultra HD + Blu-ray + Digital) $28.50 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 28.5,
-    "discountedPrice": 28.48,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20529228-predator-4-movie-collection-4k-ultra-hd-blu-ray-digital-28-48-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 28.5
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Predator 4-Movie Collection (4K Ultra HD + Blu-ray + Digital) $28.50 + Free S&H"
-  },
-  {
-    "id": 227,
-    "title": "عرض eBay: 5x 1kg ELEGOO PLA, PLA+, Rapid PLA+, ASA, & More 3D Printer Filament Rolls from $39.80 + Free S&H",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 53.07,
-    "discountedPrice": 39.8,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20529525-5x-1kg-elegoo-pla-pla-rapid-pla-asa-more-3d-printer-filament-rolls-from-39-80-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 53.07
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "5x 1kg ELEGOO PLA, PLA+, Rapid PLA+, ASA, & More 3D Printer Filament Rolls from $39.80 + Free S&H"
-  },
-  {
-    "id": 228,
-    "title": "عرض Amazon: DJI Neo w/ 3x Batteries & 2-Way Charging Hub (Controller-Free) $199 & More + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20520459-dji-neo-w-3x-batteries-2-way-charging-hub-controller-free-199-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "DJI Neo w/ 3x Batteries & 2-Way Charging Hub (Controller-Free) $199 & More + Free S&H"
-  },
-  {
-    "id": 229,
-    "title": "عرض Amazon: 13-Pc NEROSUN Wooden Christmas Nativity Scene Set $8",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 15.99,
-    "discountedPrice": 8.0,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20529906-nerosun-13-piece-wooden-christmas-nativity-scene-set-7-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 15.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "13-Pc NEROSUN Wooden Christmas Nativity Scene Set $8"
-  },
-  {
-    "id": 230,
-    "title": "عرض Slickdeals: GOOLOO 4000A Jump Starter w/ 100W Charging $70 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 93.33,
-    "discountedPrice": 70.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "30OFFGT4000S",
-    "affiliateUrl": "https://slickdeals.net/f/20511525-gooloo-gt4000s-12v-4000a-peak-jump-starter-with-100w-two-way-fast-charging-69-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 93.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود 30OFFGT4000S عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "GOOLOO 4000A Jump Starter w/ 100W Charging $70 + Free S&H"
-  },
-  {
-    "id": 231,
-    "title": "عرض Slickdeals: $19.98, Lowe's, Kobalt 8 -Piece Set Hex impact sockets, metric or SAE, Cr-Mo",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20532708-19-98-lowe-s-kobalt-8-piece-set-hex-impact-sockets-metric-or-sae-cr-mo?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$19.98, Lowe's, Kobalt 8 -Piece Set Hex impact sockets, metric or SAE, Cr-Mo"
-  },
-  {
-    "id": 232,
-    "title": "عرض Walmart: 16\" MSI Crosshair QHD 240Hz Gaming Laptop: Intel i7-14650HX, RTX 5070, 16GB RAM, 512GB SSD (2026) $1199 @Walmart",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20532633-16-msi-crosshair-qhd-240hz-gaming-laptop-intel-i7-14650hx-rtx-5070-16gb-ram-512gb-ssd-2026-1199-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "16\" MSI Crosshair QHD 240Hz Gaming Laptop: Intel i7-14650HX, RTX 5070, 16GB RAM, 512GB SSD (2026) $1199 @Walmart"
-  },
-  {
-    "id": 233,
-    "title": "عرض Slickdeals: BestBuy YMMV Acer - Chromebook Plus Spin 514 14\" 2K 2-in-1 Touchscreen Laptop MediaTek Kompanio Ultra Series 2025 12GB Memory 256 GB Storage - Platinum Silver Open Box Fair $382.99",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 510.65,
-    "discountedPrice": 382.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20532513-bestbuy-ymmv-acer-chromebook-plus-spin-514-14-2k-2-in-1-touchscreen-laptop-mediatek-kompanio-ultra-series-2025-12gb-memory-256-gb-storage-platinum-silver-open-box-fair-382-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 510.65
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "BestBuy YMMV Acer - Chromebook Plus Spin 514 14\" 2K 2-in-1 Touchscreen Laptop MediaTek Kompanio Ultra Series 2025 12GB Memory 256 GB Storage - Platinum Silver Open Box Fair $382.99"
-  },
-  {
-    "id": 234,
-    "title": "عرض Lenovo: $1099.99 Lenovo Legion 5a 15.3\" WQXGA OLED 165Hz Gaming Laptop AMD Ryzen 7 253 NVIDIA GeForce RTX 5050 16GB RAM 512GB SSD 2560 x 1600 Backlit Keyboard - Eclipse Black",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1466.65,
-    "discountedPrice": 1099.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20531916-1099-99-lenovo-legion-5a-15-3-wqxga-oled-165hz-gaming-laptop-amd-ryzen-7-253-nvidia-geforce-rtx-5050-16gb-ram-512gb-ssd-2560-x-1600-backlit-keyboard-eclipse-black?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1466.65
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$1099.99 Lenovo Legion 5a 15.3\" WQXGA OLED 165Hz Gaming Laptop AMD Ryzen 7 253 NVIDIA GeForce RTX 5050 16GB RAM 512GB SSD 2560 x 1600 Backlit Keyboard - Eclipse Black"
-  },
-  {
-    "id": 235,
-    "title": "عرض Walmart: Split Fiction (PS5) $24.97 + Free Shipping w/ Walmart+ or on $35+",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 24.97,
-    "currency": "USD",
-    "discountPercentage": 29,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20531829-split-fiction-ps5-24-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Split Fiction (PS5) $24.97 + Free Shipping w/ Walmart+ or on $35+"
-  },
-  {
-    "id": 236,
-    "title": "عرض eBay: Refurb: eufy Security SoloCam S3 Solar 3K Dual-Cam Outdoor Security Camera $76 + Free Shipping",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 94.99,
-    "discountedPrice": 76.0,
-    "currency": "USD",
-    "discountPercentage": 20,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20531787-refurb-eufy-security-solocam-s3-solar-3k-dual-cam-outdoor-security-camera-76-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 94.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Refurb: eufy Security SoloCam S3 Solar 3K Dual-Cam Outdoor Security Camera $76 + Free Shipping"
-  },
-  {
-    "id": 237,
-    "title": "عرض Amazon: [EPP/EDU] 27\" Samsung Odyssey G30H 1080p 200Hz IPS Gaming Monitor $117 + Free Shipping",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 117.0,
-    "discountedPrice": 116.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20531184-epp-edu-27-samsung-odyssey-g30h-1080p-200hz-ips-gaming-monitor-117-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 117.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "[EPP/EDU] 27\" Samsung Odyssey G30H 1080p 200Hz IPS Gaming Monitor $117 + Free Shipping"
-  },
-  {
-    "id": 238,
-    "title": "عرض Apple: Apple MacBook Pro Laptop: 14.2\", (Early 2026), Nano Textured, M5 Pro (18C/20C), 64GB RAM, 2TB SSD $3284.99",
-    "store": "Apple",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20531109-apple-macbook-pro-laptop-14-2-early-2026-nano-textured-m5-pro-18c-20c-64gb-ram-2tb-ssd-3284-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Apple MacBook Pro Laptop: 14.2\", (Early 2026), Nano Textured, M5 Pro (18C/20C), 64GB RAM, 2TB SSD $3284.99"
-  },
-  {
-    "id": 239,
-    "title": "عرض Slickdeals: Meross Smart Home Energy Monitor w/ Real-Time Power & Cost Tracking $159.98",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20530953-meross-smart-home-energy-monitor-w-real-time-power-cost-tracking-159-98?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Meross Smart Home Energy Monitor w/ Real-Time Power & Cost Tracking $159.98"
-  },
-  {
-    "id": 201,
-    "title": "عرض Amazon: Waterdrop M6SL Mineral Reverse Osmosis Countertop Water Filter w/ Glass Pitcher $236.55 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 236.55,
-    "discountedPrice": 236.54,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": "RK9CEIHA",
-    "affiliateUrl": "https://slickdeals.net/f/20508276-waterdrop-m6sl-mineral-reverse-osmosis-countertop-water-filter-w-glass-pitcher-236-54-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 236.55
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود RK9CEIHA عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Waterdrop M6SL Mineral Reverse Osmosis Countertop Water Filter w/ Glass Pitcher $236.55 + Free S&H"
   }
 ]
