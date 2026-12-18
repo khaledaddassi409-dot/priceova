@@ -1,5 +1,374 @@
 [
   {
+    "id": 447,
+    "title": "عرض Slickdeals: Select Cash App Accounts: Savings at PlayStation Store 25% Off (Max $30)",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 40.0,
+    "discountedPrice": 30.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": "GOING",
+    "affiliateUrl": "https://slickdeals.net/f/20550144-cash-app-offering-25-off-anything-at-playstation-store-max-30-ymmv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 40.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود GOING عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Select Cash App Accounts: Savings at PlayStation Store 25% Off (Max $30)"
+  },
+  {
+    "id": 448,
+    "title": "عرض Amazon: 24-Pack 8-Oz V8 Energy Drinks (various) $11.35 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 18.92,
+    "discountedPrice": 11.35,
+    "currency": "USD",
+    "discountPercentage": 40,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20546481-24-pack-8-oz-v8-energy-drinks-orange-pineapple-or-peach-mango-orange-pineapple-variety-pack-11-35-0-47-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 18.92
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "24-Pack 8-Oz V8 Energy Drinks (various) $11.35 w/ S&S"
+  },
+  {
+    "id": 449,
+    "title": "عرض Adidas: adidas Men's X_PLR Path Shoes (Size 10.5 or 11, Black) $22.40 + Free S&H",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 28.0,
+    "discountedPrice": 22.4,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20549748-adidas-men-s-x-plr-path-shoes-size-10-12-core-black-22-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 28.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "adidas Men's X_PLR Path Shoes (Size 10.5 or 11, Black) $22.40 + Free S&H"
+  },
+  {
+    "id": 450,
+    "title": "عرض Amazon: 28-Ct Duracell Optimum AA Batteries w/ Power Boost $18.40 + Free S&H w/ Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 22.99,
+    "discountedPrice": 18.4,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20540640-28-count-duracell-optimum-aa-batteries-w-power-boost-18-39-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 22.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "28-Ct Duracell Optimum AA Batteries w/ Power Boost $18.40 + Free S&H w/ Prime"
+  },
+  {
+    "id": 451,
+    "title": "عرض Slickdeals: Under Armour Men's Vanish Energy Short Sleeve T-Shirt (Black) $9.10 + Free S&H",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 13.0,
+    "discountedPrice": 9.1,
+    "currency": "USD",
+    "discountPercentage": 30,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20549160-under-armour-men-s-vanish-energy-short-sleeve-t-shirt-black-9-10-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 13.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Under Armour Men's Vanish Energy Short Sleeve T-Shirt (Black) $9.10 + Free S&H"
+  },
+  {
+    "id": 452,
+    "title": "عرض Slickdeals: 5-Lbs Lindt Classic Recipe Crunchy White Chocolate Mini Bars (Bulk) $25 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20548098-5lbs-lindt-classic-recipe-crunchy-white-chocolate-mini-bars-bulk-25-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "5-Lbs Lindt Classic Recipe Crunchy White Chocolate Mini Bars (Bulk) $25 + Free S&H"
+  },
+  {
+    "id": 453,
+    "title": "عرض Walmart: Contixo F33 Vortex 4K GPS Drone w/ 2-Axis Gimbal (Dark Gray) $600 + Free S&H",
+    "store": "Walmart",
+    "category": "travel",
+    "region": "usa",
+    "originalPrice": 600.0,
+    "discountedPrice": 599.98,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20518377-contixo-f33-vortex-4k-gps-drone-w-2-axis-gimbal-5-5-hd-touchscreen-remote-42-min-flight-time-dark-gray-649-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 600.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Contixo F33 Vortex 4K GPS Drone w/ 2-Axis Gimbal (Dark Gray) $600 + Free S&H"
+  },
+  {
+    "id": 454,
+    "title": "عرض Slickdeals: 40-Pc HOTO Household Tool Kit w/ LED Electric Screwdriver $33.10 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 33.12,
+    "discountedPrice": 33.1,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20550879-hoto-40-piece-household-tool-kit-with-led-electric-screwdriver-3-torque-modes-33-12-at-vipoutlet-via-ebay?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 33.12
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "40-Pc HOTO Household Tool Kit w/ LED Electric Screwdriver $33.10 + Free S&H"
+  },
+  {
+    "id": 455,
+    "title": "عرض Adidas: adidas Men's Trefoil Essentials Pants (Grey Strata) $16.80 + Free S&H",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 21.0,
+    "discountedPrice": 16.8,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20538708-adidas-men-trefoil-essentials-pants-grey-strata-19-2-at-adidas-via-ebay?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 21.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "adidas Men's Trefoil Essentials Pants (Grey Strata) $16.80 + Free S&H"
+  },
+  {
+    "id": 456,
+    "title": "عرض eBay: Creality Space Pi X4L 4-Bay Filament Dryer Box $72 + Free S&H",
+    "store": "eBay",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 72.0,
+    "discountedPrice": 71.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20548221-creality-space-pi-x4l-4-bay-filament-dryer-box-71-99-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 72.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Creality Space Pi X4L 4-Bay Filament Dryer Box $72 + Free S&H"
+  },
+  {
+    "id": 457,
+    "title": "عرض Amazon: Tecknet X27 Bone Conduction Bluetooth 6.0 Open-Ear Headphones w/ IPX5 & 10H Playtime (Black) $9.99 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 9.99,
+    "currency": "USD",
+    "discountPercentage": 71,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20552088-tecknet-x27-bone-conduction-bluetooth-6-0-open-ear-headphones-w-ipx5-10h-playtime-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Tecknet X27 Bone Conduction Bluetooth 6.0 Open-Ear Headphones w/ IPX5 & 10H Playtime (Black) $9.99 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 458,
+    "title": "عرض Macy's: Lacoste Kids' Core Croc Snapback Cap (Beige or Pink) $11.46 + Free Store Pickup at Macy's or Free Shipping on $39+",
+    "store": "Macy's",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 39.0,
+    "discountedPrice": 11.46,
+    "currency": "USD",
+    "discountPercentage": 71,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20551794-lacoste-kids-core-croc-snapback-cap-beige-or-pink-11-46-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 39.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Macy's لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Lacoste Kids' Core Croc Snapback Cap (Beige or Pink) $11.46 + Free Store Pickup at Macy's or Free Shipping on $39+"
+  },
+  {
+    "id": 459,
+    "title": "عرض Best Buy: Dell - XPS 13.4\" 3K Touchscreen Laptop - Intel Core 5 Series 3 320 - 16GB, 512GB $700 at Best Buy via eBay",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20550816-dell-xps-13-4-3k-touchscreen-laptop-intel-core-5-series-3-320-16gb-512gb-700-at-best-buy-via-ebay?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Dell - XPS 13.4\" 3K Touchscreen Laptop - Intel Core 5 Series 3 320 - 16GB, 512GB $700 at Best Buy via eBay"
+  },
+  {
+    "id": 460,
+    "title": "عرض Amazon: Unicorn Overlord - PlayStation 5 [Physical] $19.99 + Free Shipping w/Prime or $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 19.99,
+    "currency": "USD",
+    "discountPercentage": 43,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20550087-unicorn-overlord-playstation-5-physical-19-99-free-shipping-w-prime-or-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Unicorn Overlord - PlayStation 5 [Physical] $19.99 + Free Shipping w/Prime or $35+"
+  },
+  {
     "id": 431,
     "title": "عرض Adidas: adidas Men's Dropset Control Training Shoes (Black / White / Red) $31.50 + Free S&H",
     "store": "Adidas",
@@ -2249,372 +2618,5 @@
       "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Select EPP/EDU: 256GB 14.6\" Galaxy Tab S12 Ultra $815 + Free S&H"
-  },
-  {
-    "id": 360,
-    "title": "عرض Amazon: Amazon: Select Beverages (Barq's, BODYARMOR Coca-Cola, Fanta & More) $10 Off $40 or $20 Off $40 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 40.0,
-    "discountedPrice": 10.0,
-    "currency": "USD",
-    "discountPercentage": 75,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20538462-amazon-select-beverages-barq-s-bodyarmor-coca-cola-fanta-more-10-off-40-or-20-off-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 40.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Amazon: Select Beverages (Barq's, BODYARMOR Coca-Cola, Fanta & More) $10 Off $40 or $20 Off $40 + Free S&H"
-  },
-  {
-    "id": 361,
-    "title": "عرض Adidas: adidas Men's or Women's JUMP HOOK Shoes (Core Black / Cloud White / Warm Vanilla) $21.7",
-    "store": "Adidas",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20543595-adidas-men-s-or-women-s-jump-hook-shoes-core-black-cloud-white-warm-vanilla-21-7?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "adidas Men's or Women's JUMP HOOK Shoes (Core Black / Cloud White / Warm Vanilla) $21.7"
-  },
-  {
-    "id": 362,
-    "title": "عرض Amazon: Wegear 140W 4-Port GaN USB-C Laptop Charger (2 colors) $20.99 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 20.99,
-    "currency": "USD",
-    "discountPercentage": 40,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20543313-wegear-140w-4-port-gan-usb-c-laptop-charger-2-colors-20-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Wegear 140W 4-Port GaN USB-C Laptop Charger (2 colors) $20.99 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 363,
-    "title": "عرض Amazon: 2-Count 45W wegear Nano Foldable USB-C Wall Chargers (Black or White) $11.99 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 11.99,
-    "currency": "USD",
-    "discountPercentage": 66,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20542557-2-count-45w-wegear-nano-foldable-usb-c-wall-chargers-black-or-white-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "2-Count 45W wegear Nano Foldable USB-C Wall Chargers (Black or White) $11.99 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 364,
-    "title": "عرض Lenovo: BestBuy YMMV Lenovo - LOQ 15.6\" 2K Gaming Laptop - Core i7 13650HX (2023) - 16GB Memory - NVIDIA GeForce RTX 5060 - 512GB Storage - Eclipse Black open box fair $943.99",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1258.65,
-    "discountedPrice": 943.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20542548-bestbuy-ymmv-lenovo-loq-15-6-2k-gaming-laptop-core-i7-13650hx-2023-16gb-memory-nvidia-geforce-rtx-5060-512gb-storage-eclipse-black-open-box-fair-943-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1258.65
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "BestBuy YMMV Lenovo - LOQ 15.6\" 2K Gaming Laptop - Core i7 13650HX (2023) - 16GB Memory - NVIDIA GeForce RTX 5060 - 512GB Storage - Eclipse Black open box fair $943.99"
-  },
-  {
-    "id": 365,
-    "title": "عرض Lenovo: Lenovo V15 Gen 4 Laptop: 15.6\" 1080p, Ryzen 5 5625U, 16GB RAM, 512GB SSD $499 + Free S/H",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20542392-lenovo-v15-gen-4-laptop-15-6-1080p-ryzen-5-5625u-16gb-ram-512gb-ssd-499-free-s-h?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Lenovo V15 Gen 4 Laptop: 15.6\" 1080p, Ryzen 5 5625U, 16GB RAM, 512GB SSD $499 + Free S/H"
-  },
-  {
-    "id": 366,
-    "title": "عرض Amazon: Bose QuietComfort 2nd Gen Wireless Over-Ear ANC Headphones (Various) $199 + Free Shipping",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20541822-bose-quietcomfort-2nd-gen-wireless-over-ear-anc-headphones-various-199-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Bose QuietComfort 2nd Gen Wireless Over-Ear ANC Headphones (Various) $199 + Free Shipping"
-  },
-  {
-    "id": 367,
-    "title": "عرض Walmart: Fandango eGift Cards $20/$25 or $40/$50 @ Walmart",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 25.0,
-    "discountedPrice": 20.0,
-    "currency": "USD",
-    "discountPercentage": 20,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20541501-fandango-egift-cards-20-25-or-40-50-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 25.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Fandango eGift Cards $20/$25 or $40/$50 @ Walmart"
-  },
-  {
-    "id": 368,
-    "title": "عرض Amazon: 1.75mm 1-Kg Creality Hyper PLA 3D Printer Filament (Peri Blue or Grey) $9.49 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 9.49,
-    "currency": "USD",
-    "discountPercentage": 73,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20541396-1-75mm-1-kg-creality-hyper-pla-3d-printer-filament-peri-blue-or-grey-9-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "1.75mm 1-Kg Creality Hyper PLA 3D Printer Filament (Peri Blue or Grey) $9.49 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 369,
-    "title": "عرض Amazon: Sonic Frontiers (PS5) $13 + Free Shipping w/ Prime or on orders over $35",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 13.0,
-    "currency": "USD",
-    "discountPercentage": 63,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20541336-sonic-frontiers-ps5-13-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Sonic Frontiers (PS5) $13 + Free Shipping w/ Prime or on orders over $35"
-  },
-  {
-    "id": 337,
-    "title": "عرض eBay: Crocs Adult Baya Lined Clogs (various colors/sizes) $24 + Free S&H",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 24.0,
-    "discountedPrice": 23.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20533137-crocs-adult-baya-lined-clogs-23-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 24.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Crocs Adult Baya Lined Clogs (various colors/sizes) $24 + Free S&H"
-  },
-  {
-    "id": 338,
-    "title": "عرض Amazon: PC Gaming Accessories: Razer Wolverine V2 Chroma Controller $104 & More + Free S&H w/ Prime",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 130.0,
-    "discountedPrice": 104.0,
-    "currency": "USD",
-    "discountPercentage": 20,
-    "couponCode": "PCGAMING",
-    "affiliateUrl": "https://slickdeals.net/f/20534643-pc-gaming-accessories-razer-wolverine-v2-chroma-controller-104-more-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 130.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود PCGAMING عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "PC Gaming Accessories: Razer Wolverine V2 Chroma Controller $104 & More + Free S&H w/ Prime"
-  },
-  {
-    "id": 339,
-    "title": "عرض Target: 46mm Apple Watch Series 11 GPS + Cellular Slate Titanium Case w/ Black Sport Band $350 + Free S&H",
-    "store": "Target",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 399.99,
-    "discountedPrice": 350.0,
-    "currency": "USD",
-    "discountPercentage": 12,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20539710-46mm-apple-watch-series-11-gps-cellular-slate-titanium-case-w-black-sport-band-350-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 399.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Target لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "46mm Apple Watch Series 11 GPS + Cellular Slate Titanium Case w/ Black Sport Band $350 + Free S&H"
-  },
-  {
-    "id": 340,
-    "title": "عرض Amazon: Yeti Tundra 45 Rotomolded Hard Insulated Ice Chest Cooler (Pace Purple/Blue) $211.25 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20532093-yeti-tundra-45-rotomolded-hard-cooler-pace-purple-blue-211-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Yeti Tundra 45 Rotomolded Hard Insulated Ice Chest Cooler (Pace Purple/Blue) $211.25 + Free S&H"
   }
 ]
