@@ -1,5 +1,343 @@
 [
   {
+    "id": 593,
+    "title": "عرض Amazon: 50-Ct Ziploc Gallon Produce Storage Bags $1.65 w/ S&S",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 2.33,
+    "discountedPrice": 1.65,
+    "currency": "USD",
+    "discountPercentage": 29,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20562903-50-count-ziploc-produce-storage-bags-1-63-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 2.33
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "50-Ct Ziploc Gallon Produce Storage Bags $1.65 w/ S&S"
+  },
+  {
+    "id": 594,
+    "title": "عرض Slickdeals: Great Clips Haircut Coupon (Participating U.S. Stores) $5 Off (Use Within 2 Weeks)",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20561688-great-clips-haircut-coupon-participating-u-s-stores-5-off?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Great Clips Haircut Coupon (Participating U.S. Stores) $5 Off (Use Within 2 Weeks)"
+  },
+  {
+    "id": 595,
+    "title": "عرض Amazon: Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV $25",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 25.0,
+    "discountedPrice": 24.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20550990-logitech-k400-plus-wireless-touch-tv-keyboard-for-pc-connected-tv-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 25.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV $25"
+  },
+  {
+    "id": 596,
+    "title": "عرض Amazon: TheraGun Therabody Relief Handheld Percussion Massage Gun $95 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 99.99,
+    "discountedPrice": 95.0,
+    "currency": "USD",
+    "discountPercentage": 5,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20553429-99-99-theragun-therabody-relief-handheld-percussion-massage-gun-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 99.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "TheraGun Therabody Relief Handheld Percussion Massage Gun $95 + Free S&H"
+  },
+  {
+    "id": 597,
+    "title": "عرض Walmart: Costway Narrow Bathroom Storage Cabinet (2 Colors, 7\" Wide) from $44.50 + Free S&H",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 44.5,
+    "discountedPrice": 44.49,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20561658-costway-7-4-tier-narrow-bathroom-storage-cabinet-w-slide-out-drawers-black-44-49-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 44.5
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Costway Narrow Bathroom Storage Cabinet (2 Colors, 7\" Wide) from $44.50 + Free S&H"
+  },
+  {
+    "id": 598,
+    "title": "عرض Amazon: Select Accounts: 72-Ct TUMS Ultra Strength Antacid Chewable Tablets $2.85 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 3.8,
+    "discountedPrice": 2.85,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20562279-72-count-tums-ultra-strength-antacid-chewable-tablets-assorted-berries-2-83-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 3.8
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Accounts: 72-Ct TUMS Ultra Strength Antacid Chewable Tablets $2.85 w/ S&S"
+  },
+  {
+    "id": 599,
+    "title": "عرض Amazon: Prime Members: 8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller $16 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 16.0,
+    "discountedPrice": 15.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20560746-prime-15-99-8bitdo-micro-bluetooth-gamepad-pocket-sized-mini-controller-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 16.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Prime Members: 8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller $16 + Free S&H"
+  },
+  {
+    "id": 600,
+    "title": "عرض Slickdeals: Tomb Raider: Definitive Survivor Trilogy (PS4 Digital Download) $5",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 5.0,
+    "discountedPrice": 4.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20550336-tomb-raider-definitive-survivor-trilogy-ps4-digital-download-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Tomb Raider: Definitive Survivor Trilogy (PS4 Digital Download) $5"
+  },
+  {
+    "id": 601,
+    "title": "عرض Amazon: Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 11.99,
+    "discountedPrice": 7.0,
+    "currency": "USD",
+    "discountPercentage": 42,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20503749-disney-marvel-spider-man-toddler-clogs-4-colors-7?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 11.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7"
+  },
+  {
+    "id": 602,
+    "title": "عرض Slickdeals: Mass Effect Legendary Edition (PS4 Digital Download) $6",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 6.0,
+    "discountedPrice": 5.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20552925-5-99-mass-effect-legendary-edition-ps4-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 6.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Mass Effect Legendary Edition (PS4 Digital Download) $6"
+  },
+  {
+    "id": 603,
+    "title": "عرض Slickdeals: Nice! Whole or Deluxe Nuts, 16oz (various) - $5.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 7.49,
+    "discountedPrice": 5.99,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20562729-nice-whole-or-deluxe-nuts-16oz-various-5-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 7.49
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Nice! Whole or Deluxe Nuts, 16oz (various) - $5.99"
+  },
+  {
+    "id": 604,
+    "title": "عرض Amazon: The North Face Women's Vault Everyday 26L Backpack w/ 15\" Laptop Sleeve (Lali Guran/Rhododendron) $34.10 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 34.1,
+    "currency": "USD",
+    "discountPercentage": 3,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20562081-the-north-face-women-s-vault-everyday-26l-backpack-w-15-laptop-sleeve-lali-guran-rhododendron-34-10-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "The North Face Women's Vault Everyday 26L Backpack w/ 15\" Laptop Sleeve (Lali Guran/Rhododendron) $34.10 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 605,
+    "title": "عرض Amazon: The North Face Women's Isabella 3.0 20L Backpack w/ 16\" Laptop Sleeve (Gardenia White Dark Heather/Gravel) $28.66 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 28.66,
+    "currency": "USD",
+    "discountPercentage": 18,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20562027-the-north-face-women-s-isabella-3-0-20l-backpack-w-16-laptop-sleeve-gardenia-white-dark-heather-gravel-28-66-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "The North Face Women's Isabella 3.0 20L Backpack w/ 16\" Laptop Sleeve (Gardenia White Dark Heather/Gravel) $28.66 + Free Shipping w/ Prime or on $35+"
+  },
+  {
     "id": 579,
     "title": "عرض Amazon: 6-Ct 22-Oz Spray N' Wash Laundry Stain Remover Spray Bottles $8.65 w/ S&S",
     "store": "Amazon",
@@ -2274,344 +2612,5 @@
       "أدخل الكود FBIMWNJ6 عند إتمام الدفع لتفعيل الخصم"
     ],
     "sourceTitle": "Fanttik Slim V8 Apex 4-in-1 Cordless Car Vacuum (4 Colors) $52 + Free S&H"
-  },
-  {
-    "id": 506,
-    "title": "عرض Slickdeals: Select DoorDash DashPass Members: Select eGift Cards (Xbox, Google Play & More) 20% Off",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 80.0,
-    "currency": "USD",
-    "discountPercentage": 20,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20556048-select-doordash-dashpass-members-20-off-flash-sale-on-select-digital-gift-cards-xbox-google-play-ulta-beauty-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select DoorDash DashPass Members: Select eGift Cards (Xbox, Google Play & More) 20% Off"
-  },
-  {
-    "id": 507,
-    "title": "عرض Slickdeals: Samsung EDU/EPP Galaxy S26 256 GB $549.99 or less",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 733.32,
-    "discountedPrice": 549.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20556141-samsung-edu-epp-galaxy-s26-256-gb-549-99-or-less?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 733.32
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Samsung EDU/EPP Galaxy S26 256 GB $549.99 or less"
-  },
-  {
-    "id": 508,
-    "title": "عرض Slickdeals: Popeyes: 12-Pc Wings (Boneless or Bone-In) or 12-Pc Tenders (3 Flavors) $12 + Free Pickup",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20556072-popeyes-12-pc-wings-boneless-or-bone-in-or-12-pc-tenders-3-flavors-12-free-pickup?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Popeyes: 12-Pc Wings (Boneless or Bone-In) or 12-Pc Tenders (3 Flavors) $12 + Free Pickup"
-  },
-  {
-    "id": 509,
-    "title": "عرض Walmart: 16\" MSI Crosshair Max QHD+ 240Hz Laptop: Core Ultra 7 255HX, RTX 5060, 16GB RAM, 1TB SSD (2026) $1149 @Walmart",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20556060-16-msi-crosshair-max-qhd-240hz-laptop-core-ultra-7-255hx-rtx-5060-16gb-ram-1tb-ssd-2026-1149-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "16\" MSI Crosshair Max QHD+ 240Hz Laptop: Core Ultra 7 255HX, RTX 5060, 16GB RAM, 1TB SSD (2026) $1149 @Walmart"
-  },
-  {
-    "id": 510,
-    "title": "عرض Amazon: 65W Yuncaiiz USB-C Laptop Charger w/ PD Fast Charging $10.79 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 10.79,
-    "currency": "USD",
-    "discountPercentage": 69,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20556030-65w-yuncaiiz-usb-c-laptop-charger-w-pd-fast-charging-10-79-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "65W Yuncaiiz USB-C Laptop Charger w/ PD Fast Charging $10.79 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 511,
-    "title": "عرض Walmart: MSI Cyborg: 15.6\" FHD IPS 144Hz, Intel Core 7 240H, RTX 5060, 16GB DDR5, 1TB SSD $999",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1332.0,
-    "discountedPrice": 999.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20555907-msi-cyborg-15-6-fhd-ips-144hz-intel-core-7-240h-rtx-5060-16gb-ddr5-1tb-ssd-999?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1332.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "MSI Cyborg: 15.6\" FHD IPS 144Hz, Intel Core 7 240H, RTX 5060, 16GB DDR5, 1TB SSD $999"
-  },
-  {
-    "id": 512,
-    "title": "عرض Walmart: Call of Duty: Modern Warfare 4 (PS5, Switch 2) - $39.99 or Less @ Walmart",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 53.32,
-    "discountedPrice": 39.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20555844-call-of-duty-modern-warfare-4-ps5-switch-2-39-99-or-less-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 53.32
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Call of Duty: Modern Warfare 4 (PS5, Switch 2) - $39.99 or Less @ Walmart"
-  },
-  {
-    "id": 513,
-    "title": "عرض Walmart: 15.3\" Lenovo Legion 5a WQXGA Gaming Laptop: 165Hz, OLED, Ryzen 7 250, RTX 5070, 16GB RAM, 512GB SSD $1299 @Walmart",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1732.0,
-    "discountedPrice": 1299.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20555640-15-3-lenovo-legion-5a-wqxga-gaming-laptop-165hz-oled-ryzen-7-250-rtx-5070-16gb-ram-512gb-ssd-1299-walmart?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1732.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "15.3\" Lenovo Legion 5a WQXGA Gaming Laptop: 165Hz, OLED, Ryzen 7 250, RTX 5070, 16GB RAM, 512GB SSD $1299 @Walmart"
-  },
-  {
-    "id": 514,
-    "title": "عرض eBay: Certified Refurbished: Dell Latitude 5440 14\" FHD Laptop, Intel Core i7-1365U, 32GB RAM, 256GB SSD, Win11 Pro $500 + Free Shipping",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 500.0,
-    "discountedPrice": 499.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20555508-certified-refurbished-dell-latitude-5440-14-fhd-laptop-intel-core-i7-1365u-32gb-ram-256gb-ssd-win11-pro-500-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 500.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Certified Refurbished: Dell Latitude 5440 14\" FHD Laptop, Intel Core i7-1365U, 32GB RAM, 256GB SSD, Win11 Pro $500 + Free Shipping"
-  },
-  {
-    "id": 478,
-    "title": "عرض Best Buy: HP OmniBook X 16 Laptop: 16\" FHD+ OLED Touch, Snapdragon X2 Elite, 24GB DDR5, 512GB $750 + Free S&H",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 750.0,
-    "discountedPrice": 749.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20552223-hp-omnibook-x-16-1920x1200-oled-touchscreen-laptop-w-snapdragon-x2-elite-24gb-ram-512gb-ssd-deep-espresso-749-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 750.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "HP OmniBook X 16 Laptop: 16\" FHD+ OLED Touch, Snapdragon X2 Elite, 24GB DDR5, 512GB $750 + Free S&H"
-  },
-  {
-    "id": 479,
-    "title": "عرض Apple: Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6\", 16GB RAM, 512GB SSD $999 & More + Free S&H",
-    "store": "Apple",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20553153-apple-macbook-air-m5-laptop-13-6-16gb-memory-512gb-ssd-999-more-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6\", 16GB RAM, 512GB SSD $999 & More + Free S&H"
-  },
-  {
-    "id": 480,
-    "title": "عرض Slickdeals: Acer Predator Orion Gaming PC: Ultra 7 265KF, 16GB DDR5, RTX 5060 Ti, 1TB SSD $1280 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1706.67,
-    "discountedPrice": 1280.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20552931-acer-predator-orion-gaming-desktop-intel-core-ultra-7-265kf-2024-geforce-rtx-5060-ti-16gb-vram-16gb-ddr5-memory-1tb-storage-black-1279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1706.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Acer Predator Orion Gaming PC: Ultra 7 265KF, 16GB DDR5, RTX 5060 Ti, 1TB SSD $1280 + Free S&H"
-  },
-  {
-    "id": 481,
-    "title": "عرض Lenovo: 14\" Lenovo Yoga 7a 2-in-1 Laptop: FHD+ OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB $800 + Free S&H",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20543016-lenovo-yoga-7a-2-in-1-laptop-14-1200p-oled-touch-ryzen-ai-5-430-16gb-ram-1tb-ssd-800-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "14\" Lenovo Yoga 7a 2-in-1 Laptop: FHD+ OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB $800 + Free S&H"
   }
 ]
