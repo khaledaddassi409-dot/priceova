@@ -1,5 +1,372 @@
 [
   {
+    "id": 651,
+    "title": "عرض Slickdeals: Dollar General Stores: Last-Minute Stocking Gift Cards: H&M, Chipotle, Taco Bell 10% Off & More (Valid thru 12/26)",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 90.0,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20559654-begins-12-20-dollar-general-10-off-gamestop-chipotle-wendy-s-taco-bell-gift-cards-and-more-in-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Dollar General Stores: Last-Minute Stocking Gift Cards: H&M, Chipotle, Taco Bell 10% Off & More (Valid thru 12/26)"
+  },
+  {
+    "id": 652,
+    "title": "عرض Amazon: ORICO 7-in-1 GaN Power Strip w/ Flat Plug & 3 USB Ports: 10' $11.05; 5' $9.75",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 11.05,
+    "discountedPrice": 9.75,
+    "currency": "USD",
+    "discountPercentage": 12,
+    "couponCode": "7O3PSCQ4",
+    "affiliateUrl": "https://slickdeals.net/f/20538834-orico-7-in-1-gan-power-strip-w-flat-plug-wide-spaced-outlets-3-usb-ports-9-74-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 11.05
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود 7O3PSCQ4 عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "ORICO 7-in-1 GaN Power Strip w/ Flat Plug & 3 USB Ports: 10' $11.05; 5' $9.75"
+  },
+  {
+    "id": 653,
+    "title": "عرض Amazon: Superficial Adult Party Card Game 2 for $5",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 5.0,
+    "currency": "USD",
+    "discountPercentage": 86,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20561670-superficial-adult-party-card-game-2-for-4-99-w-prime-s-h-ac?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Superficial Adult Party Card Game 2 for $5"
+  },
+  {
+    "id": 654,
+    "title": "عرض Slickdeals: Walgreens Photo Offer: 3.75\"x5.75\" Custom Bottle Photo Label $1.20 + Free Same-Day Pickup Only",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 3.99,
+    "discountedPrice": 1.2,
+    "currency": "USD",
+    "discountPercentage": 70,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20562900-walgreens-photo-offer-3-75-x5-75-custom-bottle-photo-label-1-20-free-same-day-pickup-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 3.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Walgreens Photo Offer: 3.75\"x5.75\" Custom Bottle Photo Label $1.20 + Free Same-Day Pickup Only"
+  },
+  {
+    "id": 655,
+    "title": "عرض Slickdeals: 12-Ct Charmin Mega XL Toilet Paper Rolls (Ultra Strong/Soft) + Earn $25 WG Cash 3 for $51.75 + Free Pickup",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 51.75,
+    "discountedPrice": 25.0,
+    "currency": "USD",
+    "discountPercentage": 52,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20563095-12-ct-charmin-mega-xl-toilet-paper-rolls-ultra-strong-soft-earn-25-wg-cash-3-for-51-75-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 51.75
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "12-Ct Charmin Mega XL Toilet Paper Rolls (Ultra Strong/Soft) + Earn $25 WG Cash 3 for $51.75 + Free Pickup"
+  },
+  {
+    "id": 656,
+    "title": "عرض Amazon: Google Pixel Watch 2 GPS 41mm Smartwatch in Matte Black (No Wristband/Puck Only) $58 + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566128-58-new-google-pixel-watch-2-41mm-ga05377-us-matte-black-no-wristband-puck-only-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Google Pixel Watch 2 GPS 41mm Smartwatch in Matte Black (No Wristband/Puck Only) $58 + Free S&H w/ Amazon Prime"
+  },
+  {
+    "id": 657,
+    "title": "عرض Amazon: Amazon Basics 65W 2-Port Fast Charging GaN USB-C Wall Charger (Black) $15 + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 15.0,
+    "discountedPrice": 14.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20564001-amazon-basics-65w-fast-charging-gan-usb-c-wall-charger-2-port-14-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 15.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Amazon Basics 65W 2-Port Fast Charging GaN USB-C Wall Charger (Black) $15 + Free S&H w/ Amazon Prime"
+  },
+  {
+    "id": 658,
+    "title": "عرض Amazon: Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 12.6,
+    "discountedPrice": 12.59,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20564412-hasbro-gaming-the-game-of-life-super-mario-edition-board-game-12-60?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 12.6
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60"
+  },
+  {
+    "id": 659,
+    "title": "عرض Slickdeals: Battlefield 6 (PS5 Digital Download) $17.50",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 17.5,
+    "discountedPrice": 17.49,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20552919-ps-17-49-battlefield-6-ps5-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 17.5
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Battlefield 6 (PS5 Digital Download) $17.50"
+  },
+  {
+    "id": 660,
+    "title": "عرض Amazon: Logitech G F310 Wired USB PC Gamepad Controller $10 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 10.0,
+    "discountedPrice": 9.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20554140-logitech-g-f310-wired-usb-pc-gamepad-controller-10-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Logitech G F310 Wired USB PC Gamepad Controller $10 + Free S&H"
+  },
+  {
+    "id": 661,
+    "title": "عرض Best Buy: Open Boxes: HP OmniBook X Flip (2026): 16\" FHD+ OLED Touch, Intel Core Ultra 7 355, 16GB LPDDR5, 1TB SSD $842.99",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 883.99,
+    "discountedPrice": 842.99,
+    "currency": "USD",
+    "discountPercentage": 5,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566206-open-boxes-hp-omnibook-x-flip-2026-16-fhd-oled-touch-intel-core-ultra-7-355-16gb-lpddr5-1tb-ssd-842-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 883.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Open Boxes: HP OmniBook X Flip (2026): 16\" FHD+ OLED Touch, Intel Core Ultra 7 355, 16GB LPDDR5, 1TB SSD $842.99"
+  },
+  {
+    "id": 662,
+    "title": "عرض Slickdeals: ASUS - V16 16\" 2K Gaming Laptop - Intel Core 7 Processor 240H with NVIDIA GeForce RTX 5050 - 8GB Memory - 512GB SSD - Black $899.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 899.99,
+    "discountedPrice": 849.99,
+    "currency": "USD",
+    "discountPercentage": 6,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566089-asus-v16-16-2k-gaming-laptop-intel-core-7-processor-240h-with-nvidia-geforce-rtx-5050-8gb-memory-512gb-ssd-black-899-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 899.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "ASUS - V16 16\" 2K Gaming Laptop - Intel Core 7 Processor 240H with NVIDIA GeForce RTX 5050 - 8GB Memory - 512GB SSD - Black $899.99"
+  },
+  {
+    "id": 663,
+    "title": "عرض Amazon: 100W Lisen 3-Port GaN Foldable Wall Charger w/ 240W Usb-c Cable (Grey) $23.99 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 23.99,
+    "currency": "USD",
+    "discountPercentage": 31,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20566011-100w-lisen-3-port-gan-foldable-wall-charger-w-240w-usb-c-cable-grey-23-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "100W Lisen 3-Port GaN Foldable Wall Charger w/ 240W Usb-c Cable (Grey) $23.99 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 664,
+    "title": "عرض Walmart: WORKPRO 4\" Slip Joint Pliers (Silver or Black) from $12.27 + Free Shipping w/ Walmart+ or on $35+",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 12.27,
+    "currency": "USD",
+    "discountPercentage": 65,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20565852-workpro-4-slip-joint-pliers-silver-or-black-from-12-27-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "WORKPRO 4\" Slip Joint Pliers (Silver or Black) from $12.27 + Free Shipping w/ Walmart+ or on $35+"
+  },
+  {
     "id": 636,
     "title": "عرض Amazon: Monopoly Deal NFL Edition Card Game $3.30",
     "store": "Amazon",
@@ -2240,371 +2607,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Apple MacBook Pro: 14\", M5 Pro, 24GB RAM, 2TB SSD $2499"
-  },
-  {
-    "id": 575,
-    "title": "عرض Walmart: Boys Baseball Hat (Spiderman, Avengers, or Toy Story) - $3.99",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 5.32,
-    "discountedPrice": 3.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20560893-boys-baseball-hat-spiderman-avengers-or-toy-story-3-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 5.32
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Boys Baseball Hat (Spiderman, Avengers, or Toy Story) - $3.99"
-  },
-  {
-    "id": 576,
-    "title": "عرض Amazon: $59.82* | 31L The North Face Surge Commuter Laptop Backpack (Timber Tan) at Amazon",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20560398-59-82-31l-the-north-face-surge-commuter-laptop-backpack-timber-tan-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$59.82* | 31L The North Face Surge Commuter Laptop Backpack (Timber Tan) at Amazon"
-  },
-  {
-    "id": 577,
-    "title": "عرض Slickdeals: PETSMART Stacking offers: 15% off Store Pick Up Orders PLUS $10 or $20 back in rewards points on $49 or $99 spend after 15% off",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 20.0,
-    "discountedPrice": 10.0,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559963-petsmart-stacking-offers-15-off-store-pick-up-orders-plus-10-or-20-back-in-rewards-points-on-49-or-99-spend-after-15-off?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 20.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "PETSMART Stacking offers: 15% off Store Pick Up Orders PLUS $10 or $20 back in rewards points on $49 or $99 spend after 15% off"
-  },
-  {
-    "id": 578,
-    "title": "عرض Lenovo: $1099 Lenovo Yoga 7a 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 512GB SSD Backlit Keyboard Copilot+ - Seashell",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1465.33,
-    "discountedPrice": 1099.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559618-1099-lenovo-yoga-7a-2-in-1-16-2k-oled-touchscreen-laptop-amd-ryzen-ai-7-445-24gb-ram-512gb-ssd-backlit-keyboard-copilot-seashell?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1465.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$1099 Lenovo Yoga 7a 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 512GB SSD Backlit Keyboard Copilot+ - Seashell"
-  },
-  {
-    "id": 543,
-    "title": "عرض Slickdeals: 3.81-Oz Batiste Light Dry Shampoo 2 for $2.50 & More + Free Pickup on $10+",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.0,
-    "discountedPrice": 2.5,
-    "currency": "USD",
-    "discountPercentage": 75,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20551893-batiste-dry-shampoo-3-81-oz-various-as-low-as-2-for-2-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3.81-Oz Batiste Light Dry Shampoo 2 for $2.50 & More + Free Pickup on $10+"
-  },
-  {
-    "id": 544,
-    "title": "عرض Slickdeals: DEWALT MAXFIT Right Angle Magnetic Attachment + Select Bonus Screwdriving Bits $19.95 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 19.97,
-    "discountedPrice": 19.95,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20558205-19-97-fs-hd-dewalt-maxfit-impact-right-angle-magnetic-attachment-free-30-pack-phillips-bit-or-15-pack-t25-hd?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 19.97
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "DEWALT MAXFIT Right Angle Magnetic Attachment + Select Bonus Screwdriving Bits $19.95 + Free S&H"
-  },
-  {
-    "id": 545,
-    "title": "عرض Amazon: 2-Ct Taiofan Magnetic Rechargeable Hand Warmers w/ LED Display $7",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 7.0,
-    "discountedPrice": 6.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20538585-2-pack-taiofan-magnetic-rechargeable-electric-hand-warmers-w-led-display-various-6-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 7.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "2-Ct Taiofan Magnetic Rechargeable Hand Warmers w/ LED Display $7"
-  },
-  {
-    "id": 546,
-    "title": "عرض Slickdeals: Select Google Accts: 256GB Google Pixel 11 Pro Unlocked Smartphone $674 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 674.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 89,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20552280-select-google-accts-256gb-google-pixel-11-pro-unlocked-smartphone-674-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 674.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Google Accts: 256GB Google Pixel 11 Pro Unlocked Smartphone $674 + Free S&H"
-  },
-  {
-    "id": 547,
-    "title": "عرض Amazon: Cincom Corded Electric Air Compression Leg Massager (Pair) $39 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20532636-cincom-cm-018a-calf-foot-air-compression-massager-with-3-intensity-levels-2-extension-39?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Cincom Corded Electric Air Compression Leg Massager (Pair) $39 + Free S&H"
-  },
-  {
-    "id": 548,
-    "title": "عرض Amazon: CAP Barbell Abdominal Toning Wheel $4.75",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 4.75,
-    "discountedPrice": 4.73,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559078-cap-barbell-abdominal-wheel-black-gray-4-73-free-s-h-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 4.75
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "CAP Barbell Abdominal Toning Wheel $4.75"
-  },
-  {
-    "id": 549,
-    "title": "عرض Slickdeals: New AT&T Customers via Costco: 4x Unlimited Value 2.0 + 4x 256GB iPhone 18 Pro + $400 Shop Card $100/Mo. for 36 Mos. After Bill Credits + Taxes & Fees + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 400.0,
-    "discountedPrice": 100.0,
-    "currency": "USD",
-    "discountPercentage": 75,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559723-costco-at-t-port-in-4x-iphone-18-pro-256gb-no-trade-in-4-lines-101-mo-400-shop-card?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 400.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "New AT&T Customers via Costco: 4x Unlimited Value 2.0 + 4x 256GB iPhone 18 Pro + $400 Shop Card $100/Mo. for 36 Mos. After Bill Credits + Taxes & Fees + Free S&H"
-  },
-  {
-    "id": 550,
-    "title": "عرض Walmart: 1872-Pc LEGO Icons Back to The Future Time Machine Building Set + $60 WM Cash $170 + Free S&H",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 170.0,
-    "discountedPrice": 60.0,
-    "currency": "USD",
-    "discountPercentage": 65,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559600-60-wm-cash-lego-icons-back-to-the-future-time-machine-1872-pcs-10300-170?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 170.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "1872-Pc LEGO Icons Back to The Future Time Machine Building Set + $60 WM Cash $170 + Free S&H"
-  },
-  {
-    "id": 551,
-    "title": "عرض Amazon: OCQOCQ Men's Heated Vest w/ 9 Heating Zones & 16000mAh Battery $48 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 85.99,
-    "discountedPrice": 48.0,
-    "currency": "USD",
-    "discountPercentage": 44,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20467608-men-heated-vest-with-16000mah-battery-pack-included-electric-vests-15-heating-zone-3-heating-levels-machine-washable-up-to-12h-runtime-47-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 85.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "OCQOCQ Men's Heated Vest w/ 9 Heating Zones & 16000mAh Battery $48 + Free S&H"
-  },
-  {
-    "id": 552,
-    "title": "عرض Amazon: Yeti Tundra 45 Rotomolded Hard Insulated Ice Chest Cooler (Pace Purple/Blue) $211.25 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20532093-yeti-tundra-45-rotomolded-hard-cooler-pace-purple-blue-211-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Yeti Tundra 45 Rotomolded Hard Insulated Ice Chest Cooler (Pace Purple/Blue) $211.25 + Free S&H"
   }
 ]
