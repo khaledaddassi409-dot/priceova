@@ -1,5 +1,372 @@
 [
   {
+    "id": 697,
+    "title": "عرض Nike: Nike Men's Revolution 8 Road Running Shoes (Medium Ash/Total Orange/Off Noir/Black) $42.75 + Free S&H on $50+",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 50.0,
+    "discountedPrice": 42.75,
+    "currency": "USD",
+    "discountPercentage": 14,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20568744-nike-men-s-revolution-8-road-running-shoes-medium-ash-total-orange-off-noir-black-42-73-5-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 50.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Nike Men's Revolution 8 Road Running Shoes (Medium Ash/Total Orange/Off Noir/Black) $42.75 + Free S&H on $50+"
+  },
+  {
+    "id": 698,
+    "title": "عرض Slickdeals: Costco Members: Bose QuietComfort SC Noise-Cancelling Headphones (2nd Gen) $180 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568147-costco-members-bose-quietcomfort-sc-2nd-gen-180-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Costco Members: Bose QuietComfort SC Noise-Cancelling Headphones (2nd Gen) $180 + Free S&H"
+  },
+  {
+    "id": 699,
+    "title": "عرض Slickdeals: Vans Men's or Women's Authentic Shoes (Various Colors) $25 & More + Free Pickup or Free S&H on $50+",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 50.0,
+    "discountedPrice": 25.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20570811-vans-men-s-or-women-s-authentic-shoe-various-colors-24-99-vans-women-s-super-lowpro-shoe-24-99-more-free-shipping-on-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 50.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Vans Men's or Women's Authentic Shoes (Various Colors) $25 & More + Free Pickup or Free S&H on $50+"
+  },
+  {
+    "id": 700,
+    "title": "عرض Walmart: 3-Pk Zhu Zhu Pets Aquarium Motorized Sea Creature Toys (Orca, Butterfly Fish & Narwhal) $5.10",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 5.1,
+    "discountedPrice": 5.08,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568963-zhu-zhu-pets-aquarium-3-pack-motorized-sea-creatures-orca-butterfly-fish-narwhal-5-08-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.1
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "3-Pk Zhu Zhu Pets Aquarium Motorized Sea Creature Toys (Orca, Butterfly Fish & Narwhal) $5.10"
+  },
+  {
+    "id": 701,
+    "title": "عرض Slickdeals: Milwaukee M12 12V Cordless 1/4\" Hex Screwdriver Kit w/ 1.5Ah Battery & Charger $65 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 65.0,
+    "discountedPrice": 64.97,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20570562-64-97-fs-hd-milwaukee-m12-12v-lithium-ion-cordless-1-4-in-hex-screwdriver-kit?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 65.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Milwaukee M12 12V Cordless 1/4\" Hex Screwdriver Kit w/ 1.5Ah Battery & Charger $65 + Free S&H"
+  },
+  {
+    "id": 702,
+    "title": "عرض Lenovo: 12.1\" Lenovo Idea Tab Plus 2.5K 90Hz Wi-Fi Tablet w/ 256GB UFS Storage $230 + Free S&H",
+    "store": "Lenovo",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 230.0,
+    "discountedPrice": 229.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20549265-lenovo-idea-tab-plus-12-1-2-5k-90hz-android-tablet-8gb-ram-256gb-luna-gray-229-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 230.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "12.1\" Lenovo Idea Tab Plus 2.5K 90Hz Wi-Fi Tablet w/ 256GB UFS Storage $230 + Free S&H"
+  },
+  {
+    "id": 703,
+    "title": "عرض Slickdeals: Bosch 18V Brushless Cordless 1/2\" Hammer Drill (Bare Tool) $79 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569536-bosch-18v-brushless-cordless-1-2-hammer-drill-gsb18v-800cn-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Bosch 18V Brushless Cordless 1/2\" Hammer Drill (Bare Tool) $79 + Free S&H"
+  },
+  {
+    "id": 704,
+    "title": "عرض Nike: Nike Men's Zoom Skylon 11 Shoes (2 Colors) $55.50 + Free S&H",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 73.97,
+    "discountedPrice": 55.5,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20571306-nike-men-s-zoom-skylon-11-shoes-volt-black-light-smoke-grey-metallic-silver-55-48-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 73.97
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Nike Men's Zoom Skylon 11 Shoes (2 Colors) $55.50 + Free S&H"
+  },
+  {
+    "id": 705,
+    "title": "عرض Adidas: adidas Terrex Skychaser AX5 Women's Hiking Shoes (Limited Sizes, Beige/Green) $35 + Free S&H",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 50.0,
+    "discountedPrice": 35.0,
+    "currency": "USD",
+    "discountPercentage": 30,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 50.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "adidas Terrex Skychaser AX5 Women's Hiking Shoes (Limited Sizes, Beige/Green) $35 + Free S&H"
+  },
+  {
+    "id": 706,
+    "title": "عرض Amazon: Saucony Men's Hurricane 25 Running Shoes (various) $79.95 + Free S&H",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20570583-saucony-men-s-hurricane-25-running-shoes-various-79-95-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Saucony Men's Hurricane 25 Running Shoes (various) $79.95 + Free S&H"
+  },
+  {
+    "id": 707,
+    "title": "عرض Slickdeals: Acer Swift Spin 14 AI: 14\" FHD+ IPS 120Hz Touch, Snapdragon X2 Elite X2E-78-100, 16GB LPDDR5, 512GB $799.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1066.65,
+    "discountedPrice": 799.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569530-acer-swift-spin-14-ai-14-fhd-ips-120hz-touch-snapdragon-x2-elite-x2e-78-100-16gb-lpddr5-512gb-799-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1066.65
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Acer Swift Spin 14 AI: 14\" FHD+ IPS 120Hz Touch, Snapdragon X2 Elite X2E-78-100, 16GB LPDDR5, 512GB $799.99"
+  },
+  {
+    "id": 708,
+    "title": "عرض Walmart: Reebok Unisex Adult Laredo 19.5\" Laptop Backpack, Black Camo $15",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569164-reebok-unisex-adult-laredo-19-5-laptop-backpack-black-camo-15?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Reebok Unisex Adult Laredo 19.5\" Laptop Backpack, Black Camo $15"
+  },
+  {
+    "id": 709,
+    "title": "عرض Walmart: Dash 23L Air Fryer Toaster Oven (Black) $39.84 + Free Shipping",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568912-dash-23l-air-fryer-toaster-oven-black-39-84-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Dash 23L Air Fryer Toaster Oven (Black) $39.84 + Free Shipping"
+  },
+  {
+    "id": 710,
+    "title": "عرض Amazon: Maestro (Nintendo Switch) $29.99 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 29.99,
+    "currency": "USD",
+    "discountPercentage": 14,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568213-maestro-nintendo-switch-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Maestro (Nintendo Switch) $29.99 + Free Shipping w/ Prime or on $35+"
+  },
+  {
     "id": 679,
     "title": "عرض Best Buy: FINAL FANTASY TACTICS: The Ivalice Chronicles (PS5) $25 + Free S&H",
     "store": "Best Buy",
@@ -2245,369 +2612,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Apple Airpods 5 ANC Earbuds w/ Wireless Charging Case $104 + Free S&H"
-  },
-  {
-    "id": 614,
-    "title": "عرض Amazon: The Legend of Zelda: Ocarina of Time (Switch 2) $60 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 80.0,
-    "discountedPrice": 60.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20558604-prime-members-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-59-97-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 80.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "The Legend of Zelda: Ocarina of Time (Switch 2) $60 + Free S&H"
-  },
-  {
-    "id": 615,
-    "title": "عرض Amazon: Prime Members: 8BitDo Lite 2 Bluetooth Gamepad for Switch 1/2 & Android (Blue) $18.50 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 18.5,
-    "discountedPrice": 18.49,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20560392-prime-18-49-8bitdo-lite-2-bluetooth-gamepad-for-switch-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 18.5
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Prime Members: 8BitDo Lite 2 Bluetooth Gamepad for Switch 1/2 & Android (Blue) $18.50 + Free S&H"
-  },
-  {
-    "id": 616,
-    "title": "عرض Lenovo: Lenovo - IdeaPad Slim 3 15.3\" 2k Laptop - AMD Ryzen 5 125 - 8GB, 256GB $380",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563254-lenovo-ideapad-slim-3-15-3-2k-laptop-amd-ryzen-5-125-8gb-256gb-380?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Lenovo - IdeaPad Slim 3 15.3\" 2k Laptop - AMD Ryzen 5 125 - 8GB, 256GB $380"
-  },
-  {
-    "id": 617,
-    "title": "عرض Best Buy: Dell 15: 15\" FHD+ IPS 400-nits Touch, Ryzen 7 250, 16GB DDR5, 512GB SSD $699.99",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 933.32,
-    "discountedPrice": 699.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562375-dell-15-15-fhd-ips-400-nits-touch-ryzen-7-250-16gb-ddr5-512gb-ssd-699-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 933.32
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Dell 15: 15\" FHD+ IPS 400-nits Touch, Ryzen 7 250, 16GB DDR5, 512GB SSD $699.99"
-  },
-  {
-    "id": 618,
-    "title": "عرض Walmart: LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 118.67,
-    "discountedPrice": 89.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562060-lg-27-inch-ips-gaming-monitor-fhd-155hz-1ms-g-sync-freesync-hdr10-27g41wb?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 118.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB"
-  },
-  {
-    "id": 593,
-    "title": "عرض Amazon: 50-Ct Ziploc Gallon Produce Storage Bags $1.65 w/ S&S",
-    "store": "Amazon",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 2.33,
-    "discountedPrice": 1.65,
-    "currency": "USD",
-    "discountPercentage": 29,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562903-50-count-ziploc-produce-storage-bags-1-63-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 2.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "50-Ct Ziploc Gallon Produce Storage Bags $1.65 w/ S&S"
-  },
-  {
-    "id": 594,
-    "title": "عرض Slickdeals: Great Clips Haircut Coupon (Participating U.S. Stores) $5 Off (Use Within 2 Weeks)",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561688-great-clips-haircut-coupon-participating-u-s-stores-5-off?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Great Clips Haircut Coupon (Participating U.S. Stores) $5 Off (Use Within 2 Weeks)"
-  },
-  {
-    "id": 595,
-    "title": "عرض Amazon: Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV $25",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 25.0,
-    "discountedPrice": 24.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20550990-logitech-k400-plus-wireless-touch-tv-keyboard-for-pc-connected-tv-25?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 25.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Logitech K400 Plus Wireless Touch TV Keyboard for PC-Connected TV $25"
-  },
-  {
-    "id": 596,
-    "title": "عرض Amazon: TheraGun Therabody Relief Handheld Percussion Massage Gun $95 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 99.99,
-    "discountedPrice": 95.0,
-    "currency": "USD",
-    "discountPercentage": 5,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20553429-99-99-theragun-therabody-relief-handheld-percussion-massage-gun-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 99.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "TheraGun Therabody Relief Handheld Percussion Massage Gun $95 + Free S&H"
-  },
-  {
-    "id": 597,
-    "title": "عرض Walmart: Costway Narrow Bathroom Storage Cabinet (2 Colors, 7\" Wide) from $44.50 + Free S&H",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 44.5,
-    "discountedPrice": 44.49,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561658-costway-7-4-tier-narrow-bathroom-storage-cabinet-w-slide-out-drawers-black-44-49-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 44.5
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Costway Narrow Bathroom Storage Cabinet (2 Colors, 7\" Wide) from $44.50 + Free S&H"
-  },
-  {
-    "id": 598,
-    "title": "عرض Amazon: Select Accounts: 72-Ct TUMS Ultra Strength Antacid Chewable Tablets $2.85 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 3.8,
-    "discountedPrice": 2.85,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562279-72-count-tums-ultra-strength-antacid-chewable-tablets-assorted-berries-2-83-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 3.8
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Accounts: 72-Ct TUMS Ultra Strength Antacid Chewable Tablets $2.85 w/ S&S"
-  },
-  {
-    "id": 599,
-    "title": "عرض Amazon: Prime Members: 8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller $16 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 16.0,
-    "discountedPrice": 15.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20560746-prime-15-99-8bitdo-micro-bluetooth-gamepad-pocket-sized-mini-controller-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 16.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Prime Members: 8Bitdo Micro Bluetooth Gamepad Pocket-sized Mini Controller $16 + Free S&H"
-  },
-  {
-    "id": 600,
-    "title": "عرض Slickdeals: Tomb Raider: Definitive Survivor Trilogy (PS4 Digital Download) $5",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 5.0,
-    "discountedPrice": 4.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20550336-tomb-raider-definitive-survivor-trilogy-ps4-digital-download-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 5.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Tomb Raider: Definitive Survivor Trilogy (PS4 Digital Download) $5"
-  },
-  {
-    "id": 601,
-    "title": "عرض Amazon: Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 11.99,
-    "discountedPrice": 7.0,
-    "currency": "USD",
-    "discountPercentage": 42,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20503749-disney-marvel-spider-man-toddler-clogs-4-colors-7?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 11.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7"
   }
 ]
