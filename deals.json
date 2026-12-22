@@ -1,5 +1,473 @@
 [
   {
+    "id": 679,
+    "title": "عرض Best Buy: FINAL FANTASY TACTICS: The Ivalice Chronicles (PS5) $25 + Free S&H",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 25.0,
+    "discountedPrice": 24.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566734-final-fantasy-tactics-the-ivalice-chronicles-playstation-5-24-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 25.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "FINAL FANTASY TACTICS: The Ivalice Chronicles (PS5) $25 + Free S&H"
+  },
+  {
+    "id": 680,
+    "title": "عرض Slickdeals: Grand Theft Auto VI (XSX|S Digital Key) $62.45",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 62.45,
+    "discountedPrice": 57.98,
+    "currency": "USD",
+    "discountPercentage": 7,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567655-grand-theft-auto-vi-xbox-series-x-s-57-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 62.45
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Grand Theft Auto VI (XSX|S Digital Key) $62.45"
+  },
+  {
+    "id": 681,
+    "title": "عرض Slickdeals: Sam's Club Members: $100 (4 x $25) Taco Bell Multi-Pack eGift Cards $80 (Email Delivery)",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 25.0,
+    "currency": "USD",
+    "discountPercentage": 75,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567061-79-98-sam-s-club-taco-bell-100-email-delivery-gift-card-multi-pack-4-x-25-79-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Sam's Club Members: $100 (4 x $25) Taco Bell Multi-Pack eGift Cards $80 (Email Delivery)"
+  },
+  {
+    "id": 682,
+    "title": "عرض Walmart: 2-Pc WORKPRO Auger Spiral Drill Bit Set (1.6\"x9\" & 3\"x12\") $10",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 10.0,
+    "discountedPrice": 9.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567259-workpro-2-piece-auger-drill-bit-set-1-6-x9-3-x12-9-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "2-Pc WORKPRO Auger Spiral Drill Bit Set (1.6\"x9\" & 3\"x12\") $10"
+  },
+  {
+    "id": 683,
+    "title": "عرض Apple: Apple MacBook Pro (Late 2026): 14\" PROLED XDR 120Hz, M5 Pro, 48GB RAM, 1TB SSD $3300 + Free Pickup",
+    "store": "Apple",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 4400.0,
+    "discountedPrice": 3300.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20563992-apple-macbook-pro-with-proled-xdr-display-14-mmf64ll-a-late-2026-14-2-laptop-computer-space-black-3299?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 4400.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Apple MacBook Pro (Late 2026): 14\" PROLED XDR 120Hz, M5 Pro, 48GB RAM, 1TB SSD $3300 + Free Pickup"
+  },
+  {
+    "id": 684,
+    "title": "عرض Slickdeals: RYOBI ONE+ 18V 1-Gal Wet/Dry Vacuum (Tool Only) + 2x LINK Wall 2-in-1 Endcaps $50 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 50.0,
+    "discountedPrice": 49.97,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566368-49-97-ryobi-one-18v-cordless-1-gal-wet-dry-vacuum-tool-only-and-link-wall-2-in-1-endcaps-at-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 50.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "RYOBI ONE+ 18V 1-Gal Wet/Dry Vacuum (Tool Only) + 2x LINK Wall 2-in-1 Endcaps $50 + Free S&H"
+  },
+  {
+    "id": 685,
+    "title": "عرض Walmart: Super Mario RPG (Switch) $36.40 or Less + Free S&H",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 36.42,
+    "discountedPrice": 36.4,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20561187-super-mario-rpg-nintendo-switch-physical-36-42-or-26-42-for-select-accts?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 36.42
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Super Mario RPG (Switch) $36.40 or Less + Free S&H"
+  },
+  {
+    "id": 686,
+    "title": "عرض Slickdeals: Cotopaxi Men's Repleto 650 Fill Power Down Puffer Jacket (2 Colors) $52.50 + Free S&H on $89+",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 89.0,
+    "discountedPrice": 52.5,
+    "currency": "USD",
+    "discountPercentage": 41,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567232-cotopaxi-men-s-repleto-650-fill-power-down-puffer-jacket-2-colors-size-l-xl-xxl-52-47-free-shipping-on-89?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 89.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Cotopaxi Men's Repleto 650 Fill Power Down Puffer Jacket (2 Colors) $52.50 + Free S&H on $89+"
+  },
+  {
+    "id": 687,
+    "title": "عرض Slickdeals: Energy Connoisseur CR-10 4.5\" Surround Speakers (Pair) $89 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "europe",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "EUR",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20556720-pair-energy-connoisseur-cr-10-surround-speakers-89-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Energy Connoisseur CR-10 4.5\" Surround Speakers (Pair) $89 + Free S&H"
+  },
+  {
+    "id": 688,
+    "title": "عرض Walmart: 2-Pc Boys' Beanie & Gloves Set: The Grinch, Sonic, The Mandalorian, & More from $4 + Free Pickup",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 4.0,
+    "discountedPrice": 3.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569860-2-piece-beanie-gloves-set-the-grinch-pok-mon-sonic-the-mandalorian-more-from-3-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 4.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "2-Pc Boys' Beanie & Gloves Set: The Grinch, Sonic, The Mandalorian, & More from $4 + Free Pickup"
+  },
+  {
+    "id": 689,
+    "title": "عرض Slickdeals: Kohler 45L Step Trash Can $74.99 free shipping or $64.99 in warehouse Stainless Steel, Black stainless Steel or white Costco.com",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 74.99,
+    "discountedPrice": 64.99,
+    "currency": "USD",
+    "discountPercentage": 13,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569914-kohler-45l-step-trash-can-74-99-free-shipping-or-64-99-in-warehouse-stainless-steel-black-stainless-steel-or-white-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 74.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Kohler 45L Step Trash Can $74.99 free shipping or $64.99 in warehouse Stainless Steel, Black stainless Steel or white Costco.com"
+  },
+  {
+    "id": 690,
+    "title": "عرض Target: JLab Open Wireless Over-Ear Headphones w/ Noise-Canceling Mic $29.99 + Free Store Pickup at Target or Free Shipping on $35+",
+    "store": "Target",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 29.99,
+    "currency": "USD",
+    "discountPercentage": 14,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569887-jlab-open-wireless-over-ear-headphones-w-noise-canceling-mic-29-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Target لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "JLab Open Wireless Over-Ear Headphones w/ Noise-Canceling Mic $29.99 + Free Store Pickup at Target or Free Shipping on $35+"
+  },
+  {
+    "id": 691,
+    "title": "عرض Walmart: (Open Box) Nanoleaf 4D Screen Mirror Camera & Smart Lightstrip Kit for TVs and Monitors up to 65” $21 YMMV",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 28.0,
+    "discountedPrice": 21.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569293-open-box-nanoleaf-4d-screen-mirror-camera-smart-lightstrip-kit-for-tvs-and-monitors-up-to-65-21-ymmv?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 28.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "(Open Box) Nanoleaf 4D Screen Mirror Camera & Smart Lightstrip Kit for TVs and Monitors up to 65” $21 YMMV"
+  },
+  {
+    "id": 692,
+    "title": "عرض Best Buy: ASUS ROG Flow Z13 13.4\" 2.5K 180Hz Touch 2-in-1 Laptop (Ryzen AI Max+ 395 / 64GB RAM / 1TB SSD) $2399.99",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568771-asus-rog-flow-z13-13-4-2-5k-180hz-touch-2-in-1-laptop-ryzen-ai-max-395-64gb-ram-1tb-ssd-2399-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "ASUS ROG Flow Z13 13.4\" 2.5K 180Hz Touch 2-in-1 Laptop (Ryzen AI Max+ 395 / 64GB RAM / 1TB SSD) $2399.99"
+  },
+  {
+    "id": 693,
+    "title": "عرض Slickdeals: Outward Definitive Edition @ Steam or GOG $1.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568306-outward-definitive-edition-steam-or-gog-1-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Outward Definitive Edition @ Steam or GOG $1.99"
+  },
+  {
+    "id": 694,
+    "title": "عرض Amazon: Acer USB C Hub, 5-in-1 USBC to HDMI Adapter with 4K@60Hz for Laptop/ Mac | USBC Splitter Docking Station with HDMI 2.0, 100W PD, USB-C, $12.99",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 17.32,
+    "discountedPrice": 12.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567634-acer-usb-c-hub-5-in-1-usbc-to-hdmi-adapter-with-4k-60hz-for-laptop-mac-usbc-splitter-docking-station-with-hdmi-2-0-100w-pd-usb-c-12-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 17.32
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Acer USB C Hub, 5-in-1 USBC to HDMI Adapter with 4K@60Hz for Laptop/ Mac | USBC Splitter Docking Station with HDMI 2.0, 100W PD, USB-C, $12.99"
+  },
+  {
+    "id": 695,
+    "title": "عرض Best Buy: Open Box: Legion Go S 8\" 120Hz Gaming Handheld - AMD Ryzen Z1 Extreme - SteamOS - 32GB with 1TB SSD - From $696.99",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 849.99,
+    "discountedPrice": 696.99,
+    "currency": "USD",
+    "discountPercentage": 18,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567400-open-box-legion-go-s-8-120hz-gaming-handheld-amd-ryzen-z1-extreme-steamos-32gb-with-1tb-ssd-from-696-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 849.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Open Box: Legion Go S 8\" 120Hz Gaming Handheld - AMD Ryzen Z1 Extreme - SteamOS - 32GB with 1TB SSD - From $696.99"
+  },
+  {
+    "id": 696,
+    "title": "عرض Amazon: Anker 100W 3-Port GaN USB-C Charger (Various Colors) $45.99",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566488-anker-100w-3-port-gan-usb-c-charger-various-colors-45-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Anker 100W 3-Port GaN USB-C Charger (Various Colors) $45.99"
+  },
+  {
     "id": 665,
     "title": "عرض Walmart: 77\" LG C5 Series OLED evo AI 4K Smart webOS TV $1549 + Free S&H",
     "store": "Walmart",
@@ -2141,473 +2609,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Disney Marvel Spider-Man Toddler Clogs (4 Colors) $7"
-  },
-  {
-    "id": 602,
-    "title": "عرض Slickdeals: Mass Effect Legendary Edition (PS4 Digital Download) $6",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 6.0,
-    "discountedPrice": 5.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20552925-5-99-mass-effect-legendary-edition-ps4-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 6.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Mass Effect Legendary Edition (PS4 Digital Download) $6"
-  },
-  {
-    "id": 603,
-    "title": "عرض Slickdeals: Nice! Whole or Deluxe Nuts, 16oz (various) - $5.99",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 7.49,
-    "discountedPrice": 5.99,
-    "currency": "USD",
-    "discountPercentage": 20,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562729-nice-whole-or-deluxe-nuts-16oz-various-5-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 7.49
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Nice! Whole or Deluxe Nuts, 16oz (various) - $5.99"
-  },
-  {
-    "id": 604,
-    "title": "عرض Amazon: The North Face Women's Vault Everyday 26L Backpack w/ 15\" Laptop Sleeve (Lali Guran/Rhododendron) $34.10 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 34.1,
-    "currency": "USD",
-    "discountPercentage": 3,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562081-the-north-face-women-s-vault-everyday-26l-backpack-w-15-laptop-sleeve-lali-guran-rhododendron-34-10-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "The North Face Women's Vault Everyday 26L Backpack w/ 15\" Laptop Sleeve (Lali Guran/Rhododendron) $34.10 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 605,
-    "title": "عرض Amazon: The North Face Women's Isabella 3.0 20L Backpack w/ 16\" Laptop Sleeve (Gardenia White Dark Heather/Gravel) $28.66 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 28.66,
-    "currency": "USD",
-    "discountPercentage": 18,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562027-the-north-face-women-s-isabella-3-0-20l-backpack-w-16-laptop-sleeve-gardenia-white-dark-heather-gravel-28-66-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "The North Face Women's Isabella 3.0 20L Backpack w/ 16\" Laptop Sleeve (Gardenia White Dark Heather/Gravel) $28.66 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 579,
-    "title": "عرض Amazon: 6-Ct 22-Oz Spray N' Wash Laundry Stain Remover Spray Bottles $8.65 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 11.52,
-    "discountedPrice": 8.65,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20554536-sns-ac-8-64-or-7-49-6-count-22-oz-spray-n-wash-laundry-stain-remover-spray-bottles-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 11.52
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "6-Ct 22-Oz Spray N' Wash Laundry Stain Remover Spray Bottles $8.65 w/ S&S"
-  },
-  {
-    "id": 580,
-    "title": "عرض Walmart: Sanrio Hello Kitty & Friends Kids’ Faux Leather Mini Shoulder Bag (Light Blue) $7 & More + Free Pickup",
-    "store": "Walmart",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 9.33,
-    "discountedPrice": 7.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561805-disney-princess-or-hello-kitty-kids-faux-leather-mini-shoulder-bag-6-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 9.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Sanrio Hello Kitty & Friends Kids’ Faux Leather Mini Shoulder Bag (Light Blue) $7 & More + Free Pickup"
-  },
-  {
-    "id": 581,
-    "title": "عرض Amazon: 4.5' National Tree Company Pre-Lit Dunhill Fir Artificial Christmas Tree $38.80 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 38.82,
-    "discountedPrice": 38.8,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562318-national-tree-company-4-5-pre-lit-dunhill-fir-artificial-christmas-tree-w-450-multicolor-lights-stand-38-82-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 38.82
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "4.5' National Tree Company Pre-Lit Dunhill Fir Artificial Christmas Tree $38.80 + Free S&H"
-  },
-  {
-    "id": 582,
-    "title": "عرض Amazon: Razer Basilisk V3 Wired Chroma RGB Gaming Mouse (Black) $30",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 30.0,
-    "discountedPrice": 29.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559444-razer-basilisk-v3-wired-chroma-rgb-ergonomic-gaming-mouse-30-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 30.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Razer Basilisk V3 Wired Chroma RGB Gaming Mouse (Black) $30"
-  },
-  {
-    "id": 583,
-    "title": "عرض Slickdeals: Energy Speakers: 2x CF-70 Floors + CC-10 Center + 2x CB-20 Books + C10 Sub $349 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20556672-energy-speakers-2x-cf-70-floors-cc-10-center-cb-20-bookshelves-c10-sub-349-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Energy Speakers: 2x CF-70 Floors + CC-10 Center + 2x CB-20 Books + C10 Sub $349 + Free S&H"
-  },
-  {
-    "id": 584,
-    "title": "عرض Slickdeals: 3-Pk Spyder Black Series 12\" Bi-metal 10/14 TPI Recip Saw Blades $4 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 5.33,
-    "discountedPrice": 4.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20558343-spyder-black-series-bi-metal-12-in-10-14-tpi-thick-metal-cutting-reciprocating-saw-blade-set-3-pack-3-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 5.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3-Pk Spyder Black Series 12\" Bi-metal 10/14 TPI Recip Saw Blades $4 + Free S&H"
-  },
-  {
-    "id": 585,
-    "title": "عرض Amazon: 3.3-Oz OGX Renewing + Argan Oil of Morocco Extra Penetrating Oil Hair Treatment $3.45 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 5.74,
-    "discountedPrice": 3.45,
-    "currency": "USD",
-    "discountPercentage": 40,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562102-3-3-oz-ogx-renewing-argan-oil-of-morocco-extra-penetrating-hair-oil-3-44-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 5.74
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3.3-Oz OGX Renewing + Argan Oil of Morocco Extra Penetrating Oil Hair Treatment $3.45 w/ S&S"
-  },
-  {
-    "id": 586,
-    "title": "عرض Walmart: Dr. Seuss The Grinch Boys' Hooded One-Piece Blanket Sleeper $8",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 8.0,
-    "discountedPrice": 7.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20560854-dr-seuss-the-grinch-hooded-one-piece-blanket-sleeper-sizes-4-12-7-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 8.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Dr. Seuss The Grinch Boys' Hooded One-Piece Blanket Sleeper $8"
-  },
-  {
-    "id": 587,
-    "title": "عرض Amazon: SEESII Cordless Plastic Welder Repair Kit w/ 400 Staples, & Accessories $25.50 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 25.5,
-    "discountedPrice": 25.49,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561631-25-49-amz-seesii-cordless-plastic-welder-repair-kit-3s-fast-heat-40w-hot-stapler-400-staples-3-temperature-modes-usb-c-rechargable-for-plastic-repair?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 25.5
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "SEESII Cordless Plastic Welder Repair Kit w/ 400 Staples, & Accessories $25.50 + Free S&H"
-  },
-  {
-    "id": 588,
-    "title": "عرض Slickdeals: Husky 25dB NRR Rechargeable Bluetooth Active Hearing Protection Earmuffs $29.95 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 29.97,
-    "discountedPrice": 29.95,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561331-husky-rechargeable-25db-bluetooth-active-hearing-protection-earmuffs-29-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 29.97
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Husky 25dB NRR Rechargeable Bluetooth Active Hearing Protection Earmuffs $29.95 + Free S&H"
-  },
-  {
-    "id": 589,
-    "title": "عرض Apple: Open Boxes: Apple MacBook Pro (2026): 14\" PROLED XDR Touch, M5 Pro, 24GB RAM, 1TB SSD, Space Black $2391.99",
-    "store": "Apple",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 2556.99,
-    "discountedPrice": 2391.99,
-    "currency": "USD",
-    "discountPercentage": 6,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562342-open-boxes-apple-macbook-pro-2026-14-proled-xdr-touch-m5-pro-24gb-ram-1tb-ssd-space-black-2391-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 2556.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Open Boxes: Apple MacBook Pro (2026): 14\" PROLED XDR Touch, M5 Pro, 24GB RAM, 1TB SSD, Space Black $2391.99"
-  },
-  {
-    "id": 590,
-    "title": "عرض Target: Uber Eats targeted offer - 20% off $25 or more pickup order",
-    "store": "Target",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 80.0,
-    "currency": "USD",
-    "discountPercentage": 20,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561934-uber-eats-targeted-offer-20-off-25-or-more-pickup-order?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Target لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Uber Eats targeted offer - 20% off $25 or more pickup order"
-  },
-  {
-    "id": 591,
-    "title": "عرض Walmart: Disney Princess or Hello Kitty Kids' Faux Leather Mini Shoulder Bag $6.99",
-    "store": "Walmart",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 9.32,
-    "discountedPrice": 6.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561805-disney-princess-or-hello-kitty-kids-faux-leather-mini-shoulder-bag-6-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 9.32
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Disney Princess or Hello Kitty Kids' Faux Leather Mini Shoulder Bag $6.99"
-  },
-  {
-    "id": 592,
-    "title": "عرض Slickdeals: Soundcore Space One Noise Cancelling Headphones $55",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561619-soundcore-space-one-noise-cancelling-headphones-55?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Soundcore Space One Noise Cancelling Headphones $55"
   }
 ]
