@@ -1,5 +1,318 @@
 [
   {
+    "id": 711,
+    "title": "عرض Best Buy: Apple AirPods Pro 3 Wireless Earbuds $150 + Free S&H",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20571930-apple-airpods-pro-3-wireless-active-noise-cancelling-earbuds-at-best-buy-150?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Apple AirPods Pro 3 Wireless Earbuds $150 + Free S&H"
+  },
+  {
+    "id": 712,
+    "title": "عرض Amazon: Nike Men's Air Max Excee Shoes (Sail / Picante Red / Light Khaki / Linen) from $44.80 + Free S&H",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 72.29,
+    "discountedPrice": 44.8,
+    "currency": "USD",
+    "discountPercentage": 38,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20570037-nike-men-s-air-max-excee-shoes-sail-picante-red-light-khaki-linen-from-44-80-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 72.29
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Nike Men's Air Max Excee Shoes (Sail / Picante Red / Light Khaki / Linen) from $44.80 + Free S&H"
+  },
+  {
+    "id": 713,
+    "title": "عرض Slickdeals: Switch 1/2 Digital Games: Cyberpunk 2077: Ult. Ed. $28, Hollow Knight: Silksong $15 & More",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 28.0,
+    "discountedPrice": 15.0,
+    "currency": "USD",
+    "discountPercentage": 46,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568957-switch-1-2-digital-games-cyberpunk-2077-ult-ed-28-hollow-knight-silksong-15-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 28.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Switch 1/2 Digital Games: Cyberpunk 2077: Ult. Ed. $28, Hollow Knight: Silksong $15 & More"
+  },
+  {
+    "id": 714,
+    "title": "عرض Slickdeals: Final Fantasy VII Rebirth (Switch 2 Digital Download): Deluxe $10.49, Standard $7.50",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 10.49,
+    "discountedPrice": 7.5,
+    "currency": "USD",
+    "discountPercentage": 29,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569197-eshop-final-fantasy-vii-rebirth-nintendo-switch-2-deluxe-10-49-standard-7-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.49
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Final Fantasy VII Rebirth (Switch 2 Digital Download): Deluxe $10.49, Standard $7.50"
+  },
+  {
+    "id": 715,
+    "title": "عرض Slickdeals: Halo Infinite: Campaign (Xbox Series X|S / One Digital Download) $14.30",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 14.3,
+    "discountedPrice": 14.29,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569344-halo-infinite-campaign-xbox-series-x-s-one-digital-download-14-29?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 14.3
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Halo Infinite: Campaign (Xbox Series X|S / One Digital Download) $14.30"
+  },
+  {
+    "id": 716,
+    "title": "عرض Amazon: Baseus W1 4K Indoor Window Security Camera w/ 130° View & Night Vision $40 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 40.0,
+    "currency": "USD",
+    "discountPercentage": 60,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20560350-baseus-security-primesentinel-w1-window-4k-camera-60-off-w-code-w1edmxmas-39-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Baseus W1 4K Indoor Window Security Camera w/ 130° View & Night Vision $40 + Free S&H"
+  },
+  {
+    "id": 717,
+    "title": "عرض Amazon: Bose QuietComfort Ultra 2nd Gen Bluetooth Headphones (Black) $299 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 349.0,
+    "discountedPrice": 299.0,
+    "currency": "USD",
+    "discountPercentage": 14,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566236-bose-quietcomfort-ultra-headphones-2nd-gen-black-299-00-w-coupon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 349.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Bose QuietComfort Ultra 2nd Gen Bluetooth Headphones (Black) $299 + Free S&H"
+  },
+  {
+    "id": 718,
+    "title": "عرض Apple: Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 36GB RAM, 512GB SSD $1800 + Free Pickup",
+    "store": "Apple",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1999.0,
+    "discountedPrice": 1800.0,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20572179-apple-studio-desktop-2026-m5-max-18-core-cpu-36gb-512gb-2026-1799-micro-center?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1999.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 36GB RAM, 512GB SSD $1800 + Free Pickup"
+  },
+  {
+    "id": 719,
+    "title": "عرض Slickdeals: Lowe's eGift Card: 20% Bonus Card on $100+ (up to $40, Email Delivery)",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 40.0,
+    "currency": "USD",
+    "discountPercentage": 60,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20571867-purchase-100-lowe-s-gift-card-digital-receive-20-bonus-egc-max-40-lowes?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Lowe's eGift Card: 20% Bonus Card on $100+ (up to $40, Email Delivery)"
+  },
+  {
+    "id": 720,
+    "title": "عرض Amazon: SABRE Compact Pepper Gel w/ Car Visor Clip $6.40",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 6.4,
+    "discountedPrice": 6.39,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20565546-sabre-compact-pepper-gel-w-car-visor-clip-6-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 6.4
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "SABRE Compact Pepper Gel w/ Car Visor Clip $6.40"
+  },
+  {
+    "id": 721,
+    "title": "عرض Amazon: Multi Tasking Laptop Bed Tray | Supports Laptops Up to 18 Inches | Walnut (Left Handed Tray) $15.99",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 30.0,
+    "discountedPrice": 15.99,
+    "currency": "USD",
+    "discountPercentage": 47,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20569134-multi-tasking-laptop-bed-tray-supports-laptops-up-to-18-inches-walnut-left-handed-tray-15-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 30.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Multi Tasking Laptop Bed Tray | Supports Laptops Up to 18 Inches | Walnut (Left Handed Tray) $15.99"
+  },
+  {
+    "id": 722,
+    "title": "عرض Slickdeals: Round Trip Sacramento CA - San Diego CA or Vice Versa $97 Nonstop Airfares on Southwest or Alaska Airlines BE (Travel January - May 2027)",
+    "store": "Slickdeals",
+    "category": "travel",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20568804-round-trip-sacramento-ca-san-diego-ca-or-vice-versa-97-nonstop-airfares-on-southwest-or-alaska-airlines-be-travel-january-may-2027?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Round Trip Sacramento CA - San Diego CA or Vice Versa $97 Nonstop Airfares on Southwest or Alaska Airlines BE (Travel January - May 2027)"
+  },
+  {
     "id": 697,
     "title": "عرض Nike: Nike Men's Revolution 8 Road Running Shoes (Medium Ash/Total Orange/Off Noir/Black) $42.75 + Free S&H on $50+",
     "store": "Nike",
@@ -2297,320 +2610,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Amazon Basics 65W Fast Charging GaN USB-C Wall Charger, 2-Port $14.99"
-  },
-  {
-    "id": 632,
-    "title": "عرض Apple: Apple MacBook Pro with PROLED XDR Display 14\" MMF64LL/A (Late 2026) 14.2\" Laptop Computer - Space Black $3299",
-    "store": "Apple",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 4398.67,
-    "discountedPrice": 3299.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563992-apple-macbook-pro-with-proled-xdr-display-14-mmf64ll-a-late-2026-14-2-laptop-computer-space-black-3299?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 4398.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Apple MacBook Pro with PROLED XDR Display 14\" MMF64LL/A (Late 2026) 14.2\" Laptop Computer - Space Black $3299"
-  },
-  {
-    "id": 633,
-    "title": "عرض Amazon: $8 FS PRIME WOOT Amazon Basic Care Wrist Blood Pressure Monitor - Digital BP Monitor with Large Display",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.67,
-    "discountedPrice": 8.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563860-8-fs-prime-woot-amazon-basic-care-wrist-blood-pressure-monitor-digital-bp-monitor-with-large-display?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$8 FS PRIME WOOT Amazon Basic Care Wrist Blood Pressure Monitor - Digital BP Monitor with Large Display"
-  },
-  {
-    "id": 634,
-    "title": "عرض Slickdeals: $290 FS STAPLES Alienware 27\" 4K Dual Resolution IPS 180Hz LED NVIDIA G-SYNC Gaming Monitor,",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 386.67,
-    "discountedPrice": 290.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563191-290-fs-staples-alienware-27-4k-dual-resolution-ips-180hz-led-nvidia-g-sync-gaming-monitor?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 386.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$290 FS STAPLES Alienware 27\" 4K Dual Resolution IPS 180Hz LED NVIDIA G-SYNC Gaming Monitor,"
-  },
-  {
-    "id": 635,
-    "title": "عرض Best Buy: Samsung 24\" G3 (G35H) FHD 1920x1080 VA Curved 144Hz Gaming Monitor $89.99 + Free Store Pickup at Best Buy",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20562723-samsung-24-g3-g35h-fhd-1920x1080-va-curved-144hz-gaming-monitor-89-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Samsung 24\" G3 (G35H) FHD 1920x1080 VA Curved 144Hz Gaming Monitor $89.99 + Free Store Pickup at Best Buy"
-  },
-  {
-    "id": 606,
-    "title": "عرض Amazon: Apple AirPods Pro 3 Wireless Earbuds w/ ANC $149 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20517429-apple-airpods-pro-3-wireless-earbuds-w-active-noise-cancellation-149-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Apple AirPods Pro 3 Wireless Earbuds w/ ANC $149 + Free S&H"
-  },
-  {
-    "id": 607,
-    "title": "عرض Amazon: Select Amazon Accounts: Metroid Prime 4 Beyond (Switch 2) $35 [Select Locations Only]",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 34.97,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563530-select-amazon-accounts-metroid-prime-4-beyond-switch-2-35-select-locations-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Amazon Accounts: Metroid Prime 4 Beyond (Switch 2) $35 [Select Locations Only]"
-  },
-  {
-    "id": 608,
-    "title": "عرض Amazon: 3.5\" Keemake Japanese High Carbon Stainless Steel Paring Knife $12.40 & More",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 23.98,
-    "discountedPrice": 12.4,
-    "currency": "USD",
-    "discountPercentage": 48,
-    "couponCode": "2PA1GBXA",
-    "affiliateUrl": "https://slickdeals.net/f/20516208-3-5-keemake-japanese-high-carbon-stainless-steel-paring-knife-12-40-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 23.98
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود 2PA1GBXA عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "3.5\" Keemake Japanese High Carbon Stainless Steel Paring Knife $12.40 & More"
-  },
-  {
-    "id": 609,
-    "title": "عرض Amazon: Minikey Smart Solar Bird Feeder w/ 3K HD AI Camera $35.70 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.7,
-    "discountedPrice": 35.67,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": "N1ARY037",
-    "affiliateUrl": "https://slickdeals.net/f/20516322-minikey-3k-solar-smart-bird-feeder-with-ai-bird-id-35-67-ac-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.7
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود N1ARY037 عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Minikey Smart Solar Bird Feeder w/ 3K HD AI Camera $35.70 + Free S&H"
-  },
-  {
-    "id": 610,
-    "title": "عرض Target: Metroid Prime 4: Beyond (Nintendo Switch) $30 + Free Pickup",
-    "store": "Target",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 30.0,
-    "discountedPrice": 29.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563539-metroid-prime-4-beyond-switch-29-99-free-store-pickup-at-target-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 30.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Target لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Metroid Prime 4: Beyond (Nintendo Switch) $30 + Free Pickup"
-  },
-  {
-    "id": 611,
-    "title": "عرض Amazon: OGHom 1000W 2-in-1 Portable Handheld Clothes Steamer & Iron $16 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 39.98,
-    "discountedPrice": 16.0,
-    "currency": "USD",
-    "discountPercentage": 60,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20510475-oghom-1000w-2-in-1-portable-handheld-clothes-steamer-iron-15-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 39.98
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "OGHom 1000W 2-in-1 Portable Handheld Clothes Steamer & Iron $16 + Free S&H"
-  },
-  {
-    "id": 612,
-    "title": "عرض Amazon: Anker 715 Nano II 65W GaN II PPS USB-C Fast Wall Charger $21.50",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 21.5,
-    "discountedPrice": 21.49,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559345-anker-nano-65w-gan-ii-pps-usb-c-charger-fast-compact-foldable-charger-21-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 21.5
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Anker 715 Nano II 65W GaN II PPS USB-C Fast Wall Charger $21.50"
-  },
-  {
-    "id": 613,
-    "title": "عرض Amazon: Apple Airpods 5 ANC Earbuds w/ Wireless Charging Case $104 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563005-104-apple-airpods-5-with-active-noise-cancellation-and-wireless-charging-case-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Apple Airpods 5 ANC Earbuds w/ Wireless Charging Case $104 + Free S&H"
   }
 ]
