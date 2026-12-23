@@ -1,5 +1,397 @@
 [
   {
+    "id": 764,
+    "title": "عرض Slickdeals: Kohl's Coupon Offer 40% Off (Valid 12/23 Only, Exclusions Apply)",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 60.0,
+    "currency": "USD",
+    "discountPercentage": 40,
+    "couponCode": "OFFER",
+    "affiliateUrl": "https://slickdeals.net/f/20577321-kohls-dec-23-40-off-for-everyone?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود OFFER عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Kohl's Coupon Offer 40% Off (Valid 12/23 Only, Exclusions Apply)"
+  },
+  {
+    "id": 765,
+    "title": "عرض Slickdeals: 55\" TCL QM8CG Series 4K UHD HDR SQD-Mini LED Smart Google TV (2026) $600 + Free Delivery",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20577510-tcl-55-class-qm8cg-series-4k-uhd-hdr-sqd-mini-led-smart-tv-with-google-tv-2026?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "55\" TCL QM8CG Series 4K UHD HDR SQD-Mini LED Smart Google TV (2026) $600 + Free Delivery"
+  },
+  {
+    "id": 766,
+    "title": "عرض Amazon: 10.75-Oz Campbell's Condensed Tomato Soup $0.50 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20577825-10-75-oz-campbell-s-condensed-tomato-soup-tomato-0-47-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "10.75-Oz Campbell's Condensed Tomato Soup $0.50 w/ S&S"
+  },
+  {
+    "id": 767,
+    "title": "عرض Amazon: Nintendo Animal Crossing Kids Insulated Lunch Box $2.05",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 2.73,
+    "discountedPrice": 2.05,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20577516-nintendo-animal-crossing-kids-insulated-lunch-box-2-04?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 2.73
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Nintendo Animal Crossing Kids Insulated Lunch Box $2.05"
+  },
+  {
+    "id": 768,
+    "title": "عرض Amazon: CINCOM 6-Zone Air Compression Leg Massager & Recovery System (Various Sizes) $118 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 399.99,
+    "discountedPrice": 118.0,
+    "currency": "USD",
+    "discountPercentage": 70,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20567883-cincom-6-zone-air-compression-leg-massager-recovery-system-3-sizes-118-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 399.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "CINCOM 6-Zone Air Compression Leg Massager & Recovery System (Various Sizes) $118 + Free S&H"
+  },
+  {
+    "id": 769,
+    "title": "عرض Amazon: Spider-Man: Brand New Day (4K UHD Digital) $10",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 13.33,
+    "discountedPrice": 10.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566704-spider-man-brand-new-day-2026-4k-uhd-digital-film-ma-9-99-via-amazon-fandango-at-home?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 13.33
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Spider-Man: Brand New Day (4K UHD Digital) $10"
+  },
+  {
+    "id": 770,
+    "title": "عرض eBay: Refurb: Sony LinkBuds Clip Open-Ear True Wireless Earbuds (Black) $61.40 + Free S&H",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 61.4,
+    "discountedPrice": 61.38,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20574783-cert-refurb-sony-linkbuds-clip-wf-lc900-b-open-ear-true-wireless-earbuds-black-61-38-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 61.4
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Refurb: Sony LinkBuds Clip Open-Ear True Wireless Earbuds (Black) $61.40 + Free S&H"
+  },
+  {
+    "id": 771,
+    "title": "عرض Slickdeals: Portal: Companion Collection (Switch Digital) $5",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 6.67,
+    "discountedPrice": 5.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20572296-4-99-portal-companion-collection-nintendo-switch-digital-download?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 6.67
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Portal: Companion Collection (Switch Digital) $5"
+  },
+  {
+    "id": 772,
+    "title": "عرض Amazon: Select Accounts: 3-Pk 12.5-Oz Mrs. Meyer's Clean Day Hand Soap (Lavender) $6.30 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 8.4,
+    "discountedPrice": 6.3,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20572404-sns-ac-6-30-or-5-46-3-pack-12-5-oz-mrs-meyer-s-clean-day-hand-soap-lavender-at-amazon-2-10-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 8.4
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Accounts: 3-Pk 12.5-Oz Mrs. Meyer's Clean Day Hand Soap (Lavender) $6.30 w/ S&S"
+  },
+  {
+    "id": 773,
+    "title": "عرض Slickdeals: Marvel's Guardians of the Galaxy (PS4/PS5 Digital Download) $9",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 9.0,
+    "discountedPrice": 8.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567586-8-99-marvel-s-guardians-of-the-galaxy-ps4-ps5-ps4-ps5-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 9.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Marvel's Guardians of the Galaxy (PS4/PS5 Digital Download) $9"
+  },
+  {
+    "id": 774,
+    "title": "عرض Slickdeals: 27L The North Face Women's Borealis Backpack (Peri Glow/Smt Navy/Lemon Mist) $34.99 + Free Shipping w/ Prime",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20577564-27l-the-north-face-women-s-borealis-backpack-peri-glow-smt-navy-lemon-mist-34-99-free-shipping-w-prime?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "27L The North Face Women's Borealis Backpack (Peri Glow/Smt Navy/Lemon Mist) $34.99 + Free Shipping w/ Prime"
+  },
+  {
+    "id": 775,
+    "title": "عرض Slickdeals: 27L The North Face Women's Borealis Backpack (Bl Flax/Twilight Galaxy) $29.99 + Free Shipping w/ Prime",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20577549-27l-the-north-face-women-s-borealis-backpack-bl-flax-twilight-galaxy-29-99-free-shipping-w-prime?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "27L The North Face Women's Borealis Backpack (Bl Flax/Twilight Galaxy) $29.99 + Free Shipping w/ Prime"
+  },
+  {
+    "id": 776,
+    "title": "عرض Slickdeals: Marshall Acton III Bluetooth Home Speaker - Black or Cream $149.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 199.99,
+    "discountedPrice": 149.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20576130-marshall-acton-iii-bluetooth-home-speaker-black-or-cream-149-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 199.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Marshall Acton III Bluetooth Home Speaker - Black or Cream $149.99"
+  },
+  {
+    "id": 777,
+    "title": "عرض Amazon: Tecknet Ergonomic Wireless Vertical Mouse w/ Bluetooth 5.0 & 2.4G, 4800 DPI (Black, White or Light Purple) $12.99 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 12.99,
+    "currency": "USD",
+    "discountPercentage": 63,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20576037-tecknet-ergonomic-wireless-vertical-mouse-w-bluetooth-5-0-2-4g-4800-dpi-black-white-or-light-purple-12-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Tecknet Ergonomic Wireless Vertical Mouse w/ Bluetooth 5.0 & 2.4G, 4800 DPI (Black, White or Light Purple) $12.99 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 778,
+    "title": "عرض eBay: (Cert. Refurb) Dell Latitude 7430: 14\" FHD IPS Touch, i7-1265U, 32GB DDR4, 256GB SSD, Win 11 Pro $429.99",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20574672-cert-refurb-dell-latitude-7430-14-fhd-ips-touch-i7-1265u-32gb-ddr4-256gb-ssd-win-11-pro-429-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "(Cert. Refurb) Dell Latitude 7430: 14\" FHD IPS Touch, i7-1265U, 32GB DDR4, 256GB SSD, Win 11 Pro $429.99"
+  },
+  {
     "id": 751,
     "title": "عرض Walmart: 216-Pc LEGO City Fries Food Truck Toy Building Set + $6 Walmart Cash $15.95 + Free Pickup",
     "store": "Walmart",
@@ -2221,400 +2613,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Anker 100W 3-Port GaN USB-C Charger (Various Colors) $45.99"
-  },
-  {
-    "id": 665,
-    "title": "عرض Walmart: 77\" LG C5 Series OLED evo AI 4K Smart webOS TV $1549 + Free S&H",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566269-lg-77-c5-series-oled-evo-ai-4k-smart-webos-25-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "77\" LG C5 Series OLED evo AI 4K Smart webOS TV $1549 + Free S&H"
-  },
-  {
-    "id": 666,
-    "title": "عرض Slickdeals: Travelzoo Members: Hilton Los Cabos Beach & Golf Resort Mexico: 3-Night Stay $799 (Travel Thru June 2027)",
-    "store": "Slickdeals",
-    "category": "travel",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20560200-travelzoo-members-hilton-los-cabos-beach-golf-resort-mexico-3-night-stay-799-with-upgraded-room-150-resort-credit-daily-breakfast-travel-thru-june-2027?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Travelzoo Members: Hilton Los Cabos Beach & Golf Resort Mexico: 3-Night Stay $799 (Travel Thru June 2027)"
-  },
-  {
-    "id": 667,
-    "title": "عرض Slickdeals: Fandango Movie Ticket Offer: Pendulum (2027) Free (up to $15)",
-    "store": "Slickdeals",
-    "category": "travel",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "HEAL",
-    "affiliateUrl": "https://slickdeals.net/f/20568009-fandango-free-tix-ofer-pendulum-up-to-15?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود HEAL عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Fandango Movie Ticket Offer: Pendulum (2027) Free (up to $15)"
-  },
-  {
-    "id": 668,
-    "title": "عرض Slickdeals: FUJIFILM Instax Mini Evo Cinema Hybrid Instant Camera w/ Film Starter Pack $300 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 300.0,
-    "discountedPrice": 299.98,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566056-fujifilm-instax-mini-evo-cinema-hybrid-instant-camera-w-film-starter-pack-10-exposures-299-98-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 300.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "FUJIFILM Instax Mini Evo Cinema Hybrid Instant Camera w/ Film Starter Pack $300 + Free S&H"
-  },
-  {
-    "id": 669,
-    "title": "عرض Amazon: 140W 4-Port wegear GaN USB-C Charger w/ Foldable Plug (Black or Silver) $21 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 39.99,
-    "discountedPrice": 21.0,
-    "currency": "USD",
-    "discountPercentage": 47,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20543313-140w-4-port-wegear-gan-usb-c-charger-w-foldable-plug-black-or-silver-21-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 39.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "140W 4-Port wegear GaN USB-C Charger w/ Foldable Plug (Black or Silver) $21 + Free S&H"
-  },
-  {
-    "id": 670,
-    "title": "عرض Amazon: DOVOH 4D Self Leveling Green Beam Laser w/ Dual Batteries (No Tripod) $71.25 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 142.49,
-    "discountedPrice": 71.25,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20544156-dovoh-4d-self-leveling-green-beam-k4-360g-laser-71-24-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 142.49
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "DOVOH 4D Self Leveling Green Beam Laser w/ Dual Batteries (No Tripod) $71.25 + Free S&H"
-  },
-  {
-    "id": 671,
-    "title": "عرض Amazon: 12-Pack 11-Oz Ensure Max Protein Creamy Strawberry Shakes (30g Protein) $15.40 & More w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 27.97,
-    "discountedPrice": 15.4,
-    "currency": "USD",
-    "discountPercentage": 45,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20539740-12-pack-11-oz-ensure-max-protein-creamy-strawberry-shakes-30g-protein-15-38-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 27.97
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "12-Pack 11-Oz Ensure Max Protein Creamy Strawberry Shakes (30g Protein) $15.40 & More w/ S&S"
-  },
-  {
-    "id": 672,
-    "title": "عرض Amazon: Select Accounts: 118-Oz All Free Clear Liquid Laundry Detergent $8.60 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566890-118-oz-all-free-clear-liquid-laundry-detergent-94-loads-8-60-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Accounts: 118-Oz All Free Clear Liquid Laundry Detergent $8.60 w/ S&S"
-  },
-  {
-    "id": 673,
-    "title": "عرض Amazon: 55\" Philips Hue Play Gradient Smart TV Light Strip (Strip Only) $70 + Free S&H w/ Prime",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 70.0,
-    "discountedPrice": 69.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566149-69-99-philips-hue-play-gradient-55-smart-tv-light-strip-w-multicolor-led-music-gaming-sync-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 70.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "55\" Philips Hue Play Gradient Smart TV Light Strip (Strip Only) $70 + Free S&H w/ Prime"
-  },
-  {
-    "id": 674,
-    "title": "عرض Amazon: Prime Members: Synhonty Bronze Metal Wind Chimes (4 styles) $13 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 19.99,
-    "discountedPrice": 13.0,
-    "currency": "USD",
-    "discountPercentage": 35,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20544300-prime-synhonty-bronze-metal-wind-chimes-4-styles-12-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 19.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Prime Members: Synhonty Bronze Metal Wind Chimes (4 styles) $13 + Free S&H"
-  },
-  {
-    "id": 675,
-    "title": "عرض Slickdeals: Costco Members: Bose QuietComfort SC (2nd Gen) $180.00 + Free Shipping",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20568147-costco-members-bose-quietcomfort-sc-2nd-gen-180-00-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Costco Members: Bose QuietComfort SC (2nd Gen) $180.00 + Free Shipping"
-  },
-  {
-    "id": 676,
-    "title": "عرض Amazon: eufy Security 2.5K Window Cam E10 Indoor Security Camera $59.99 for Prime Members",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20567019-eufy-security-2-5k-window-cam-e10-indoor-security-camera-59-99-for-prime-members?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "eufy Security 2.5K Window Cam E10 Indoor Security Camera $59.99 for Prime Members"
-  },
-  {
-    "id": 677,
-    "title": "عرض Amazon: Bose QuietComfort Ultra Headphones (2nd Gen) (Black) $299.00 w/ Coupon",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 349.0,
-    "discountedPrice": 299.0,
-    "currency": "USD",
-    "discountPercentage": 14,
-    "couponCode": "AMAZON",
-    "affiliateUrl": "https://slickdeals.net/f/20566236-bose-quietcomfort-ultra-headphones-2nd-gen-black-299-00-w-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 349.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود AMAZON عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Bose QuietComfort Ultra Headphones (2nd Gen) (Black) $299.00 w/ Coupon"
-  },
-  {
-    "id": 678,
-    "title": "عرض Amazon: $69.99: Philips Hue Play Gradient 55\" Smart TV Light Strip w/ Multicolor LED & Music/Gaming Sync at Woot!",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566149-69-99-philips-hue-play-gradient-55-smart-tv-light-strip-w-multicolor-led-music-gaming-sync-at-woot?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$69.99: Philips Hue Play Gradient 55\" Smart TV Light Strip w/ Multicolor LED & Music/Gaming Sync at Woot!"
-  },
-  {
-    "id": 651,
-    "title": "عرض Slickdeals: Dollar General Stores: Last-Minute Stocking Gift Cards: H&M, Chipotle, Taco Bell 10% Off & More (Valid thru 12/26)",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 90.0,
-    "currency": "USD",
-    "discountPercentage": 10,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20559654-begins-12-20-dollar-general-10-off-gamestop-chipotle-wendy-s-taco-bell-gift-cards-and-more-in-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Dollar General Stores: Last-Minute Stocking Gift Cards: H&M, Chipotle, Taco Bell 10% Off & More (Valid thru 12/26)"
   }
 ]
