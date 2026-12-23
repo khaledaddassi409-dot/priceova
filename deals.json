@@ -1,5 +1,346 @@
 [
   {
+    "id": 751,
+    "title": "عرض Walmart: 216-Pc LEGO City Fries Food Truck Toy Building Set + $6 Walmart Cash $15.95 + Free Pickup",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 15.95,
+    "discountedPrice": 6.0,
+    "currency": "USD",
+    "discountPercentage": 62,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20576217-6-wm-cash-lego-city-fries-food-truck-60488-216-pcs-15-95-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 15.95
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "216-Pc LEGO City Fries Food Truck Toy Building Set + $6 Walmart Cash $15.95 + Free Pickup"
+  },
+  {
+    "id": 752,
+    "title": "عرض Amazon: 50mm Garmin Instinct 3 Solar Rugged Outdoor GPS Smartwatch (2 Colors) $250 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 250.0,
+    "discountedPrice": 249.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 250.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "50mm Garmin Instinct 3 Solar Rugged Outdoor GPS Smartwatch (2 Colors) $250 + Free S&H"
+  },
+  {
+    "id": 753,
+    "title": "عرض Amazon: DURATECH 20V 4-1/2\" Brushless Angle Grinder Kit w/ 4.0Ah Battery & Charger $40 + Free S&H",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 83.78,
+    "discountedPrice": 40.0,
+    "currency": "USD",
+    "discountPercentage": 52,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20555382-duratech-20v-4-1-2-brushless-angle-grinder-kit-w-4-0ah-battery-charger-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 83.78
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "DURATECH 20V 4-1/2\" Brushless Angle Grinder Kit w/ 4.0Ah Battery & Charger $40 + Free S&H"
+  },
+  {
+    "id": 754,
+    "title": "عرض Slickdeals: Gerber Suspension NXT 15-N-1 Multi-Tool with Pocket Clip $30 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 30.0,
+    "discountedPrice": 29.97,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20572716-29-97-fs-hd-gerber-suspension-nxt-15-n-1-multi-tool-with-pocket-clip?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 30.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Gerber Suspension NXT 15-N-1 Multi-Tool with Pocket Clip $30 + Free S&H"
+  },
+  {
+    "id": 755,
+    "title": "عرض Walmart: 4-Ct 7.5-8-oz Lay's Potato Chips (various) + $2 Walmart Cash $10 + Free Pickup",
+    "store": "Walmart",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 10.0,
+    "discountedPrice": 2.0,
+    "currency": "USD",
+    "discountPercentage": 80,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20575524-lay-s-potato-chips-7-5-8oz-various-4-for-10-2-walmart-cash?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "4-Ct 7.5-8-oz Lay's Potato Chips (various) + $2 Walmart Cash $10 + Free Pickup"
+  },
+  {
+    "id": 756,
+    "title": "عرض Adidas: adidas Men's Mascot World Cup Hoodie (White) $22.45 & More + Free S&H on $49+",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 49.0,
+    "discountedPrice": 22.45,
+    "currency": "USD",
+    "discountPercentage": 54,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567157-adidas-men-s-mascot-world-cup-hoodie-white-22-47-more-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 49.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "adidas Men's Mascot World Cup Hoodie (White) $22.45 & More + Free S&H on $49+"
+  },
+  {
+    "id": 757,
+    "title": "عرض Amazon: Vice Golf Crew Cap (Blue, One Size) $6.95 & More",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 6.95,
+    "discountedPrice": 6.93,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20576583-vice-golf-crew-cap-blue-golf-cap-one-size-fits-all-unisex-6-93-free-s-h-w-prime-or-35-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 6.95
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Vice Golf Crew Cap (Blue, One Size) $6.95 & More"
+  },
+  {
+    "id": 758,
+    "title": "عرض Best Buy: Split Fiction (PS5) $25 + Free S&H",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 25.0,
+    "discountedPrice": 24.97,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20574048-split-fiction-ps5-24-97-free-store-pickup-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 25.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Split Fiction (PS5) $25 + Free S&H"
+  },
+  {
+    "id": 759,
+    "title": "عرض Nike: Nike Men's Dunk Low Retro SE Shoes (Wheat/Black) $64 + Free S&H",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 88.97,
+    "discountedPrice": 64.0,
+    "currency": "USD",
+    "discountPercentage": 28,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20571696-nike-men-s-dunk-low-retro-se-shoes-wheat-black-63-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 88.97
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Nike Men's Dunk Low Retro SE Shoes (Wheat/Black) $64 + Free S&H"
+  },
+  {
+    "id": 760,
+    "title": "عرض Apple: Apple Mac mini Desktop (2026): M6 12-Core, 16GB RAM, 256GB SSD $719 + Free S&H",
+    "store": "Apple",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 799.0,
+    "discountedPrice": 719.0,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20572242-apple-mac-mini-desktop-w-m6-chip-16gb-ram-256gb-ssd-silver-719-10-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 799.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Apple Mac mini Desktop (2026): M6 12-Core, 16GB RAM, 256GB SSD $719 + Free S&H"
+  },
+  {
+    "id": 761,
+    "title": "عرض Amazon: INIU 10,000mAh 3-in-1 Portable Wall Charger / Power Bank w/ 45W USB-C $16.82",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 32.99,
+    "discountedPrice": 16.82,
+    "currency": "USD",
+    "discountPercentage": 49,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20576535-iniu-10-000mah-3-in-1-portable-wall-charger-power-bank-w-45w-usb-c-16-82?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 32.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "INIU 10,000mAh 3-in-1 Portable Wall Charger / Power Bank w/ 45W USB-C $16.82"
+  },
+  {
+    "id": 762,
+    "title": "عرض Amazon: Columbia Men's Steens Mountain II Fleece Gloves (Sizes Sm-XL: City Grey, Black or Collegiate Navy) $12.60 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 12.6,
+    "currency": "USD",
+    "discountPercentage": 64,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20575701-columbia-men-s-steens-mountain-ii-fleece-gloves-sizes-sm-xl-city-grey-black-or-collegiate-navy-12-60-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Columbia Men's Steens Mountain II Fleece Gloves (Sizes Sm-XL: City Grey, Black or Collegiate Navy) $12.60 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 763,
+    "title": "عرض Amazon: Garmin Instinct 3 Solar 50mm Rugged GPS Smartwatch $249.99 + Free Shipping",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Garmin Instinct 3 Solar 50mm Rugged GPS Smartwatch $249.99 + Free Shipping"
+  },
+  {
     "id": 737,
     "title": "عرض Slickdeals: Milwaukee M18 18V Brushless PACKOUT Jobsite Fan + 700-Lumen LED Lantern/Trouble Light $149 + Free S&H",
     "store": "Slickdeals",
@@ -2275,346 +2616,5 @@
       "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Dollar General Stores: Last-Minute Stocking Gift Cards: H&M, Chipotle, Taco Bell 10% Off & More (Valid thru 12/26)"
-  },
-  {
-    "id": 652,
-    "title": "عرض Amazon: ORICO 7-in-1 GaN Power Strip w/ Flat Plug & 3 USB Ports: 10' $11.05; 5' $9.75",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 11.05,
-    "discountedPrice": 9.75,
-    "currency": "USD",
-    "discountPercentage": 12,
-    "couponCode": "7O3PSCQ4",
-    "affiliateUrl": "https://slickdeals.net/f/20538834-orico-7-in-1-gan-power-strip-w-flat-plug-wide-spaced-outlets-3-usb-ports-9-74-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 11.05
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود 7O3PSCQ4 عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "ORICO 7-in-1 GaN Power Strip w/ Flat Plug & 3 USB Ports: 10' $11.05; 5' $9.75"
-  },
-  {
-    "id": 653,
-    "title": "عرض Amazon: Superficial Adult Party Card Game 2 for $5",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 5.0,
-    "currency": "USD",
-    "discountPercentage": 86,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20561670-superficial-adult-party-card-game-2-for-4-99-w-prime-s-h-ac?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Superficial Adult Party Card Game 2 for $5"
-  },
-  {
-    "id": 654,
-    "title": "عرض Slickdeals: Walgreens Photo Offer: 3.75\"x5.75\" Custom Bottle Photo Label $1.20 + Free Same-Day Pickup Only",
-    "store": "Slickdeals",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 3.99,
-    "discountedPrice": 1.2,
-    "currency": "USD",
-    "discountPercentage": 70,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20562900-walgreens-photo-offer-3-75-x5-75-custom-bottle-photo-label-1-20-free-same-day-pickup-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 3.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Walgreens Photo Offer: 3.75\"x5.75\" Custom Bottle Photo Label $1.20 + Free Same-Day Pickup Only"
-  },
-  {
-    "id": 655,
-    "title": "عرض Slickdeals: 12-Ct Charmin Mega XL Toilet Paper Rolls (Ultra Strong/Soft) + Earn $25 WG Cash 3 for $51.75 + Free Pickup",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 51.75,
-    "discountedPrice": 25.0,
-    "currency": "USD",
-    "discountPercentage": 52,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20563095-12-ct-charmin-mega-xl-toilet-paper-rolls-ultra-strong-soft-earn-25-wg-cash-3-for-51-75-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 51.75
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "12-Ct Charmin Mega XL Toilet Paper Rolls (Ultra Strong/Soft) + Earn $25 WG Cash 3 for $51.75 + Free Pickup"
-  },
-  {
-    "id": 656,
-    "title": "عرض Amazon: Google Pixel Watch 2 GPS 41mm Smartwatch in Matte Black (No Wristband/Puck Only) $58 + Free S&H w/ Amazon Prime",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566128-58-new-google-pixel-watch-2-41mm-ga05377-us-matte-black-no-wristband-puck-only-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Google Pixel Watch 2 GPS 41mm Smartwatch in Matte Black (No Wristband/Puck Only) $58 + Free S&H w/ Amazon Prime"
-  },
-  {
-    "id": 657,
-    "title": "عرض Amazon: Amazon Basics 65W 2-Port Fast Charging GaN USB-C Wall Charger (Black) $15 + Free S&H w/ Amazon Prime",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 15.0,
-    "discountedPrice": 14.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20564001-amazon-basics-65w-fast-charging-gan-usb-c-wall-charger-2-port-14-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 15.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Amazon Basics 65W 2-Port Fast Charging GaN USB-C Wall Charger (Black) $15 + Free S&H w/ Amazon Prime"
-  },
-  {
-    "id": 658,
-    "title": "عرض Amazon: Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 12.6,
-    "discountedPrice": 12.59,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20564412-hasbro-gaming-the-game-of-life-super-mario-edition-board-game-12-60?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 12.6
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Hasbro Gaming The Game of Life: Super Mario Edition Board Game $12.60"
-  },
-  {
-    "id": 659,
-    "title": "عرض Slickdeals: Battlefield 6 (PS5 Digital Download) $17.50",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 17.5,
-    "discountedPrice": 17.49,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20552919-ps-17-49-battlefield-6-ps5-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 17.5
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Battlefield 6 (PS5 Digital Download) $17.50"
-  },
-  {
-    "id": 660,
-    "title": "عرض Amazon: Logitech G F310 Wired USB PC Gamepad Controller $10 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.0,
-    "discountedPrice": 9.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20554140-logitech-g-f310-wired-usb-pc-gamepad-controller-10-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Logitech G F310 Wired USB PC Gamepad Controller $10 + Free S&H"
-  },
-  {
-    "id": 661,
-    "title": "عرض Best Buy: Open Boxes: HP OmniBook X Flip (2026): 16\" FHD+ OLED Touch, Intel Core Ultra 7 355, 16GB LPDDR5, 1TB SSD $842.99",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 883.99,
-    "discountedPrice": 842.99,
-    "currency": "USD",
-    "discountPercentage": 5,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566206-open-boxes-hp-omnibook-x-flip-2026-16-fhd-oled-touch-intel-core-ultra-7-355-16gb-lpddr5-1tb-ssd-842-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 883.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Open Boxes: HP OmniBook X Flip (2026): 16\" FHD+ OLED Touch, Intel Core Ultra 7 355, 16GB LPDDR5, 1TB SSD $842.99"
-  },
-  {
-    "id": 662,
-    "title": "عرض Slickdeals: ASUS - V16 16\" 2K Gaming Laptop - Intel Core 7 Processor 240H with NVIDIA GeForce RTX 5050 - 8GB Memory - 512GB SSD - Black $899.99",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 899.99,
-    "discountedPrice": 849.99,
-    "currency": "USD",
-    "discountPercentage": 6,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566089-asus-v16-16-2k-gaming-laptop-intel-core-7-processor-240h-with-nvidia-geforce-rtx-5050-8gb-memory-512gb-ssd-black-899-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 899.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "ASUS - V16 16\" 2K Gaming Laptop - Intel Core 7 Processor 240H with NVIDIA GeForce RTX 5050 - 8GB Memory - 512GB SSD - Black $899.99"
-  },
-  {
-    "id": 663,
-    "title": "عرض Amazon: 100W Lisen 3-Port GaN Foldable Wall Charger w/ 240W Usb-c Cable (Grey) $23.99 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 23.99,
-    "currency": "USD",
-    "discountPercentage": 31,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20566011-100w-lisen-3-port-gan-foldable-wall-charger-w-240w-usb-c-cable-grey-23-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "100W Lisen 3-Port GaN Foldable Wall Charger w/ 240W Usb-c Cable (Grey) $23.99 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 664,
-    "title": "عرض Walmart: WORKPRO 4\" Slip Joint Pliers (Silver or Black) from $12.27 + Free Shipping w/ Walmart+ or on $35+",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 12.27,
-    "currency": "USD",
-    "discountPercentage": 65,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20565852-workpro-4-slip-joint-pliers-silver-or-black-from-12-27-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "WORKPRO 4\" Slip Joint Pliers (Silver or Black) from $12.27 + Free Shipping w/ Walmart+ or on $35+"
   }
 ]
