@@ -1,5 +1,345 @@
 [
   {
+    "id": 796,
+    "title": "عرض Amazon: Select Locations: Amazon Fresh: Select Healthcare Products & More 80% Off + Free Delivery on $100+",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 20.0,
+    "currency": "USD",
+    "discountPercentage": 80,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20571684-amazon-fresh-80-off-at-checkout-50-off-and-20-on-health-beauty-supplements-pet-etc?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Locations: Amazon Fresh: Select Healthcare Products & More 80% Off + Free Delivery on $100+"
+  },
+  {
+    "id": 797,
+    "title": "عرض Newegg: $25 Fandango at Home eGift Card (Email Delivery) $19.20",
+    "store": "Newegg",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 25.0,
+    "discountedPrice": 19.2,
+    "currency": "USD",
+    "discountPercentage": 23,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20580642-19-20-fandango-25-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 25.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Newegg لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$25 Fandango at Home eGift Card (Email Delivery) $19.20"
+  },
+  {
+    "id": 798,
+    "title": "عرض Amazon: G4Free Women's Fleece-Lined High Rise Flare Yoga Pants (Various) $12",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 29.99,
+    "discountedPrice": 12.0,
+    "currency": "USD",
+    "discountPercentage": 60,
+    "couponCode": "6JQ01FTO",
+    "affiliateUrl": "https://slickdeals.net/f/20574426-g4free-women-s-fleece-lined-high-rise-flare-yoga-pants-various-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 29.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود 6JQ01FTO عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "G4Free Women's Fleece-Lined High Rise Flare Yoga Pants (Various) $12"
+  },
+  {
+    "id": 799,
+    "title": "عرض eBay: Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20580204-refurb-roborock-qx-revo-robot-vacuum-mop-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H"
+  },
+  {
+    "id": 800,
+    "title": "عرض Amazon: 3-Pc American Tourister Westridge Hardshell Spinner Luggage Set (20\", 24\" & 28\") $130 & More + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 130.0,
+    "discountedPrice": 6.0,
+    "currency": "USD",
+    "discountPercentage": 95,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20577258-woot-samsonite-american-tourister-more-luggage-items-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 130.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "3-Pc American Tourister Westridge Hardshell Spinner Luggage Set (20\", 24\" & 28\") $130 & More + Free S&H w/ Amazon Prime"
+  },
+  {
+    "id": 801,
+    "title": "عرض Walmart: 5-Tier WORKPRO 30\" x 14\" x 60\" Adjustable Metal Shelving Unit w/ Hooks $36 + Free S&H",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 36.0,
+    "discountedPrice": 35.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20548689-workpro-5-tier-30-x-14-x-60-metal-shelving-unit-w-hooks-750-lb-capacity-35-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 36.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "5-Tier WORKPRO 30\" x 14\" x 60\" Adjustable Metal Shelving Unit w/ Hooks $36 + Free S&H"
+  },
+  {
+    "id": 802,
+    "title": "عرض Walmart: George Men's Classic Fit Long Sleeve Dress Shirt (Various) from $6.95",
+    "store": "Walmart",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 6.95,
+    "discountedPrice": 1.0,
+    "currency": "USD",
+    "discountPercentage": 86,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20572983-6-93-to-8-11-george-men-s-classic-fit-dress-shirt-with-long-sleeves-available-in-6-colors-patterns?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 6.95
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "George Men's Classic Fit Long Sleeve Dress Shirt (Various) from $6.95"
+  },
+  {
+    "id": 803,
+    "title": "عرض Slickdeals: DeWALT 20V MAX 6.0Ah + 4.0Ah Battery & Charger Starter Kit + Select Bonus Tool $199 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 265.33,
+    "discountedPrice": 199.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20573631-dewalt-20v-max-lithium-ion-6-0ah-and-4-0ah-battery-and-charger-free-tool-or-battery-of-choice-14-options-199?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 265.33
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "DeWALT 20V MAX 6.0Ah + 4.0Ah Battery & Charger Starter Kit + Select Bonus Tool $199 + Free S&H"
+  },
+  {
+    "id": 804,
+    "title": "عرض Amazon: Lauvee Wall Mount Sports Ball Holder (Various Styles) from $3.50",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 6.99,
+    "discountedPrice": 3.5,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20574684-lauvee-wall-mount-sports-ball-holder-for-basketballs-soccer-balls-more-various-styles-from-3-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 6.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Lauvee Wall Mount Sports Ball Holder (Various Styles) from $3.50"
+  },
+  {
+    "id": 805,
+    "title": "عرض Amazon: RockDove Men's Pufflite Two-Tone Quilted House Loafer Slipper (Various) from $12",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 16.0,
+    "discountedPrice": 12.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20579067-rockdove-men-s-pufflite-quilted-nylon-indoor-outdoor-camp-slippers-w-memory-foam-collapsible-heel-8-13-various-colors-from-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 16.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "RockDove Men's Pufflite Two-Tone Quilted House Loafer Slipper (Various) from $12"
+  },
+  {
+    "id": 806,
+    "title": "عرض Best Buy: Lenovo - Yoga 7a 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 430 (2026)- 16GB Memory - 512GB Storage - Copilot+ PC - Seashell - $749.99",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20579733-lenovo-yoga-7a-2-in-1-14-2k-oled-touchscreen-laptop-amd-ryzen-ai-5-430-2026-16gb-memory-512gb-storage-copilot-pc-seashell-749-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Lenovo - Yoga 7a 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 430 (2026)- 16GB Memory - 512GB Storage - Copilot+ PC - Seashell - $749.99"
+  },
+  {
+    "id": 807,
+    "title": "عرض Best Buy: Open Box Excellent: Dell - XPS 13.4\" 3K Touchscreen Laptop - Intel Core 5 Series 3 320 2026 - 16GB Memory - 512GB Storage - $585.99",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20579706-open-box-excellent-dell-xps-13-4-3k-touchscreen-laptop-intel-core-5-series-3-320-2026-16gb-memory-512gb-storage-585-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Open Box Excellent: Dell - XPS 13.4\" 3K Touchscreen Laptop - Intel Core 5 Series 3 320 2026 - 16GB Memory - 512GB Storage - $585.99"
+  },
+  {
+    "id": 808,
+    "title": "عرض Walmart: Monster Jam Showdown (PS5) $14.97 + Free Shipping w/ Walmart+ or on $35+",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 14.97,
+    "currency": "USD",
+    "discountPercentage": 57,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20578623-monster-jam-showdown-ps5-14-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Monster Jam Showdown (PS5) $14.97 + Free Shipping w/ Walmart+ or on $35+"
+  },
+  {
     "id": 779,
     "title": "عرض Amazon: 58-Pc Steelite Electric Precision Screwdriver Kit w/ Magnetic Workpad $19",
     "store": "Amazon",
@@ -2274,345 +2614,5 @@
       "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Costco Members: Bose QuietComfort SC Noise-Cancelling Headphones (2nd Gen) $180 + Free S&H"
-  },
-  {
-    "id": 699,
-    "title": "عرض Slickdeals: Vans Men's or Women's Authentic Shoes (Various Colors) $25 & More + Free Pickup or Free S&H on $50+",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 50.0,
-    "discountedPrice": 25.0,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20570811-vans-men-s-or-women-s-authentic-shoe-various-colors-24-99-vans-women-s-super-lowpro-shoe-24-99-more-free-shipping-on-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 50.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Vans Men's or Women's Authentic Shoes (Various Colors) $25 & More + Free Pickup or Free S&H on $50+"
-  },
-  {
-    "id": 700,
-    "title": "عرض Walmart: 3-Pk Zhu Zhu Pets Aquarium Motorized Sea Creature Toys (Orca, Butterfly Fish & Narwhal) $5.10",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 5.1,
-    "discountedPrice": 5.08,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20568963-zhu-zhu-pets-aquarium-3-pack-motorized-sea-creatures-orca-butterfly-fish-narwhal-5-08-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 5.1
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3-Pk Zhu Zhu Pets Aquarium Motorized Sea Creature Toys (Orca, Butterfly Fish & Narwhal) $5.10"
-  },
-  {
-    "id": 701,
-    "title": "عرض Slickdeals: Milwaukee M12 12V Cordless 1/4\" Hex Screwdriver Kit w/ 1.5Ah Battery & Charger $65 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 65.0,
-    "discountedPrice": 64.97,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20570562-64-97-fs-hd-milwaukee-m12-12v-lithium-ion-cordless-1-4-in-hex-screwdriver-kit?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 65.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Milwaukee M12 12V Cordless 1/4\" Hex Screwdriver Kit w/ 1.5Ah Battery & Charger $65 + Free S&H"
-  },
-  {
-    "id": 702,
-    "title": "عرض Lenovo: 12.1\" Lenovo Idea Tab Plus 2.5K 90Hz Wi-Fi Tablet w/ 256GB UFS Storage $230 + Free S&H",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 230.0,
-    "discountedPrice": 229.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20549265-lenovo-idea-tab-plus-12-1-2-5k-90hz-android-tablet-8gb-ram-256gb-luna-gray-229-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 230.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "12.1\" Lenovo Idea Tab Plus 2.5K 90Hz Wi-Fi Tablet w/ 256GB UFS Storage $230 + Free S&H"
-  },
-  {
-    "id": 703,
-    "title": "عرض Slickdeals: Bosch 18V Brushless Cordless 1/2\" Hammer Drill (Bare Tool) $79 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20569536-bosch-18v-brushless-cordless-1-2-hammer-drill-gsb18v-800cn-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Bosch 18V Brushless Cordless 1/2\" Hammer Drill (Bare Tool) $79 + Free S&H"
-  },
-  {
-    "id": 704,
-    "title": "عرض Nike: Nike Men's Zoom Skylon 11 Shoes (2 Colors) $55.50 + Free S&H",
-    "store": "Nike",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 73.97,
-    "discountedPrice": 55.5,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20571306-nike-men-s-zoom-skylon-11-shoes-volt-black-light-smoke-grey-metallic-silver-55-48-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 73.97
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Nike Men's Zoom Skylon 11 Shoes (2 Colors) $55.50 + Free S&H"
-  },
-  {
-    "id": 705,
-    "title": "عرض Adidas: adidas Terrex Skychaser AX5 Women's Hiking Shoes (Limited Sizes, Beige/Green) $35 + Free S&H",
-    "store": "Adidas",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 50.0,
-    "discountedPrice": 35.0,
-    "currency": "USD",
-    "discountPercentage": 30,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20570535-adidas-terrex-skychaser-ax5-hiking-shoes-beige-grey-two-tent-green-35-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 50.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "adidas Terrex Skychaser AX5 Women's Hiking Shoes (Limited Sizes, Beige/Green) $35 + Free S&H"
-  },
-  {
-    "id": 706,
-    "title": "عرض Amazon: Saucony Men's Hurricane 25 Running Shoes (various) $79.95 + Free S&H",
-    "store": "Amazon",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20570583-saucony-men-s-hurricane-25-running-shoes-various-79-95-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Saucony Men's Hurricane 25 Running Shoes (various) $79.95 + Free S&H"
-  },
-  {
-    "id": 707,
-    "title": "عرض Slickdeals: Acer Swift Spin 14 AI: 14\" FHD+ IPS 120Hz Touch, Snapdragon X2 Elite X2E-78-100, 16GB LPDDR5, 512GB $799.99",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1066.65,
-    "discountedPrice": 799.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20569530-acer-swift-spin-14-ai-14-fhd-ips-120hz-touch-snapdragon-x2-elite-x2e-78-100-16gb-lpddr5-512gb-799-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1066.65
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Acer Swift Spin 14 AI: 14\" FHD+ IPS 120Hz Touch, Snapdragon X2 Elite X2E-78-100, 16GB LPDDR5, 512GB $799.99"
-  },
-  {
-    "id": 708,
-    "title": "عرض Walmart: Reebok Unisex Adult Laredo 19.5\" Laptop Backpack, Black Camo $15",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20569164-reebok-unisex-adult-laredo-19-5-laptop-backpack-black-camo-15?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Reebok Unisex Adult Laredo 19.5\" Laptop Backpack, Black Camo $15"
-  },
-  {
-    "id": 709,
-    "title": "عرض Walmart: Dash 23L Air Fryer Toaster Oven (Black) $39.84 + Free Shipping",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20568912-dash-23l-air-fryer-toaster-oven-black-39-84-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Dash 23L Air Fryer Toaster Oven (Black) $39.84 + Free Shipping"
-  },
-  {
-    "id": 710,
-    "title": "عرض Amazon: Maestro (Nintendo Switch) $29.99 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 29.99,
-    "currency": "USD",
-    "discountPercentage": 14,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20568213-maestro-nintendo-switch-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Maestro (Nintendo Switch) $29.99 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 679,
-    "title": "عرض Best Buy: FINAL FANTASY TACTICS: The Ivalice Chronicles (PS5) $25 + Free S&H",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 25.0,
-    "discountedPrice": 24.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566734-final-fantasy-tactics-the-ivalice-chronicles-playstation-5-24-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 25.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "FINAL FANTASY TACTICS: The Ivalice Chronicles (PS5) $25 + Free S&H"
   }
 ]
