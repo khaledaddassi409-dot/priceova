@@ -1,5 +1,450 @@
 [
   {
+    "id": 903,
+    "title": "عرض Best Buy: Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT $1300 + Free S&H",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1733.33,
+    "discountedPrice": 1300.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20586414-acer-nitro-65-gaming-desktop-pc-ryzen-7-8700f-rx-9060-xt-16gb-16gb-ddr5-1tb-ssd-1299-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1733.33
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT $1300 + Free S&H"
+  },
+  {
+    "id": 904,
+    "title": "عرض Amazon: Amazon Prime Video Channels Sale: 2-Month Starz $6, 2-Month MGM+ $4 & More (Valid until 1/2)",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 6.0,
+    "discountedPrice": 4.0,
+    "currency": "USD",
+    "discountPercentage": 33,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20582931-amazon-prime-members-video-subscription-offer-2-month-starz-2-99-month-2-month-amc-premium-bbc-select-mgm-kino-films-shudder-1-99-month-more-via-amazon-valid-thru-1-2?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 6.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Amazon Prime Video Channels Sale: 2-Month Starz $6, 2-Month MGM+ $4 & More (Valid until 1/2)"
+  },
+  {
+    "id": 905,
+    "title": "عرض Amazon: 48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) $195 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 195.0,
+    "discountedPrice": 194.93,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20567823-amazfit-t-rex-3-48mm-rugged-smartwatch-w-dual-band-gps-amoled-display-onyx-black-194-93-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 195.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "48mm Amazfit T-Rex 3 Rugged GPS AMOLED Smartwatch (Onyx Black) $195 + Free S&H"
+  },
+  {
+    "id": 906,
+    "title": "عرض Amazon: 6' National Tree Company Pre-Lit North Valley Spruce Christmas Tree $35 & More + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 17.0,
+    "currency": "USD",
+    "discountPercentage": 83,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20585259-6-national-tree-company-pre-lit-north-valley-spruce-christmas-tree-35-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "6' National Tree Company Pre-Lit North Valley Spruce Christmas Tree $35 & More + Free S&H"
+  },
+  {
+    "id": 907,
+    "title": "عرض Amazon: Baseus W1 4K Indoor Window Security Camera w/ 130° View & Night Vision $40 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 40.0,
+    "currency": "USD",
+    "discountPercentage": 60,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20560350-baseus-security-primesentinel-w1-window-4k-camera-60-off-w-code-w1edmxmas-39-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Baseus W1 4K Indoor Window Security Camera w/ 130° View & Night Vision $40 + Free S&H"
+  },
+  {
+    "id": 908,
+    "title": "عرض Amazon: Coostar Men's Insulated Waterproof Snow Boots (Black) $30 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 30.0,
+    "discountedPrice": 29.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20542809-men-s-insulated-waterproof-snow-boots-cold-weather-winter-boots-w-promo-code-29-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 30.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Coostar Men's Insulated Waterproof Snow Boots (Black) $30 + Free S&H"
+  },
+  {
+    "id": 909,
+    "title": "عرض Amazon: HomeKey Smart Lock LNDU HK01Keyless Entry Door Lock w/ Fingerprint Deadbolt $45 + Free S&H",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 60.0,
+    "discountedPrice": 45.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20570271-44-99-amz-homekey-smart-lock-lndu-hk01keyless-entry-door-lock-fingerprint-deadbolt-apple-homekit-fingerprint-app-auto-lock-anti-peep-code-ip65-water-resistant-bhma?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 60.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "HomeKey Smart Lock LNDU HK01Keyless Entry Door Lock w/ Fingerprint Deadbolt $45 + Free S&H"
+  },
+  {
+    "id": 910,
+    "title": "عرض Amazon: Garvee Shoe Cabinet w/ 4 Flip Drawers $30 + Free S&H",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 59.99,
+    "discountedPrice": 30.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": "KUMU5SAF",
+    "affiliateUrl": "https://slickdeals.net/f/20586876-garvee-flip-door-shoe-cabinet-w-adjustable-shelf-4-colors-4-drawer-30-00-6-drawer-35-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 59.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود KUMU5SAF عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Garvee Shoe Cabinet w/ 4 Flip Drawers $30 + Free S&H"
+  },
+  {
+    "id": 911,
+    "title": "عرض Amazon: 10-Pk 1.75mm Polymaker Panchroma Matte PLA 3D Printer Bundle (Black) $76.95 w/ S&S + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 80.99,
+    "discountedPrice": 76.95,
+    "currency": "USD",
+    "discountPercentage": 5,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20572464-10-pk-1-75mm-polymaker-panchroma-matte-pla-3d-printer-bundle-2-colors-76-95-w-s-s-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 80.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "10-Pk 1.75mm Polymaker Panchroma Matte PLA 3D Printer Bundle (Black) $76.95 w/ S&S + Free S&H"
+  },
+  {
+    "id": 912,
+    "title": "عرض Amazon: 811-Pc LEGO Disney & Pixar WALL-E & EVE Building Set (43279) $55.95 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20587413-811-piece-lego-disney-pixar-wall-e-eve-building-set-43279-55-95-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "811-Pc LEGO Disney & Pixar WALL-E & EVE Building Set (43279) $55.95 + Free S&H"
+  },
+  {
+    "id": 913,
+    "title": "عرض Slickdeals: Round Trip Eugene OR - San Diego or Vice Versa $97 Nonstop Airfares on Southwest Airlines BE (Spring Travel January - March 2027)",
+    "store": "Slickdeals",
+    "category": "travel",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20588259-round-trip-eugene-or-san-diego-or-vice-versa-97-nonstop-airfares-on-southwest-airlines-be-spring-travel-january-march-2027?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Round Trip Eugene OR - San Diego or Vice Versa $97 Nonstop Airfares on Southwest Airlines BE (Spring Travel January - March 2027)"
+  },
+  {
+    "id": 914,
+    "title": "عرض Slickdeals: Round Trip Sacramento CA - Seattle or Vice Versa $157 Nonstop Airfares on Southwest or Alaska Airlines BE (Travel January - May 2027)",
+    "store": "Slickdeals",
+    "category": "travel",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20587959-round-trip-sacramento-ca-seattle-or-vice-versa-157-nonstop-airfares-on-southwest-or-alaska-airlines-be-travel-january-may-2027?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Round Trip Sacramento CA - Seattle or Vice Versa $157 Nonstop Airfares on Southwest or Alaska Airlines BE (Travel January - May 2027)"
+  },
+  {
+    "id": 915,
+    "title": "عرض Dell: MicroCenter: Dell 16\" DC16251 Laptop (Core 7/32GB/1TB/16 inch FHD touchscreen) $899.99",
+    "store": "Dell",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1199.99,
+    "discountedPrice": 899.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20587737-microcenter-dell-16-dc16251-laptop-core-7-32gb-1tb-16-inch-fhd-touchscreen-899-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1199.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Dell لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "MicroCenter: Dell 16\" DC16251 Laptop (Core 7/32GB/1TB/16 inch FHD touchscreen) $899.99"
+  },
+  {
+    "id": 916,
+    "title": "عرض Amazon: [SnS, AC] $9.17 or $7.50 | 48-Count Rayovac AA Alkaline Batteries at Amazon",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 9.17,
+    "discountedPrice": 7.5,
+    "currency": "USD",
+    "discountPercentage": 18,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20587464-sns-ac-9-17-or-7-50-48-count-rayovac-aa-alkaline-batteries-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 9.17
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "[SnS, AC] $9.17 or $7.50 | 48-Count Rayovac AA Alkaline Batteries at Amazon"
+  },
+  {
+    "id": 917,
+    "title": "عرض Walmart: Sonic Origins Plus (Nintendo Switch) $17.97 + Free Shipping w/ Walmart+ or on $35+",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 17.97,
+    "currency": "USD",
+    "discountPercentage": 49,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20587245-sonic-origins-plus-nintendo-switch-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Sonic Origins Plus (Nintendo Switch) $17.97 + Free Shipping w/ Walmart+ or on $35+"
+  },
+  {
+    "id": 918,
+    "title": "عرض Amazon: 22\" x 19\" Aisslro Silicone Cat Litter or Feeding Mat (Light Green, Light Blue) $7.99 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 7.99,
+    "currency": "USD",
+    "discountPercentage": 77,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20586786-22-x-19-aisslro-silicone-cat-litter-or-feeding-mat-light-green-light-blue-7-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "22\" x 19\" Aisslro Silicone Cat Litter or Feeding Mat (Light Green, Light Blue) $7.99 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 919,
+    "title": "عرض Adidas: Costco Members - adidas Men’s Breaknet 3.0 Shoe (black or white) - $26.99 + FS",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20586690-costco-members-adidas-men-s-breaknet-3-0-shoe-black-or-white-26-99-fs?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Costco Members - adidas Men’s Breaknet 3.0 Shoe (black or white) - $26.99 + FS"
+  },
+  {
     "id": 887,
     "title": "عرض Best Buy: Apple Watch Ultra 3 49mm GPS + Cellular Smartwatch (various band/colors) $499 & More + Free S&H",
     "store": "Best Buy",
@@ -2172,451 +2617,5 @@
       "متاح عبر متجر Newegg لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "$50 Banana Republic eGift Card (Email Delivery) $38"
-  },
-  {
-    "id": 814,
-    "title": "عرض Slickdeals: Milwaukee M18 FUEL 500 CFM Cordless Blower (Bare Tool) $109 + Free S&H $150+",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 150.0,
-    "discountedPrice": 109.0,
-    "currency": "USD",
-    "discountPercentage": 27,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20578938-milwaukee-m18-fuel-cordless-blower-bare-tool-3017-20-109-at-fasteners-inc?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 150.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Milwaukee M18 FUEL 500 CFM Cordless Blower (Bare Tool) $109 + Free S&H $150+"
-  },
-  {
-    "id": 815,
-    "title": "عرض Slickdeals: Klein Tools MODbox Folding Work Bench $100 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 99.98,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20551845-klein-tools-modbox-folding-work-bench-54410mb-99-98-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Klein Tools MODbox Folding Work Bench $100 + Free S&H"
-  },
-  {
-    "id": 816,
-    "title": "عرض Slickdeals: Merrell Men's Winter Moc 3 Slip-On Shoes (Various) $43.20 + Free S&H on $75+",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 75.0,
-    "discountedPrice": 43.2,
-    "currency": "USD",
-    "discountPercentage": 42,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20570301-merrell-men-s-winter-moc-3-slip-on-shoes-gunsmoke-43-19-free-shipping-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 75.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Merrell Men's Winter Moc 3 Slip-On Shoes (Various) $43.20 + Free S&H on $75+"
-  },
-  {
-    "id": 817,
-    "title": "عرض Amazon: 6-Pk 8-Oz Better Than Bouillon Seasoned Vegetable Base $14.80",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 14.8,
-    "discountedPrice": 14.79,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20574876-6-pack-8-oz-better-than-bouillon-seasoned-vegetable-base-14-79-2-47-each-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 14.8
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "6-Pk 8-Oz Better Than Bouillon Seasoned Vegetable Base $14.80"
-  },
-  {
-    "id": 818,
-    "title": "عرض Slickdeals: 10' Anker Bio-Nylon USB-C to Lighting Cable (Green) $9 + Free S&H w/ Prime",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 9.0,
-    "discountedPrice": 8.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20581644-10-anker-bio-nylon-usb-c-to-lightning-cable-8-99-free-shipping-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 9.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "10' Anker Bio-Nylon USB-C to Lighting Cable (Green) $9 + Free S&H w/ Prime"
-  },
-  {
-    "id": 819,
-    "title": "عرض Walmart: ASUS VivoBook 15: 15.6” FHD IPS, Intel Core 5 315, 8GB DDR5, 256GB SSD $369",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 492.0,
-    "discountedPrice": 369.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20581854-asus-vivobook-15-15-6-fhd-ips-intel-core-5-315-8gb-ddr5-256gb-ssd-369?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 492.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "ASUS VivoBook 15: 15.6” FHD IPS, Intel Core 5 315, 8GB DDR5, 256GB SSD $369"
-  },
-  {
-    "id": 820,
-    "title": "عرض Lenovo: Lenovo - IdeaPad Slim 3i 15.3\" 2k Touchscreen - Core 7 Processor 350 (2026) - 16GB, 256GB $550",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20581029-lenovo-ideapad-slim-3i-15-3-2k-touchscreen-core-7-processor-350-2026-16gb-256gb-550?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Lenovo - IdeaPad Slim 3i 15.3\" 2k Touchscreen - Core 7 Processor 350 (2026) - 16GB, 256GB $550"
-  },
-  {
-    "id": 821,
-    "title": "عرض Amazon: ThermoMaven ProfessionaI Meat Digital Thermometer $7 + Free Shipping w/ Prime or $35+ Orders",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 7.0,
-    "currency": "USD",
-    "discountPercentage": 80,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20580927-thermomaven-professionai-meat-digital-thermometer-7-free-shipping-w-prime-or-35-orders?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "ThermoMaven ProfessionaI Meat Digital Thermometer $7 + Free Shipping w/ Prime or $35+ Orders"
-  },
-  {
-    "id": 822,
-    "title": "عرض Walmart: Little Tikes Kids Cape Cottage Playhouse (Black/ White or Pink) $69 + Free Shipping",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20580843-little-tikes-kids-cape-cottage-playhouse-black-white-or-pink-69-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Little Tikes Kids Cape Cottage Playhouse (Black/ White or Pink) $69 + Free Shipping"
-  },
-  {
-    "id": 823,
-    "title": "عرض Slickdeals: Round Trip Chicago - Kauai Hawaii or Vice Versa $423 Airfares on Alaska, Delta, American or United Airlines BE (Travel January - May 2027)",
-    "store": "Slickdeals",
-    "category": "travel",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20580420-round-trip-chicago-kauai-hawaii-or-vice-versa-423-airfares-on-alaska-delta-american-or-united-airlines-be-travel-january-may-2027?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Round Trip Chicago - Kauai Hawaii or Vice Versa $423 Airfares on Alaska, Delta, American or United Airlines BE (Travel January - May 2027)"
-  },
-  {
-    "id": 824,
-    "title": "عرض Slickdeals: IBUYPOWER RDY Element 9 Pro 9070 XT 32GB DDR5, 7800X3D 2TB SSD + FREE MSI Monitor + ASUS Keyboard / Mouse / Headset / Mousepad",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1999.0,
-    "discountedPrice": 100.0,
-    "currency": "USD",
-    "discountPercentage": 95,
-    "couponCode": "12DEALS",
-    "affiliateUrl": "https://slickdeals.net/f/20579211-ibuypower-rdy-element-9-pro-9070-xt-32gb-ddr5-7800x3d-2tb-ssd-free-msi-monitor-asus-keyboard-mouse-headset-mousepad?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1999.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود 12DEALS عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "IBUYPOWER RDY Element 9 Pro 9070 XT 32GB DDR5, 7800X3D 2TB SSD + FREE MSI Monitor + ASUS Keyboard / Mouse / Headset / Mousepad"
-  },
-  {
-    "id": 796,
-    "title": "عرض Amazon: Select Locations: Amazon Fresh: Select Healthcare Products & More 80% Off + Free Delivery on $100+",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 20.0,
-    "currency": "USD",
-    "discountPercentage": 80,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20571684-amazon-fresh-80-off-at-checkout-50-off-and-20-on-health-beauty-supplements-pet-etc?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Locations: Amazon Fresh: Select Healthcare Products & More 80% Off + Free Delivery on $100+"
-  },
-  {
-    "id": 797,
-    "title": "عرض Newegg: $25 Fandango at Home eGift Card (Email Delivery) $19.20",
-    "store": "Newegg",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 25.0,
-    "discountedPrice": 19.2,
-    "currency": "USD",
-    "discountPercentage": 23,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20580642-19-20-fandango-25-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 25.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Newegg لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$25 Fandango at Home eGift Card (Email Delivery) $19.20"
-  },
-  {
-    "id": 798,
-    "title": "عرض Amazon: G4Free Women's Fleece-Lined High Rise Flare Yoga Pants (Various) $12",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 29.99,
-    "discountedPrice": 12.0,
-    "currency": "USD",
-    "discountPercentage": 60,
-    "couponCode": "6JQ01FTO",
-    "affiliateUrl": "https://slickdeals.net/f/20574426-g4free-women-s-fleece-lined-high-rise-flare-yoga-pants-various-11-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 29.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود 6JQ01FTO عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "G4Free Women's Fleece-Lined High Rise Flare Yoga Pants (Various) $12"
-  },
-  {
-    "id": 799,
-    "title": "عرض eBay: Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20580204-refurb-roborock-qx-revo-robot-vacuum-mop-dock-180-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Excellent Refurb: Roborock QX Revo Robot Vacuum + Mop + Multifunctional Dock $180 + Free S&H"
-  },
-  {
-    "id": 800,
-    "title": "عرض Amazon: 3-Pc American Tourister Westridge Hardshell Spinner Luggage Set (20\", 24\" & 28\") $130 & More + Free S&H w/ Amazon Prime",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 130.0,
-    "discountedPrice": 6.0,
-    "currency": "USD",
-    "discountPercentage": 95,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20577258-woot-samsonite-american-tourister-more-luggage-items-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 130.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3-Pc American Tourister Westridge Hardshell Spinner Luggage Set (20\", 24\" & 28\") $130 & More + Free S&H w/ Amazon Prime"
-  },
-  {
-    "id": 801,
-    "title": "عرض Walmart: 5-Tier WORKPRO 30\" x 14\" x 60\" Adjustable Metal Shelving Unit w/ Hooks $36 + Free S&H",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 36.0,
-    "discountedPrice": 35.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20548689-workpro-5-tier-30-x-14-x-60-metal-shelving-unit-w-hooks-750-lb-capacity-35-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 36.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "5-Tier WORKPRO 30\" x 14\" x 60\" Adjustable Metal Shelving Unit w/ Hooks $36 + Free S&H"
   }
 ]
