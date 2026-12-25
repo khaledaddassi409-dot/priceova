@@ -1,5 +1,454 @@
 [
   {
+    "id": 856,
+    "title": "عرض Slickdeals: AMC Theatres Movie Ticket: Black $8.35, Yellow $7.30",
+    "store": "Slickdeals",
+    "category": "travel",
+    "region": "usa",
+    "originalPrice": 8.35,
+    "discountedPrice": 7.3,
+    "currency": "USD",
+    "discountPercentage": 13,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20581191-flash-sale-amc-theater-tix-as-much-as-75-off-with-codes-at-giftory?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 8.35
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "AMC Theatres Movie Ticket: Black $8.35, Yellow $7.30"
+  },
+  {
+    "id": 857,
+    "title": "عرض Amazon: 1.75mm SUNLU 3D Printer Filament: 4kg PETG Filament + 1kg PC Engineering Filament $40 + Free S/H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 40.0,
+    "discountedPrice": 39.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20579145-4-kg-sunlu-petg-3d-printer-filament-white-1kg-pc-engineering-filament-39-99-w-prime-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 40.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "1.75mm SUNLU 3D Printer Filament: 4kg PETG Filament + 1kg PC Engineering Filament $40 + Free S/H"
+  },
+  {
+    "id": 858,
+    "title": "عرض Amazon: ThermoMaven ProfessionaI Meat Digital Thermometer $7",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 16.99,
+    "discountedPrice": 7.0,
+    "currency": "USD",
+    "discountPercentage": 59,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20580927-thermomaven-professionai-meat-digital-thermometer-7-free-shipping-w-prime-or-35-orders?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 16.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "ThermoMaven ProfessionaI Meat Digital Thermometer $7"
+  },
+  {
+    "id": 859,
+    "title": "عرض Amazon: 4-Pk 12-Oz S'well Meal Prep Glass Bowls w/ Lids $15",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20583198-4-pack-12-oz-s-well-meal-prep-glass-bowls-w-lids-black-15-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "4-Pk 12-Oz S'well Meal Prep Glass Bowls w/ Lids $15"
+  },
+  {
+    "id": 860,
+    "title": "عرض Amazon: Prime Members: 007 First Light Legacy Edition (PS5, XBOX Series X or PC) $100 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 99.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20582265-007-first-light-legacy-edition-xbox-series-x-99-99-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Prime Members: 007 First Light Legacy Edition (PS5, XBOX Series X or PC) $100 + Free S&H"
+  },
+  {
+    "id": 861,
+    "title": "عرض Nike: Select Soccer Team Hats: Nike Brazil World Cup '26 Trucker Cap $10 & More + Free S&H",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 10.0,
+    "discountedPrice": 9.98,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20579226-nike-usa-world-cup-26-stripes-cap-white-red-navy-9-98-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Soccer Team Hats: Nike Brazil World Cup '26 Trucker Cap $10 & More + Free S&H"
+  },
+  {
+    "id": 862,
+    "title": "عرض Amazon: Ufree Men's Cordless Hair Clipper & Trimmer Set $30 + Free S&H",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 59.99,
+    "discountedPrice": 30.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20579514-ufree-men-s-cordless-hair-clipper-trimmer-set-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 59.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Ufree Men's Cordless Hair Clipper & Trimmer Set $30 + Free S&H"
+  },
+  {
+    "id": 863,
+    "title": "عرض Amazon: Amazon Essentials Men's Slim-Fit Stretch Golf Pants (2 Colors, Limited Sizes) $7 + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 7.0,
+    "discountedPrice": 6.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20582340-amazon-essentials-men-s-slim-fit-stretch-golf-pants-2-colors-limited-sizes-7-free-s-h-w-amazon-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 7.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Amazon Essentials Men's Slim-Fit Stretch Golf Pants (2 Colors, Limited Sizes) $7 + Free S&H w/ Amazon Prime"
+  },
+  {
+    "id": 864,
+    "title": "عرض Amazon: DRAGON QUEST I & II HD-2D Remake (Nintendo Switch) $34.95",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 34.95,
+    "discountedPrice": 34.94,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20583171-dragon-quest-i-ii-hd-2d-remake-nintendo-switch-33-21-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 34.95
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "DRAGON QUEST I & II HD-2D Remake (Nintendo Switch) $34.95"
+  },
+  {
+    "id": 865,
+    "title": "عرض Walmart: Apple Watch SE 3 GPS Smartwatch (Various): 40mm $179, 44mm $209 + Free S&H",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 209.0,
+    "discountedPrice": 179.0,
+    "currency": "USD",
+    "discountPercentage": 14,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20583474-apple-watch-se-3-gps-smartwatch-various-40mm-179-44mm-209-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 209.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Apple Watch SE 3 GPS Smartwatch (Various): 40mm $179, 44mm $209 + Free S&H"
+  },
+  {
+    "id": 866,
+    "title": "عرض eBay: Open Box: 32\" Dell UltraSharp 6K IPS HDR Monitor 60Hz (U3224KB) $629.99 + Free Shipping",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 699.99,
+    "discountedPrice": 629.99,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20585322-open-box-32-dell-ultrasharp-6k-ips-hdr-monitor-60hz-u3224kb-629-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 699.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Open Box: 32\" Dell UltraSharp 6K IPS HDR Monitor 60Hz (U3224KB) $629.99 + Free Shipping"
+  },
+  {
+    "id": 867,
+    "title": "عرض Macy's: Art & Cook 12-Piece Glass Food Storage Set (Blue or Green) $15.99 + Free Store Pickup at Macy's or Free Shipping on $39+",
+    "store": "Macy's",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 39.0,
+    "discountedPrice": 15.99,
+    "currency": "USD",
+    "discountPercentage": 59,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20585070-art-cook-12-piece-glass-food-storage-set-blue-or-green-15-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 39.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Macy's لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Art & Cook 12-Piece Glass Food Storage Set (Blue or Green) $15.99 + Free Store Pickup at Macy's or Free Shipping on $39+"
+  },
+  {
+    "id": 868,
+    "title": "عرض Amazon: TALIX 240W USB-C to USB-C Silicone Fast Charging Cable (Various Lengths) from $5.99 + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 5.99,
+    "currency": "USD",
+    "discountPercentage": 83,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20584899-talix-240w-usb-c-to-usb-c-silicone-fast-charging-cable-various-lengths-from-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "TALIX 240W USB-C to USB-C Silicone Fast Charging Cable (Various Lengths) from $5.99 + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 869,
+    "title": "عرض Slickdeals: Walgreens Last Minute Stocking Stuffers - $4 Or Less, Buy 4 Get 1 Free",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 5.0,
+    "discountedPrice": 4.0,
+    "currency": "USD",
+    "discountPercentage": 20,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20584497-walgreens-last-minute-stocking-stuffers-4-or-less-buy-4-get-1-free?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Walgreens Last Minute Stocking Stuffers - $4 Or Less, Buy 4 Get 1 Free"
+  },
+  {
+    "id": 870,
+    "title": "عرض Slickdeals: Bosch 330-ft Green Self-Leveling 3-plane Laser Level | GLL330-42CGL $435",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 580.0,
+    "discountedPrice": 435.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20584296-bosch-330-ft-green-self-leveling-3-plane-laser-level-gll330-42cgl-435?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 580.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Bosch 330-ft Green Self-Leveling 3-plane Laser Level | GLL330-42CGL $435"
+  },
+  {
+    "id": 871,
+    "title": "عرض Amazon: 2-Pack L LOHAS Dimmable LED Plug-In Night Light w/ Dusk-to-Dawn Sensor (Black or Gold) $5.99 ($3 each) + Free Shipping w/ Prime or on $35+",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 5.99,
+    "discountedPrice": 3.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20584056-2-pack-l-lohas-dimmable-led-plug-in-night-light-w-dusk-to-dawn-sensor-black-or-gold-5-99-3-each-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "2-Pack L LOHAS Dimmable LED Plug-In Night Light w/ Dusk-to-Dawn Sensor (Black or Gold) $5.99 ($3 each) + Free Shipping w/ Prime or on $35+"
+  },
+  {
+    "id": 872,
+    "title": "عرض Amazon: $30 AMZ or Best Buy Valor Mortis - PlayStation 5 or XBOX X",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 40.0,
+    "discountedPrice": 30.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20583231-30-amz-or-best-buy-valor-mortis-playstation-5-or-xbox-x?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 40.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$30 AMZ or Best Buy Valor Mortis - PlayStation 5 or XBOX X"
+  },
+  {
     "id": 837,
     "title": "عرض Slickdeals: Tamron 70-180mm f/2.8 Di III VC VXD G2 Full-Frame Lens (Sony E-Mount) $849 + Free S&H",
     "store": "Slickdeals",
@@ -2168,448 +2617,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Spider-Man: Brand New Day (4K UHD Digital) $10"
-  },
-  {
-    "id": 770,
-    "title": "عرض eBay: Refurb: Sony LinkBuds Clip Open-Ear True Wireless Earbuds (Black) $61.40 + Free S&H",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 61.4,
-    "discountedPrice": 61.38,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20574783-cert-refurb-sony-linkbuds-clip-wf-lc900-b-open-ear-true-wireless-earbuds-black-61-38-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 61.4
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Refurb: Sony LinkBuds Clip Open-Ear True Wireless Earbuds (Black) $61.40 + Free S&H"
-  },
-  {
-    "id": 771,
-    "title": "عرض Slickdeals: Portal: Companion Collection (Switch Digital) $5",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 6.67,
-    "discountedPrice": 5.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20572296-4-99-portal-companion-collection-nintendo-switch-digital-download?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 6.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Portal: Companion Collection (Switch Digital) $5"
-  },
-  {
-    "id": 772,
-    "title": "عرض Amazon: Select Accounts: 3-Pk 12.5-Oz Mrs. Meyer's Clean Day Hand Soap (Lavender) $6.30 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 8.4,
-    "discountedPrice": 6.3,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20572404-sns-ac-6-30-or-5-46-3-pack-12-5-oz-mrs-meyer-s-clean-day-hand-soap-lavender-at-amazon-2-10-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 8.4
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Accounts: 3-Pk 12.5-Oz Mrs. Meyer's Clean Day Hand Soap (Lavender) $6.30 w/ S&S"
-  },
-  {
-    "id": 773,
-    "title": "عرض Slickdeals: Marvel's Guardians of the Galaxy (PS4/PS5 Digital Download) $9",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 9.0,
-    "discountedPrice": 8.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20567586-8-99-marvel-s-guardians-of-the-galaxy-ps4-ps5-ps4-ps5-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 9.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Marvel's Guardians of the Galaxy (PS4/PS5 Digital Download) $9"
-  },
-  {
-    "id": 774,
-    "title": "عرض Slickdeals: 27L The North Face Women's Borealis Backpack (Peri Glow/Smt Navy/Lemon Mist) $34.99 + Free Shipping w/ Prime",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20577564-27l-the-north-face-women-s-borealis-backpack-peri-glow-smt-navy-lemon-mist-34-99-free-shipping-w-prime?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "27L The North Face Women's Borealis Backpack (Peri Glow/Smt Navy/Lemon Mist) $34.99 + Free Shipping w/ Prime"
-  },
-  {
-    "id": 775,
-    "title": "عرض Slickdeals: 27L The North Face Women's Borealis Backpack (Bl Flax/Twilight Galaxy) $29.99 + Free Shipping w/ Prime",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20577549-27l-the-north-face-women-s-borealis-backpack-bl-flax-twilight-galaxy-29-99-free-shipping-w-prime?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "27L The North Face Women's Borealis Backpack (Bl Flax/Twilight Galaxy) $29.99 + Free Shipping w/ Prime"
-  },
-  {
-    "id": 776,
-    "title": "عرض Slickdeals: Marshall Acton III Bluetooth Home Speaker - Black or Cream $149.99",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 199.99,
-    "discountedPrice": 149.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20576130-marshall-acton-iii-bluetooth-home-speaker-black-or-cream-149-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 199.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Marshall Acton III Bluetooth Home Speaker - Black or Cream $149.99"
-  },
-  {
-    "id": 777,
-    "title": "عرض Amazon: Tecknet Ergonomic Wireless Vertical Mouse w/ Bluetooth 5.0 & 2.4G, 4800 DPI (Black, White or Light Purple) $12.99 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 12.99,
-    "currency": "USD",
-    "discountPercentage": 63,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20576037-tecknet-ergonomic-wireless-vertical-mouse-w-bluetooth-5-0-2-4g-4800-dpi-black-white-or-light-purple-12-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Tecknet Ergonomic Wireless Vertical Mouse w/ Bluetooth 5.0 & 2.4G, 4800 DPI (Black, White or Light Purple) $12.99 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 778,
-    "title": "عرض eBay: (Cert. Refurb) Dell Latitude 7430: 14\" FHD IPS Touch, i7-1265U, 32GB DDR4, 256GB SSD, Win 11 Pro $429.99",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20574672-cert-refurb-dell-latitude-7430-14-fhd-ips-touch-i7-1265u-32gb-ddr4-256gb-ssd-win-11-pro-429-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "(Cert. Refurb) Dell Latitude 7430: 14\" FHD IPS Touch, i7-1265U, 32GB DDR4, 256GB SSD, Win 11 Pro $429.99"
-  },
-  {
-    "id": 751,
-    "title": "عرض Walmart: 216-Pc LEGO City Fries Food Truck Toy Building Set + $6 Walmart Cash $15.95 + Free Pickup",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 15.95,
-    "discountedPrice": 6.0,
-    "currency": "USD",
-    "discountPercentage": 62,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20576217-6-wm-cash-lego-city-fries-food-truck-60488-216-pcs-15-95-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 15.95
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "216-Pc LEGO City Fries Food Truck Toy Building Set + $6 Walmart Cash $15.95 + Free Pickup"
-  },
-  {
-    "id": 752,
-    "title": "عرض Amazon: 50mm Garmin Instinct 3 Solar Rugged Outdoor GPS Smartwatch (2 Colors) $250 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 250.0,
-    "discountedPrice": 249.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 250.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "50mm Garmin Instinct 3 Solar Rugged Outdoor GPS Smartwatch (2 Colors) $250 + Free S&H"
-  },
-  {
-    "id": 753,
-    "title": "عرض Amazon: DURATECH 20V 4-1/2\" Brushless Angle Grinder Kit w/ 4.0Ah Battery & Charger $40 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 83.78,
-    "discountedPrice": 40.0,
-    "currency": "USD",
-    "discountPercentage": 52,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20555382-duratech-20v-4-1-2-brushless-angle-grinder-kit-w-4-0ah-battery-charger-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 83.78
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "DURATECH 20V 4-1/2\" Brushless Angle Grinder Kit w/ 4.0Ah Battery & Charger $40 + Free S&H"
-  },
-  {
-    "id": 754,
-    "title": "عرض Slickdeals: Gerber Suspension NXT 15-N-1 Multi-Tool with Pocket Clip $30 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 30.0,
-    "discountedPrice": 29.97,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20572716-29-97-fs-hd-gerber-suspension-nxt-15-n-1-multi-tool-with-pocket-clip?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 30.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Gerber Suspension NXT 15-N-1 Multi-Tool with Pocket Clip $30 + Free S&H"
-  },
-  {
-    "id": 755,
-    "title": "عرض Walmart: 4-Ct 7.5-8-oz Lay's Potato Chips (various) + $2 Walmart Cash $10 + Free Pickup",
-    "store": "Walmart",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 10.0,
-    "discountedPrice": 2.0,
-    "currency": "USD",
-    "discountPercentage": 80,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20575524-lay-s-potato-chips-7-5-8oz-various-4-for-10-2-walmart-cash?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "4-Ct 7.5-8-oz Lay's Potato Chips (various) + $2 Walmart Cash $10 + Free Pickup"
-  },
-  {
-    "id": 756,
-    "title": "عرض Adidas: adidas Men's Mascot World Cup Hoodie (White) $22.45 & More + Free S&H on $49+",
-    "store": "Adidas",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 49.0,
-    "discountedPrice": 22.45,
-    "currency": "USD",
-    "discountPercentage": 54,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20567157-adidas-men-s-mascot-world-cup-hoodie-white-22-47-more-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 49.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "adidas Men's Mascot World Cup Hoodie (White) $22.45 & More + Free S&H on $49+"
-  },
-  {
-    "id": 757,
-    "title": "عرض Amazon: Vice Golf Crew Cap (Blue, One Size) $6.95 & More",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 6.95,
-    "discountedPrice": 6.93,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20576583-vice-golf-crew-cap-blue-golf-cap-one-size-fits-all-unisex-6-93-free-s-h-w-prime-or-35-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 6.95
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Vice Golf Crew Cap (Blue, One Size) $6.95 & More"
-  },
-  {
-    "id": 758,
-    "title": "عرض Best Buy: Split Fiction (PS5) $25 + Free S&H",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 25.0,
-    "discountedPrice": 24.97,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20574048-split-fiction-ps5-24-97-free-store-pickup-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 25.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Split Fiction (PS5) $25 + Free S&H"
   }
 ]
