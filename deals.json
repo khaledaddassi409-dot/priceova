@@ -1,5 +1,453 @@
 [
   {
+    "id": 1019,
+    "title": "عرض Slickdeals: Motor Oil/Oil Change Promotions & Rebates: See Thread for Deals",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20591964-motor-oil-oil-change-promotions-rebates-see-thread-for-deals?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Motor Oil/Oil Change Promotions & Rebates: See Thread for Deals"
+  },
+  {
+    "id": 1020,
+    "title": "عرض Nike: Costco Members: Nike Men's Team Club Crew Sweatshirt (Blue or Dark Grey) $29 + Free S&H",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 29.0,
+    "discountedPrice": 28.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20586684-costco-members-nike-men-s-team-club-crew-2-colors-28-99-fs?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 29.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Costco Members: Nike Men's Team Club Crew Sweatshirt (Blue or Dark Grey) $29 + Free S&H"
+  },
+  {
+    "id": 1021,
+    "title": "عرض Slickdeals: Ubiquiti Unifi Network Cameras: G5 PTZ Outdoor 2K $149, G5 Pro Indoor/Outdoor 4K $199 & More + Shipping Cost",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 199.0,
+    "discountedPrice": 149.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20592723-unifi-holiday-offer-g5-pro-uvc-g5-pro-199-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 199.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Ubiquiti Unifi Network Cameras: G5 PTZ Outdoor 2K $149, G5 Pro Indoor/Outdoor 4K $199 & More + Shipping Cost"
+  },
+  {
+    "id": 1022,
+    "title": "عرض Amazon: RoomDarkning Blackout Room Divider Curtains (from 100\" x 84\") from $25.05 + Free S&H",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 35.79,
+    "discountedPrice": 25.05,
+    "currency": "USD",
+    "discountPercentage": 30,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20580507-roomdarkning-blackout-room-divider-curtains-from-100-x-84-from-25-05-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.79
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "RoomDarkning Blackout Room Divider Curtains (from 100\" x 84\") from $25.05 + Free S&H"
+  },
+  {
+    "id": 1023,
+    "title": "عرض Amazon: 50\" x 60\" HYLEORY Heated Electric Throw Blanket w/ 9 Heat Levels (5 Colors) $30 & More + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 30.0,
+    "discountedPrice": 29.98,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20555442-50-x-60-hyleory-heated-electric-throw-blanket-w-9-heat-levels-5-colors-30-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 30.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "50\" x 60\" HYLEORY Heated Electric Throw Blanket w/ 9 Heat Levels (5 Colors) $30 & More + Free S&H"
+  },
+  {
+    "id": 1024,
+    "title": "عرض Amazon: 94-Key wegear Pastel Wireless Tri-Mode Keyboard w/ Media Knob (3 Colors) $10",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 12.99,
+    "discountedPrice": 10.0,
+    "currency": "USD",
+    "discountPercentage": 23,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20498379-wegear-gk290-pastel-94-key-tri-mode-wireless-keyboard-w-number-pad-media-knob-blue-pink-or-green-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 12.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "94-Key wegear Pastel Wireless Tri-Mode Keyboard w/ Media Knob (3 Colors) $10"
+  },
+  {
+    "id": 1025,
+    "title": "عرض Amazon: 12-Ct Mr. Clean Magic Eraser (Upgraded Version) $7.05 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 10.6,
+    "discountedPrice": 7.05,
+    "currency": "USD",
+    "discountPercentage": 33,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594799-12-count-mr-clean-magic-eraser-upgraded-version-7-07-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.6
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "12-Ct Mr. Clean Magic Eraser (Upgraded Version) $7.05 w/ S&S"
+  },
+  {
+    "id": 1026,
+    "title": "عرض Newegg: $75 Instacart eGift Card (Email Delivery) $69",
+    "store": "Newegg",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 75.0,
+    "discountedPrice": 69.0,
+    "currency": "USD",
+    "discountPercentage": 8,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20594802-69-instacart-75-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 75.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Newegg لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "$75 Instacart eGift Card (Email Delivery) $69"
+  },
+  {
+    "id": 1027,
+    "title": "عرض Amazon: Lisen 100W GaN 3-Port USB-C Wall Charger $24 + Free S&H",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 39.99,
+    "discountedPrice": 24.0,
+    "currency": "USD",
+    "discountPercentage": 40,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20566011-100w-lisen-3-port-gan-foldable-wall-charger-w-240w-usb-c-cable-grey-23-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 39.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Lisen 100W GaN 3-Port USB-C Wall Charger $24 + Free S&H"
+  },
+  {
+    "id": 1028,
+    "title": "عرض Amazon: Uineer Wireless Ergonomic Vertical Mouse w/ Tri-Mode Connectivity $10",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "all",
+    "originalPrice": 19.99,
+    "discountedPrice": 10.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20585595-3-device-switching-uineer-a06-wireless-vertical-ergonomic-mouse-w-bluetooth-5-0-4-0-2-4g-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 19.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Uineer Wireless Ergonomic Vertical Mouse w/ Tri-Mode Connectivity $10"
+  },
+  {
+    "id": 1029,
+    "title": "عرض Best Buy: Anker Prime 250W GaN Charging Station, 6-Port with Smart Display (Silver) – $99.99 (41% Off)",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 59.0,
+    "currency": "USD",
+    "discountPercentage": 41,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20595414-anker-prime-250w-gan-charging-station-6-port-with-smart-display-silver-99-99-41-off?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Anker Prime 250W GaN Charging Station, 6-Port with Smart Display (Silver) – $99.99 (41% Off)"
+  },
+  {
+    "id": 1030,
+    "title": "عرض Amazon: The North Face Women's Vault Backpack (Various Colors) $36.19 w/ Coupon",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 70.0,
+    "discountedPrice": 36.19,
+    "currency": "USD",
+    "discountPercentage": 48,
+    "couponCode": "AMAZON",
+    "affiliateUrl": "https://slickdeals.net/f/20594895-the-north-face-women-s-vault-backpack-various-colors-36-19-w-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 70.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود AMAZON عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "The North Face Women's Vault Backpack (Various Colors) $36.19 w/ Coupon"
+  },
+  {
+    "id": 1031,
+    "title": "عرض Amazon: $179.99: Samsung 32\" ViewFinity S7 4K 60Hz UHD HDR10 Monitor (S70H, LS32H704EANXZA) at Amazon",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594841-179-99-samsung-32-viewfinity-s7-4k-60hz-uhd-hdr10-monitor-s70h-ls32h704eanxza-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$179.99: Samsung 32\" ViewFinity S7 4K 60Hz UHD HDR10 Monitor (S70H, LS32H704EANXZA) at Amazon"
+  },
+  {
+    "id": 1032,
+    "title": "عرض Slickdeals: $1099.99 HP OmniBook X Flip 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 1TB SSD Backlit Keyboard - Deep Espresso",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1466.65,
+    "discountedPrice": 1099.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594691-1099-99-hp-omnibook-x-flip-2-in-1-14-2k-oled-touchscreen-laptop-amd-ryzen-ai-7-445-24gb-ram-1tb-ssd-backlit-keyboard-deep-espresso?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1466.65
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$1099.99 HP OmniBook X Flip 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 1TB SSD Backlit Keyboard - Deep Espresso"
+  },
+  {
+    "id": 1033,
+    "title": "عرض Slickdeals: Febreze Trash or Febreze Car (2-ct) Air Freshener (various) - $2.69",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 5.99,
+    "discountedPrice": 2.69,
+    "currency": "USD",
+    "discountPercentage": 55,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20594625-febreze-trash-or-febreze-car-2-ct-air-freshener-various-2-69?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Febreze Trash or Febreze Car (2-ct) Air Freshener (various) - $2.69"
+  },
+  {
+    "id": 1034,
+    "title": "عرض Best Buy: $99.99 Beats Solo 4 Wireless On-Ear Headphones (in three colors)",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594568-99-99-beats-solo-4-wireless-on-ear-headphones-in-three-colors?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$99.99 Beats Solo 4 Wireless On-Ear Headphones (in three colors)"
+  },
+  {
+    "id": 1035,
+    "title": "عرض Amazon: Alienware 34\" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor $559.99",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594172-alienware-34-aw3425dw-3440x1440-240hz-qd-oled-curved-gaming-monitor-559-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Alienware 34\" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor $559.99"
+  },
+  {
     "id": 1006,
     "title": "عرض Slickdeals: 16-Oz Dawn Limited Edition Powerwash Dish Spray (Frosted Cranberry or Fresh Pine) $1.30 & More + Free Pickup on $10+",
     "store": "Slickdeals",
@@ -2172,454 +2620,5 @@
       "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
     ],
     "sourceTitle": "LWSFF Upright Bamboo Napkin Holder $6.49 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 920,
-    "title": "عرض Amazon: 0.25-Oz Maybelline Lash Sensational Sky High Waterproof Mascara (Silver Chrome) $4.25",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 4.25,
-    "discountedPrice": 4.23,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20588634-maybelline-lash-sensational-sky-high-mascara-silver-chrome-limited-edition-4-23?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 4.25
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "0.25-Oz Maybelline Lash Sensational Sky High Waterproof Mascara (Silver Chrome) $4.25"
-  },
-  {
-    "id": 921,
-    "title": "عرض Amazon: 45\" SEAAES Extendable Snow Brush w/ Ice Scraper $11 or Less",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 11.0,
-    "discountedPrice": 10.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20588214-45-extendable-snow-brush-with-ice-scraper-w-promo-code-10-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 11.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "45\" SEAAES Extendable Snow Brush w/ Ice Scraper $11 or Less"
-  },
-  {
-    "id": 922,
-    "title": "عرض eBay: Tony Hawk's Pro Skater 3 + 4 (Xbox Series X | One) $14.70 + Free S&H",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 15.98,
-    "discountedPrice": 14.7,
-    "currency": "USD",
-    "discountPercentage": 8,
-    "couponCode": "VIPDEC2026SAVE8",
-    "affiliateUrl": "https://slickdeals.net/f/20588166-tony-hawk-s-pro-skater-3-4-xbox-series-x-and-xbox-one-physical-14-72?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 15.98
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود VIPDEC2026SAVE8 عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Tony Hawk's Pro Skater 3 + 4 (Xbox Series X | One) $14.70 + Free S&H"
-  },
-  {
-    "id": 923,
-    "title": "عرض Amazon: 3-Pk Warner's Women's Blissful Benefits Microfiber Hi-Cut Briefs $3.40",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 3.42,
-    "discountedPrice": 3.4,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20588799-3-pack-warner-s-blissful-benefits-microfiber-hi-cut-medium-sunset-blush-mink-toasted-almond-3-42?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 3.42
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3-Pk Warner's Women's Blissful Benefits Microfiber Hi-Cut Briefs $3.40"
-  },
-  {
-    "id": 924,
-    "title": "عرض Amazon: Sennheiser ACCENTUM Open Wireless Earbuds (Black) $36.95 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 48.11,
-    "discountedPrice": 36.95,
-    "currency": "USD",
-    "discountPercentage": 23,
-    "couponCode": "PRICE",
-    "affiliateUrl": "https://slickdeals.net/f/20588031-ac-37-71-sennheiser-accentum-open-wireless-earbuds-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 48.11
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود PRICE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Sennheiser ACCENTUM Open Wireless Earbuds (Black) $36.95 + Free S&H"
-  },
-  {
-    "id": 925,
-    "title": "عرض Amazon: 3-Pk 10' KYEHD 60W USB-C Fast Charging Cables $4",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 9.99,
-    "discountedPrice": 4.0,
-    "currency": "USD",
-    "discountPercentage": 60,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20588304-3-pk-10-kyehd-60w-usb-c-fast-charging-cables-4?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 9.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "3-Pk 10' KYEHD 60W USB-C Fast Charging Cables $4"
-  },
-  {
-    "id": 926,
-    "title": "عرض Nike: Nike Men's Jordan Luka 77 \"Love Letter\" Basketball Shoes (Green) $66.75 + Free S&H",
-    "store": "Nike",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 88.97,
-    "discountedPrice": 66.75,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20584692-nike-men-s-jordan-luka-77-love-letter-basketball-shoes-green-66-73-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 88.97
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Nike Men's Jordan Luka 77 \"Love Letter\" Basketball Shoes (Green) $66.75 + Free S&H"
-  },
-  {
-    "id": 927,
-    "title": "عرض Walmart: Goodyear UltraGrip Performance+ SUV 225/60R17 103V Winter Tire $82 + Free S&H",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 82.04,
-    "discountedPrice": 82.0,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20585748-goodyear-ultragrip-performance-suv-winter-225-60r17-103v-xl-tire-82-04?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 82.04
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Goodyear UltraGrip Performance+ SUV 225/60R17 103V Winter Tire $82 + Free S&H"
-  },
-  {
-    "id": 928,
-    "title": "عرض Slickdeals: Select Stores: 18-Ct 1.6-Oz IQBAR Clean Protein Bars (Variety Pack) from $12.60 (In-Store Only)",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 16.8,
-    "discountedPrice": 12.6,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20588898-iqbar-clean-protein-bars-variety-pack-1-6-oz-18-count-from-12-59-ymmv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 16.8
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Stores: 18-Ct 1.6-Oz IQBAR Clean Protein Bars (Variety Pack) from $12.60 (In-Store Only)"
-  },
-  {
-    "id": 929,
-    "title": "عرض Amazon: 3.4-Oz HAPPY NUTS Comfort Cream Anti Chafing Deodorant $9.75 w/ S&S",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 9.75,
-    "discountedPrice": 8.99,
-    "currency": "USD",
-    "discountPercentage": 8,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20555910-3-4-oz-happy-nuts-comfort-cream-anti-chafing-deodorant-9-75-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 9.75
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3.4-Oz HAPPY NUTS Comfort Cream Anti Chafing Deodorant $9.75 w/ S&S"
-  },
-  {
-    "id": 930,
-    "title": "عرض Best Buy: ASUS - V16 16\" 2K Gaming Laptop - AMD Ryzen 7 155 with NVIDIA GeForce RTX 5050 - 16GB Memory - 512GB SSD - Black $999.99",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589315-asus-v16-16-2k-gaming-laptop-amd-ryzen-7-155-with-nvidia-geforce-rtx-5050-16gb-memory-512gb-ssd-black-999-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "ASUS - V16 16\" 2K Gaming Laptop - AMD Ryzen 7 155 with NVIDIA GeForce RTX 5050 - 16GB Memory - 512GB SSD - Black $999.99"
-  },
-  {
-    "id": 931,
-    "title": "عرض Amazon: TALIX Zeta 240W 23450mAh 3-Port Portable Laptop Power Bank $80 + Free Shipping",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 199.99,
-    "discountedPrice": 80.0,
-    "currency": "USD",
-    "discountPercentage": 60,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20588760-talix-zeta-240w-23450mah-3-port-portable-laptop-power-bank-80-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 199.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "TALIX Zeta 240W 23450mAh 3-Port Portable Laptop Power Bank $80 + Free Shipping"
-  },
-  {
-    "id": 932,
-    "title": "عرض Slickdeals: Rosewill 12-in-1 USB C Triple DisplayLink Docking Station, 135W PD $49",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 65.33,
-    "discountedPrice": 49.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20588745-rosewill-12-in-1-usb-c-triple-displaylink-docking-station-135w-pd-49?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 65.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Rosewill 12-in-1 USB C Triple DisplayLink Docking Station, 135W PD $49"
-  },
-  {
-    "id": 933,
-    "title": "عرض Best Buy: Open-Box: Microsoft Surface Laptop 13.8\" 2K Touchscreen 600 nits 120hz - Snapdragon X Plus 16GB LPDDR5X Memory - 512GB Storage from $522.99",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20588514-open-box-microsoft-surface-laptop-13-8-2k-touchscreen-600-nits-120hz-snapdragon-x-plus-16gb-lpddr5x-memory-512gb-storage-from-522-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Open-Box: Microsoft Surface Laptop 13.8\" 2K Touchscreen 600 nits 120hz - Snapdragon X Plus 16GB LPDDR5X Memory - 512GB Storage from $522.99"
-  },
-  {
-    "id": 934,
-    "title": "عرض Slickdeals: Round Trip Portland OR - Tampa FL or Vice Versa $197 Airfares on Southwest or Delta Air Lines BE (Travel April - May 2027)",
-    "store": "Slickdeals",
-    "category": "travel",
-    "region": "usa",
-    "originalPrice": 198.0,
-    "discountedPrice": 197.0,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20588112-round-trip-portland-or-tampa-fl-or-vice-versa-197-airfares-on-southwest-or-delta-air-lines-be-travel-april-may-2027?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 198.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Round Trip Portland OR - Tampa FL or Vice Versa $197 Airfares on Southwest or Delta Air Lines BE (Travel April - May 2027)"
-  },
-  {
-    "id": 935,
-    "title": "عرض Amazon: [AC] $37.71 | Sennheiser ACCENTUM Open Wireless Earbuds at Amazon",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 48.11,
-    "discountedPrice": 37.71,
-    "currency": "USD",
-    "discountPercentage": 22,
-    "couponCode": "PRICE",
-    "affiliateUrl": "https://slickdeals.net/f/20588031-ac-37-71-sennheiser-accentum-open-wireless-earbuds-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 48.11
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود PRICE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "[AC] $37.71 | Sennheiser ACCENTUM Open Wireless Earbuds at Amazon"
-  },
-  {
-    "id": 903,
-    "title": "عرض Best Buy: Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT $1300 + Free S&H",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1733.33,
-    "discountedPrice": 1300.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20586414-acer-nitro-65-gaming-desktop-pc-ryzen-7-8700f-rx-9060-xt-16gb-16gb-ddr5-1tb-ssd-1299-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1733.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Acer Nitro 65 Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 9060 XT $1300 + Free S&H"
   }
 ]
