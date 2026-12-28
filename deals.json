@@ -1,5 +1,423 @@
 [
   {
+    "id": 1036,
+    "title": "عرض Slickdeals: 7.5\" Anvil Office Scissors $1 (In-Store Only)",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 1.0,
+    "discountedPrice": 0.98,
+    "currency": "USD",
+    "discountPercentage": 2,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20596179-anvil-7-5-in-office-scissors-0-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "7.5\" Anvil Office Scissors $1 (In-Store Only)"
+  },
+  {
+    "id": 1037,
+    "title": "عرض Slickdeals: Energy Connoisseur CB-5 Bookshelf Speakers (Pair) $49 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "europe",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "EUR",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20595750-energy-connoisseur-cb-5-bookshelf-speakers-pair-49-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Energy Connoisseur CB-5 Bookshelf Speakers (Pair) $49 + Free S&H"
+  },
+  {
+    "id": 1038,
+    "title": "عرض Apple: Reconditioned: Apple AirPods Max 1st Gen Wireless Over-Ear Headphones (Midnight) $233 + Free S&H w/ Prime",
+    "store": "Apple",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 310.67,
+    "discountedPrice": 233.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20596539-apple-airpods-max-1st-gen-wireless-headphones-factory-reconditioned-open-box-233?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 310.67
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Reconditioned: Apple AirPods Max 1st Gen Wireless Over-Ear Headphones (Midnight) $233 + Free S&H w/ Prime"
+  },
+  {
+    "id": 1039,
+    "title": "عرض Slickdeals: 6.5L lululemon Convertible Ruched Crossbody Bag (Black/Silver) $49 + Free S&H",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20579823-lululemon-6-5l-convertible-ruched-crossbody-bag-black-49-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "6.5L lululemon Convertible Ruched Crossbody Bag (Black/Silver) $49 + Free S&H"
+  },
+  {
+    "id": 1040,
+    "title": "عرض Slickdeals: Craftsman VERSASTACK 10-Compartment Large Plastic Small Parts Organizer $25 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 33.33,
+    "discountedPrice": 25.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20581572-craftsman-versastack-10-compartment-large-plastic-small-parts-organizer-cmst17817-24-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 33.33
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Craftsman VERSASTACK 10-Compartment Large Plastic Small Parts Organizer $25 + Free S&H"
+  },
+  {
+    "id": 1041,
+    "title": "عرض Amazon: 6-Pk Hanes Men’s Essential-T 100% Cotton Midweight Crewneck T-Shirts (L, 2XL or 3XL) $18",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 18.0,
+    "discountedPrice": 17.98,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20578353-6-pack-hanes-men-s-essential-t-100-cotton-midweight-crewneck-t-shirts-white-sizes-large-xx-large-3x-large-17-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 18.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "6-Pk Hanes Men’s Essential-T 100% Cotton Midweight Crewneck T-Shirts (L, 2XL or 3XL) $18"
+  },
+  {
+    "id": 1042,
+    "title": "عرض eBay: Refurbished: Creality SPARKX i7 500mm/s High-Speed Auto-Leveling 3D Printer $125.10 + Free S&H",
+    "store": "eBay",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 139.0,
+    "discountedPrice": 125.1,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20587539-refurbished-creality-sparkx-i7-3d-printer-500mm-s-high-speed-auto-leveling-125-10-125-1?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 139.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Refurbished: Creality SPARKX i7 500mm/s High-Speed Auto-Leveling 3D Printer $125.10 + Free S&H"
+  },
+  {
+    "id": 1043,
+    "title": "عرض Amazon: UGREEN Nexode 4-Port up to 65W GaN Wall Charger w/ 3x USB-C, 1x USB-A $25",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 33.33,
+    "discountedPrice": 25.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20581275-ugreen-nexode-65w-wall-charger-4-port-gan-fast-charging-block-3-usb-c-1-usb-a-foldable-plug-travel-essentials-for-macbook-pro-air-neo-24-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 33.33
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "UGREEN Nexode 4-Port up to 65W GaN Wall Charger w/ 3x USB-C, 1x USB-A $25"
+  },
+  {
+    "id": 1044,
+    "title": "عرض Amazon: 46mm Apple Watch Series 12 Smartwatch (GPS + Cellular, various) $449 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594142-449-apple-watch-series-12-gps-cellular-46mm-smartwatch-various-colors-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "46mm Apple Watch Series 12 Smartwatch (GPS + Cellular, various) $449 + Free S&H"
+  },
+  {
+    "id": 1045,
+    "title": "عرض Slickdeals: Kobalt 15-in-1 Multi Tool $7.98 + Free Pickup",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 10.64,
+    "discountedPrice": 7.98,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20571504-kobalt-15-in-1-multi-tool-8-free-pickup-a-lowes?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.64
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Kobalt 15-in-1 Multi Tool $7.98 + Free Pickup"
+  },
+  {
+    "id": 1046,
+    "title": "عرض Apple: Apple AirPods Max (1st Gen) Wireless Headphones (Factory Reconditioned) (Open Box) $233",
+    "store": "Apple",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 310.67,
+    "discountedPrice": 233.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20596539-apple-airpods-max-1st-gen-wireless-headphones-factory-reconditioned-open-box-233?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 310.67
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Apple AirPods Max (1st Gen) Wireless Headphones (Factory Reconditioned) (Open Box) $233"
+  },
+  {
+    "id": 1047,
+    "title": "عرض eBay: Refurb: 31.5\" Acer Nitro XZ0 1440p QHD 180Hz VA Curved Gaming Monitor $109.25 + Free Shipping",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 121.39,
+    "discountedPrice": 109.25,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20596500-refurb-31-5-acer-nitro-xz0-1440p-qhd-180hz-va-curved-gaming-monitor-109-25-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 121.39
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Refurb: 31.5\" Acer Nitro XZ0 1440p QHD 180Hz VA Curved Gaming Monitor $109.25 + Free Shipping"
+  },
+  {
+    "id": 1048,
+    "title": "عرض Slickdeals: Blueberry Chex Cereal, Gluten Free,12 oz S&S $2.66 or less",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 3.55,
+    "discountedPrice": 2.66,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20596434-blueberry-chex-cereal-gluten-free-12-oz-s-s-2-66-or-less?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 3.55
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Blueberry Chex Cereal, Gluten Free,12 oz S&S $2.66 or less"
+  },
+  {
+    "id": 1049,
+    "title": "عرض eBay: Lenovo - Yoga 7i 2-in-1 - 16\" 2K Touchscreen - Intel Core Ultra 5 - 16GB, 512GB SSD $650",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20596008-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-intel-core-ultra-5-16gb-512gb-ssd-650?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Lenovo - Yoga 7i 2-in-1 - 16\" 2K Touchscreen - Intel Core Ultra 5 - 16GB, 512GB SSD $650"
+  },
+  {
+    "id": 1050,
+    "title": "عرض eBay: Lenovo - Yoga 7 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 330 (2025) - 8GB, 512GB $550",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20595966-lenovo-yoga-7-2-in-1-14-2k-oled-touchscreen-laptop-amd-ryzen-ai-5-330-2025-8gb-512gb-550?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Lenovo - Yoga 7 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 330 (2025) - 8GB, 512GB $550"
+  },
+  {
+    "id": 1051,
+    "title": "عرض Slickdeals: HP OmniBook X Flip Laptop: Ryzen AI 7 445, 14\" 1200p OLED 120Hz, 24GB DDR5, 1TB SSD $1100 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1466.67,
+    "discountedPrice": 1100.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594691-hp-omnibook-x-flip-laptop-ryzen-ai-7-445-14-1200p-oled-120hz-24gb-ddr5-1tb-ssd-1100-free-s-h?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1466.67
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "HP OmniBook X Flip Laptop: Ryzen AI 7 445, 14\" 1200p OLED 120Hz, 24GB DDR5, 1TB SSD $1100 + Free S&H"
+  },
+  {
     "id": 1019,
     "title": "عرض Slickdeals: Motor Oil/Oil Change Promotions & Rebates: See Thread for Deals",
     "store": "Slickdeals",
@@ -2199,426 +2617,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "10-Pk Panasonic CR2032 3V Lithium Coin Cell Batteries $6.50"
-  },
-  {
-    "id": 959,
-    "title": "عرض Amazon: 3-Pc SUZUME 72 Teeth Dual-Direction Torque Wrench Set (1/4\", 3/8\", 1/2\") $52.30 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 67.58,
-    "discountedPrice": 52.3,
-    "currency": "USD",
-    "discountPercentage": 23,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20587728-3-pc-suzume-72-teeth-dual-direction-torque-wrench-set-1-4-3-8-1-2-52-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 67.58
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "3-Pc SUZUME 72 Teeth Dual-Direction Torque Wrench Set (1/4\", 3/8\", 1/2\") $52.30 + Free S&H"
-  },
-  {
-    "id": 960,
-    "title": "عرض Slickdeals: Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling Twilight Blue - Limited Edition Color $167.00",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "NEEDED",
-    "affiliateUrl": "https://slickdeals.net/f/20590182-bose-quietcomfort-headphones-wireless-bluetooth-headphones-active-over-ear-noise-cancelling-twilight-blue-limited-edition-color-167-00?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود NEEDED عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling Twilight Blue - Limited Edition Color $167.00"
-  },
-  {
-    "id": 936,
-    "title": "عرض Amazon: Select Accounts: 100-Ct Nature's Bounty Calcium Magnesium & Zinc Caplets 2 for $3.75 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 12.84,
-    "discountedPrice": 3.75,
-    "currency": "USD",
-    "discountPercentage": 71,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20587878-sns-ac-3-77-or-2-48-2-100-ct-nature-s-bounty-calcium-magnesium-zinc-caplets-1-88-each-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 12.84
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Accounts: 100-Ct Nature's Bounty Calcium Magnesium & Zinc Caplets 2 for $3.75 w/ S&S"
-  },
-  {
-    "id": 937,
-    "title": "عرض Best Buy: ASUS V16 Laptop: 16\" 2K 144Hz, Ryzen 7 155, RTX 5050, 16GB RAM, 512GB SSD $1000 + Free S&H",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1000.0,
-    "discountedPrice": 999.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589315-asus-v16-16-2k-gaming-laptop-amd-ryzen-7-155-with-nvidia-geforce-rtx-5050-16gb-memory-512gb-ssd-black-999-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1000.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "ASUS V16 Laptop: 16\" 2K 144Hz, Ryzen 7 155, RTX 5050, 16GB RAM, 512GB SSD $1000 + Free S&H"
-  },
-  {
-    "id": 938,
-    "title": "عرض Amazon: 27L The North Face Vault Everyday Laptop Backpack (Cedar) $39.90 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 70.0,
-    "discountedPrice": 39.9,
-    "currency": "USD",
-    "discountPercentage": 43,
-    "couponCode": "PRICE",
-    "affiliateUrl": "https://slickdeals.net/f/20587572-ac-39-90-27l-the-north-face-vault-everyday-laptop-backpack-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 70.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود PRICE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "27L The North Face Vault Everyday Laptop Backpack (Cedar) $39.90 + Free S&H"
-  },
-  {
-    "id": 939,
-    "title": "عرض Amazon: Select Accts: 48-Pk Rayovac AA Alkaline Batteries $9.15 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 16.66,
-    "discountedPrice": 9.15,
-    "currency": "USD",
-    "discountPercentage": 45,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589660-48-count-rayovac-high-energy-aa-alkaline-batteries-9-17-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 16.66
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Accts: 48-Pk Rayovac AA Alkaline Batteries $9.15 w/ S&S"
-  },
-  {
-    "id": 940,
-    "title": "عرض Walmart: 6.5' Holiday Time Madison Pine Pre-Lit Artificial Christmas Tree $19.50",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589687-6-5-holiday-time-madison-pine-pre-lit-artificial-christmas-tree-w-color-changing-led-lights-stand-white-or-black-19-50-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "6.5' Holiday Time Madison Pine Pre-Lit Artificial Christmas Tree $19.50"
-  },
-  {
-    "id": 941,
-    "title": "عرض Slickdeals: 35L lululemon Cruiser Travel Backpack (Nomad/Wacky Khaki) $99 + Free S&H",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 132.0,
-    "discountedPrice": 99.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20587584-lululemon-cruiser-travel-backpack-35l-nomad-wacky-khaki-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 132.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "35L lululemon Cruiser Travel Backpack (Nomad/Wacky Khaki) $99 + Free S&H"
-  },
-  {
-    "id": 942,
-    "title": "عرض Walmart: Holiday Time 10' Light-Up Snowman or Santa Airblown Yard Inflatable $29.85",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 29.85,
-    "discountedPrice": 29.83,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589102-holiday-time-10-light-up-snowman-airblown-yard-inflatable-29-83-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 29.85
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Holiday Time 10' Light-Up Snowman or Santa Airblown Yard Inflatable $29.85"
-  },
-  {
-    "id": 943,
-    "title": "عرض Amazon: 2-Pk 10-Oz Walkerswood Traditional Jamaican Jerk Hot & Spicy Seasoning $5",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20587821-5-or-4-75-2-pk-10-oz-walkerswood-traditional-jamaican-jerk-hot-spicy-seasoning-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "2-Pk 10-Oz Walkerswood Traditional Jamaican Jerk Hot & Spicy Seasoning $5"
-  },
-  {
-    "id": 944,
-    "title": "عرض Amazon: Silent Hill 2 (PS5) $19.95",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 19.95,
-    "discountedPrice": 19.93,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20587311-silent-hill-2-ps5-20-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 19.95
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Silent Hill 2 (PS5) $19.95"
-  },
-  {
-    "id": 945,
-    "title": "عرض Walmart: 42\" x 32\" Vibrant Life Holiday Gusset Pillow Pet Bed (3 Colors) from $10.30",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.3,
-    "discountedPrice": 10.29,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20587398-vibrant-life-holiday-large-deluxe-gusset-pillow-pet-bed-10-29?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.3
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "42\" x 32\" Vibrant Life Holiday Gusset Pillow Pet Bed (3 Colors) from $10.30"
-  },
-  {
-    "id": 946,
-    "title": "عرض Nike: Nike Men's or Women's G.T. Cut 4 Basketball Shoes (University Gold or Photo Blue) $79.48 + Free Shipping",
-    "store": "Nike",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 105.97,
-    "discountedPrice": 79.48,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20589984-nike-men-s-or-women-s-g-t-cut-4-basketball-shoes-university-gold-or-photo-blue-79-48-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 105.97
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Nike Men's or Women's G.T. Cut 4 Basketball Shoes (University Gold or Photo Blue) $79.48 + Free Shipping"
-  },
-  {
-    "id": 947,
-    "title": "عرض Macy's: 3-Pack Sedona Kitchen Rectangular Borosilicate Glass Storage Container Set (2.7-Cup Each, Blue or Red) $10.99 + Free Store Pickup at Macy's or Free Shipping on $39+",
-    "store": "Macy's",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 39.0,
-    "discountedPrice": 10.99,
-    "currency": "USD",
-    "discountPercentage": 72,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589966-3-pack-sedona-kitchen-rectangular-borosilicate-glass-storage-container-set-2-7-cup-each-blue-or-red-10-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 39.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Macy's لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3-Pack Sedona Kitchen Rectangular Borosilicate Glass Storage Container Set (2.7-Cup Each, Blue or Red) $10.99 + Free Store Pickup at Macy's or Free Shipping on $39+"
-  },
-  {
-    "id": 948,
-    "title": "عرض Walmart: 6.5' Holiday Time Madison Pine Pre-Lit Artificial Christmas Tree w/ Color-Changing LED Lights & Stand (White or Black) $19.50 + Free Shipping w/ Walmart+ or on $35+",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 19.5,
-    "currency": "USD",
-    "discountPercentage": 44,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589687-6-5-holiday-time-madison-pine-pre-lit-artificial-christmas-tree-w-color-changing-led-lights-stand-white-or-black-19-50-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "6.5' Holiday Time Madison Pine Pre-Lit Artificial Christmas Tree w/ Color-Changing LED Lights & Stand (White or Black) $19.50 + Free Shipping w/ Walmart+ or on $35+"
-  },
-  {
-    "id": 949,
-    "title": "عرض Amazon: LWSFF Upright Bamboo Napkin Holder $6.49 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 6.49,
-    "currency": "USD",
-    "discountPercentage": 81,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20589450-lwsff-upright-bamboo-napkin-holder-6-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "LWSFF Upright Bamboo Napkin Holder $6.49 + Free Shipping w/ Prime or on $35+"
   }
 ]
