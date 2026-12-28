@@ -1,5 +1,371 @@
 [
   {
+    "id": 1052,
+    "title": "عرض Amazon: Prime Members: 25-Oz 365 by Whole Foods Market Organic Marinara Pasta Sauce 4 for $8.80 w/ S&S + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 90.0,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20589918-prime-only-deal-4-8-80-or-less-s-s-multibuy-365-by-whole-foods-market-organic-marinara-pasta-sauce-25-ounce?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Prime Members: 25-Oz 365 by Whole Foods Market Organic Marinara Pasta Sauce 4 for $8.80 w/ S&S + Free S&H"
+  },
+  {
+    "id": 1053,
+    "title": "عرض Nike: Nike Men's Air Zoom Pegasus 42 Sneaker (Select Colors) from $60.90 + Free S&H",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 65.25,
+    "discountedPrice": 60.9,
+    "currency": "USD",
+    "discountPercentage": 7,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20596698-nike-men-s-air-zoom-pegasus-42-sneaker-select-colors-65-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 65.25
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Nike Men's Air Zoom Pegasus 42 Sneaker (Select Colors) from $60.90 + Free S&H"
+  },
+  {
+    "id": 1054,
+    "title": "عرض Amazon: Select Accts: 12-Pk 14-Oz Ensure Max Protein 42g Milk Chocolate Shake $20.30 w/ S&S + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 36.09,
+    "discountedPrice": 20.3,
+    "currency": "USD",
+    "discountPercentage": 44,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20592702-12-pack-ensure-max-protein-42g-protein-shakes-milk-chocolate-19-85-1-65-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 36.09
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Accts: 12-Pk 14-Oz Ensure Max Protein 42g Milk Chocolate Shake $20.30 w/ S&S + Free S&H"
+  },
+  {
+    "id": 1055,
+    "title": "عرض Best Buy: Best Buy Open Box: 75\" LG 75B QNED Mini LED 4K 60Hz webOS TV (2026) from $363 + Free Pickup",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20593119-lg-75-class-75b-series-qned-ai-mini-led-4k-smart-webos-tv-2026-362-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Best Buy Open Box: 75\" LG 75B QNED Mini LED 4K 60Hz webOS TV (2026) from $363 + Free Pickup"
+  },
+  {
+    "id": 1056,
+    "title": "عرض Amazon: 2-Pk 4' IDISON MFi Certified 3-in-1 Lightning, USB-C & Micro-B Charging Cable $4",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 8.54,
+    "discountedPrice": 4.0,
+    "currency": "USD",
+    "discountPercentage": 53,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20588679-2-pk-4-idison-mfi-certified-3-in-1-lightning-usb-c-micro-b-charging-cable-4?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 8.54
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "2-Pk 4' IDISON MFi Certified 3-in-1 Lightning, USB-C & Micro-B Charging Cable $4"
+  },
+  {
+    "id": 1057,
+    "title": "عرض Slickdeals: Costco Members: 512GB SanDisk GamePLAY microSD Express Card $90 or less + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 90.0,
+    "discountedPrice": 89.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20596116-90-fs-online-80-in-club-costco-costco-members-512gb-sandisk-gameplay-microsd-express-card?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 90.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Costco Members: 512GB SanDisk GamePLAY microSD Express Card $90 or less + Free S&H"
+  },
+  {
+    "id": 1058,
+    "title": "عرض Adidas: adidas Women's Taekwondo Shoes (Off White / Dark Brown / Gum) $44 + Free S&H",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20573751-adidas-women-s-taekwondo-shoes-44-free-shipping-w-adiclub-adidas?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "adidas Women's Taekwondo Shoes (Off White / Dark Brown / Gum) $44 + Free S&H"
+  },
+  {
+    "id": 1059,
+    "title": "عرض Amazon: Uncle Buck (4K Ultra HD + Blu-ray) $17.65",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 23.53,
+    "discountedPrice": 17.65,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594424-uncle-buck-4k-uhd-blu-ray-17-65-amazon-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 23.53
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Uncle Buck (4K Ultra HD + Blu-ray) $17.65"
+  },
+  {
+    "id": 1060,
+    "title": "عرض Amazon: 3-Pk adidas Men's Performance Boxer Briefs (Blue/Legend/Grey) $15.20 w/ S&S",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 16.0,
+    "discountedPrice": 15.2,
+    "currency": "USD",
+    "discountPercentage": 5,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20594010-3-pack-adidas-men-s-performance-boxer-briefs-various-sizes-15-20-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 16.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "3-Pk adidas Men's Performance Boxer Briefs (Blue/Legend/Grey) $15.20 w/ S&S"
+  },
+  {
+    "id": 1061,
+    "title": "عرض Amazon: Select Accounts: 4-Pk 5-Oz Crest Pro-Health Advanced Toothpaste w/ Whitening $10.50 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 14.99,
+    "discountedPrice": 10.5,
+    "currency": "USD",
+    "discountPercentage": 30,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20590782-4-pack-crest-pro-health-advanced-toothpaste-10-49-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 14.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Select Accounts: 4-Pk 5-Oz Crest Pro-Health Advanced Toothpaste w/ Whitening $10.50 w/ S&S"
+  },
+  {
+    "id": 1062,
+    "title": "عرض Lenovo: Lenovo IdeaPad Slim 3: 15.3\" FHD+ IPS Touch, Ryzen 170, 16GB DDR5, 512GB SSD $579.99",
+    "store": "Lenovo",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 773.32,
+    "discountedPrice": 579.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20597079-lenovo-ideapad-slim-3-15-3-fhd-ips-touch-ryzen-170-16gb-ddr5-512gb-ssd-579-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 773.32
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Lenovo IdeaPad Slim 3: 15.3\" FHD+ IPS Touch, Ryzen 170, 16GB DDR5, 512GB SSD $579.99"
+  },
+  {
+    "id": 1063,
+    "title": "عرض Slickdeals: UGREEN - Nexode 6-Port 200W GaN Charging Station $60",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20597028-ugreen-nexode-6-port-200w-gan-charging-station-60?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "UGREEN - Nexode 6-Port 200W GaN Charging Station $60"
+  },
+  {
+    "id": 1064,
+    "title": "عرض Slickdeals: Weatherproof Vintage Men's Cashmere Sweater $57.99 Gray Blue or Red Free Shipping Costco.com",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 57.99,
+    "discountedPrice": 20.0,
+    "currency": "USD",
+    "discountPercentage": 66,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20596836-weatherproof-vintage-men-s-cashmere-sweater-57-99-gray-blue-or-red-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 57.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Weatherproof Vintage Men's Cashmere Sweater $57.99 Gray Blue or Red Free Shipping Costco.com"
+  },
+  {
+    "id": 1065,
+    "title": "عرض Slickdeals: ASUS Chromebook CM14 (CM1402C) – $179.99 (40% Off)",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 60.0,
+    "currency": "USD",
+    "discountPercentage": 40,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20595462-asus-chromebook-cm14-cm1402c-179-99-40-off?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "ASUS Chromebook CM14 (CM1402C) – $179.99 (40% Off)"
+  },
+  {
     "id": 1036,
     "title": "عرض Slickdeals: 7.5\" Anvil Office Scissors $1 (In-Store Only)",
     "store": "Slickdeals",
@@ -2252,370 +2618,5 @@
       "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "CAT Footwear Sale: Men's Invader Mid Vent Waterproof Composite-Toe Work Boots $72.50 & More + Free S&H"
-  },
-  {
-    "id": 971,
-    "title": "عرض Amazon: L LOHAS LED Decorative Glass Plug-In Night Lights (Various Styles) $10.99 or 2 for $17.49 ($8.75 each) + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 17.49,
-    "discountedPrice": 10.99,
-    "currency": "USD",
-    "discountPercentage": 37,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20591445-l-lohas-led-decorative-glass-plug-in-night-lights-various-styles-10-99-or-2-for-17-49-8-75-each-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 17.49
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "L LOHAS LED Decorative Glass Plug-In Night Lights (Various Styles) $10.99 or 2 for $17.49 ($8.75 each) + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 972,
-    "title": "عرض Lenovo: $599.99 Lenovo IdeaPad Slim 3i 15.3\" 2k Touchscreen Laptop Core 7 Processor 350 16GB RAM 256GB SSD Backlit Keyboard - Cosmic Blue",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 599.99,
-    "discountedPrice": 550.0,
-    "currency": "USD",
-    "discountPercentage": 8,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20590974-599-99-lenovo-ideapad-slim-3i-15-3-2k-touchscreen-laptop-core-7-processor-350-16gb-ram-256gb-ssd-backlit-keyboard-cosmic-blue?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 599.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$599.99 Lenovo IdeaPad Slim 3i 15.3\" 2k Touchscreen Laptop Core 7 Processor 350 16GB RAM 256GB SSD Backlit Keyboard - Cosmic Blue"
-  },
-  {
-    "id": 973,
-    "title": "عرض Lenovo: $299.99 Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Processor N355 8GB RAM 128GB SSD - Arctic Grey",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 399.99,
-    "discountedPrice": 299.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20590962-299-99-lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-processor-n355-8gb-ram-128gb-ssd-arctic-grey?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 399.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$299.99 Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Processor N355 8GB RAM 128GB SSD - Arctic Grey"
-  },
-  {
-    "id": 974,
-    "title": "عرض Lenovo: $849.99 Lenovo Yoga 7a 2-in-1 16\" 2K LCD Touchscreen Laptop AMD Ryzen AI 7 445 16GB RAM 1TB SSD Backlit Keyboard Copilot+ PC - Seashell",
-    "store": "Lenovo",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1133.32,
-    "discountedPrice": 849.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20590947-849-99-lenovo-yoga-7a-2-in-1-16-2k-lcd-touchscreen-laptop-amd-ryzen-ai-7-445-16gb-ram-1tb-ssd-backlit-keyboard-copilot-pc-seashell?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1133.32
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Lenovo لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$849.99 Lenovo Yoga 7a 2-in-1 16\" 2K LCD Touchscreen Laptop AMD Ryzen AI 7 445 16GB RAM 1TB SSD Backlit Keyboard Copilot+ PC - Seashell"
-  },
-  {
-    "id": 975,
-    "title": "عرض Walmart: 16\" Inch Head Pillow with Winter Hat (Snoopy or Stitch) - $7.44",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 9.92,
-    "discountedPrice": 7.44,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589396-16-inch-head-pillow-with-winter-hat-snoopy-or-stitch-7-44?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 9.92
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "16\" Inch Head Pillow with Winter Hat (Snoopy or Stitch) - $7.44"
-  },
-  {
-    "id": 950,
-    "title": "عرض Slickdeals: FXFOUCS 50' x 5/8\" Heavy-Duty Kink-Resistant Garden Water Hose $20 + Free S&H w/ Prime",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 26.67,
-    "discountedPrice": 20.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20590299-20-fs-prime-woot-50-ft-x-5-8-heavy-duty-kink-resistant-garden-water-hose?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 26.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "FXFOUCS 50' x 5/8\" Heavy-Duty Kink-Resistant Garden Water Hose $20 + Free S&H w/ Prime"
-  },
-  {
-    "id": 951,
-    "title": "عرض Macy's: Select Macy's Stores: Godiva Mint Dark Chocolate Bar Free (Valid 12/26-12/27)",
-    "store": "Macy's",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20590776-select-macy-s-stores-godiva-mint-dark-chocolate-bar-free-valid-12-26-12-27?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Macy's لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Macy's Stores: Godiva Mint Dark Chocolate Bar Free (Valid 12/26-12/27)"
-  },
-  {
-    "id": 952,
-    "title": "عرض Best Buy: Insignia 20W Car Charger Kit w/ 4' USB-C to Lightning Cable (Black) $3 or Less + Free S&H",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 3.0,
-    "discountedPrice": 2.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589909-insignia-20w-car-charger-kit-w-4-usb-c-to-lightning-cable-2-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 3.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Insignia 20W Car Charger Kit w/ 4' USB-C to Lightning Cable (Black) $3 or Less + Free S&H"
-  },
-  {
-    "id": 953,
-    "title": "عرض Slickdeals: 2-Pk XyVoltic 5-Tier Over-the-Door Organizer (Grey) $14 + Free S&H w/ Prime",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 14.0,
-    "discountedPrice": 13.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20587827-2-pack-xyvoltic-5-tier-over-the-door-organizer-grey-13-99-7-00-each-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 14.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "2-Pk XyVoltic 5-Tier Over-the-Door Organizer (Grey) $14 + Free S&H w/ Prime"
-  },
-  {
-    "id": 954,
-    "title": "عرض Newegg: Thermaltake Toughpower PT 1200W ATX 3.1 80+ Platinum Full Modular Power Supply $120 + Free S&H",
-    "store": "Newegg",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 120.0,
-    "discountedPrice": 119.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20588403-1200w-thermaltake-toughpower-pt-atx-3-1-80-plus-platinum-full-modular-psu-black-119-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 120.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Newegg لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Thermaltake Toughpower PT 1200W ATX 3.1 80+ Platinum Full Modular Power Supply $120 + Free S&H"
-  },
-  {
-    "id": 955,
-    "title": "عرض Walmart: Men's Chaps Summit Fair Isle Quarter Zip Fleece Jacket (various colors) $10",
-    "store": "Walmart",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20586288-chaps-men-s-summit-fair-isle-quarter-zip-fleece-jacket-limited-sizes-various-colors-10-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Men's Chaps Summit Fair Isle Quarter Zip Fleece Jacket (various colors) $10"
-  },
-  {
-    "id": 956,
-    "title": "عرض Amazon: Select Accounts: 4-Pk 2.6-Oz Degree Men's Ultra Fresh Antiperspirant Deodorant $7.80 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 15.56,
-    "discountedPrice": 7.8,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589723-4-pack-2-6-oz-degree-men-ultra-fresh-cool-rush-antiperspirant-deodorant-stick-7-78-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 15.56
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Select Accounts: 4-Pk 2.6-Oz Degree Men's Ultra Fresh Antiperspirant Deodorant $7.80 w/ S&S"
-  },
-  {
-    "id": 957,
-    "title": "عرض Amazon: 10.75-Oz Campbell's Condensed Tomato Soup $0.45 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 0.6,
-    "discountedPrice": 0.45,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20590134-campbell-s-condensed-tomato-soup-10-75-oz-can-0-47-with-s-s-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 0.6
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "10.75-Oz Campbell's Condensed Tomato Soup $0.45 w/ S&S"
-  },
-  {
-    "id": 958,
-    "title": "عرض Amazon: 10-Pk Panasonic CR2032 3V Lithium Coin Cell Batteries $6.50",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 6.5,
-    "discountedPrice": 6.49,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20581002-6-49-or-6-17-10-pk-panasonic-cr2032-3v-lithium-coin-cell-batteries-at-amazon-64-9-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 6.5
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "10-Pk Panasonic CR2032 3V Lithium Coin Cell Batteries $6.50"
   }
 ]
