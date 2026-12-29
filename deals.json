@@ -1,5 +1,370 @@
 [
   {
+    "id": 1110,
+    "title": "عرض Amazon: 20-Ct Nespresso Original Espresso Capsules $9.95",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 9.95,
+    "discountedPrice": 9.93,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20601444-20-count-nespresso-original-ristretto-dark-roast-espresso-pods-9-93?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 9.95
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "20-Ct Nespresso Original Espresso Capsules $9.95"
+  },
+  {
+    "id": 1111,
+    "title": "عرض Slickdeals: DEWALT 10-Compartment Shallow Pro Small Parts Organizer $14.90 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 19.87,
+    "discountedPrice": 14.9,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20601009-dewalt-10-compartment-shallow-pro-small-parts-organizer-14-88-at-lowe-s-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 19.87
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "DEWALT 10-Compartment Shallow Pro Small Parts Organizer $14.90 + Free S&H"
+  },
+  {
+    "id": 1112,
+    "title": "عرض Amazon: 33-Oz Aveeno Stress Relief Moisturizing Body Lotion (Lavender) $8.35 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 15.19,
+    "discountedPrice": 8.35,
+    "currency": "USD",
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20593635-33-oz-aveeno-stress-relief-moisturizing-body-lotion-lavender-8-35-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 15.19
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "33-Oz Aveeno Stress Relief Moisturizing Body Lotion (Lavender) $8.35 w/ S&S"
+  },
+  {
+    "id": 1113,
+    "title": "عرض Macy's: 3-Pk 2.7-Cup Sedona Kitchen Rectangular Glass Food Storage Containers (2 Colors) $11 + Free Pickup",
+    "store": "Macy's",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 11.0,
+    "discountedPrice": 10.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20589966-3-pack-sedona-kitchen-rectangular-borosilicate-glass-storage-container-set-2-7-cup-each-blue-or-red-10-99-free-store-pickup-at-macy-s-or-free-shipping-on-39?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 11.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Macy's لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "3-Pk 2.7-Cup Sedona Kitchen Rectangular Glass Food Storage Containers (2 Colors) $11 + Free Pickup"
+  },
+  {
+    "id": 1114,
+    "title": "عرض Amazon: 3-Pk 24-Ct Listerine PocketPaks Breath Strips (Cool Mint) $3.15 w/ S&S",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 5.72,
+    "discountedPrice": 3.15,
+    "currency": "USD",
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20598702-3-pack-24-count-listerine-pocketpaks-breath-strips-3-14-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.72
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "3-Pk 24-Ct Listerine PocketPaks Breath Strips (Cool Mint) $3.15 w/ S&S"
+  },
+  {
+    "id": 1115,
+    "title": "عرض Slickdeals: 7.75\" Milwaukee Combination Electricians 6-in-1 Wire Strippers Pliers $15 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 15.0,
+    "discountedPrice": 14.97,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20598762-14-97-fs-hd-milwaukee-7-75-in-combination-electricians-6-in-1-wire-stripper-cutter-pliers?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 15.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "7.75\" Milwaukee Combination Electricians 6-in-1 Wire Strippers Pliers $15 + Free S&H"
+  },
+  {
+    "id": 1116,
+    "title": "عرض Amazon: Nike Men's Air Max Excee Shoes (Black/White/Grey) $51.75 + Free S&H",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 68.97,
+    "discountedPrice": 51.75,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20601417-nike-men-s-air-max-excee-shoes-black-white-grey-sizes-11-14-51-73-w-coupon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 68.97
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Nike Men's Air Max Excee Shoes (Black/White/Grey) $51.75 + Free S&H"
+  },
+  {
+    "id": 1117,
+    "title": "عرض eBay: Refurbished Acer Desktop PC: Intel N150, 8GB RAM, 512GB SSD $157.30 + Free S&H",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 173.67,
+    "discountedPrice": 157.3,
+    "currency": "USD",
+    "discountPercentage": 9,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20597268-acer-xc-1715-twln-ub11-intel-n150-8gb-512gb-ssd-refurbished-156-3-free-ship?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 173.67
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Refurbished Acer Desktop PC: Intel N150, 8GB RAM, 512GB SSD $157.30 + Free S&H"
+  },
+  {
+    "id": 1118,
+    "title": "عرض Nike: Nike Men's T90 Sneakers (Black/Bright Crimson-White) $33 + Free S&H on $60+",
+    "store": "Nike",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 60.0,
+    "discountedPrice": 33.0,
+    "currency": "USD",
+    "discountPercentage": 45,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20597874-nike-men-s-t90-sneakers-black-bright-crimson-whit-32-99-free-shipping-on-60?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 60.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Nike Men's T90 Sneakers (Black/Bright Crimson-White) $33 + Free S&H on $60+"
+  },
+  {
+    "id": 1119,
+    "title": "عرض Slickdeals: 1L lululemon City Essentials Mini Shoulder Bag (Perfect Plumful/Silver) $34 + Free S&H",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20598855-lululemon-1l-city-essentials-mini-shoulder-bag-perfect-plumful-silver-34-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "1L lululemon City Essentials Mini Shoulder Bag (Perfect Plumful/Silver) $34 + Free S&H"
+  },
+  {
+    "id": 1120,
+    "title": "عرض Slickdeals: Greenmade 5-Tier Utility Rack $39.99 free shipping or $24.99 in Warehouse Costco.com",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 39.99,
+    "discountedPrice": 24.99,
+    "currency": "USD",
+    "discountPercentage": 38,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20602185-greenmade-5-tier-utility-rack-39-99-free-shipping-or-24-99-in-warehouse-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 39.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Greenmade 5-Tier Utility Rack $39.99 free shipping or $24.99 in Warehouse Costco.com"
+  },
+  {
+    "id": 1121,
+    "title": "عرض Apple: NEW Apple Macbook Air 13\" Laptop M5, 16GB RAM, 512GB SSD @ PC Richard $996",
+    "store": "Apple",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20601708-new-apple-macbook-air-13-laptop-m5-16gb-ram-512gb-ssd-pc-richard-996?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "NEW Apple Macbook Air 13\" Laptop M5, 16GB RAM, 512GB SSD @ PC Richard $996"
+  },
+  {
+    "id": 1122,
+    "title": "عرض Amazon: [Prime] Wegear T10 True Wireless Bluetooth 5.4 Earbuds (White, Black or Pink) $14.99 + Free Shipping",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 24.99,
+    "discountedPrice": 14.99,
+    "currency": "USD",
+    "discountPercentage": 40,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20601180-prime-wegear-t10-true-wireless-bluetooth-5-4-earbuds-white-black-or-pink-14-99-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 24.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "[Prime] Wegear T10 True Wireless Bluetooth 5.4 Earbuds (White, Black or Pink) $14.99 + Free Shipping"
+  },
+  {
+    "id": 1123,
+    "title": "عرض Slickdeals: Dr. Martens 1460 Rain Pull On Waterproof Boots Yellow or Olive $51",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 51.0,
+    "discountedPrice": 50.0,
+    "currency": "USD",
+    "discountPercentage": 2,
+    "couponCode": "DOCS15",
+    "affiliateUrl": "https://slickdeals.net/f/20600400-dr-martens-1460-rain-pull-on-waterproof-boots-yellow-or-olive-51?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 51.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود DOCS15 عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Dr. Martens 1460 Rain Pull On Waterproof Boots Yellow or Olive $51"
+  },
+  {
     "id": 1094,
     "title": "عرض Slickdeals: UJPFEO Memory Foam Knee Support Pillow for Side Sleepers (2 Colors) $13",
     "store": "Slickdeals",
@@ -2251,370 +2616,5 @@
       "أدخل الكود AMAZON عند إتمام الدفع لتفعيل الخصم"
     ],
     "sourceTitle": "The North Face Women's Vault Backpack (Various Colors) $36.19 w/ Coupon"
-  },
-  {
-    "id": 1031,
-    "title": "عرض Amazon: $179.99: Samsung 32\" ViewFinity S7 4K 60Hz UHD HDR10 Monitor (S70H, LS32H704EANXZA) at Amazon",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594841-179-99-samsung-32-viewfinity-s7-4k-60hz-uhd-hdr10-monitor-s70h-ls32h704eanxza-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$179.99: Samsung 32\" ViewFinity S7 4K 60Hz UHD HDR10 Monitor (S70H, LS32H704EANXZA) at Amazon"
-  },
-  {
-    "id": 1032,
-    "title": "عرض Slickdeals: $1099.99 HP OmniBook X Flip 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 1TB SSD Backlit Keyboard - Deep Espresso",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1466.65,
-    "discountedPrice": 1099.99,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594691-1099-99-hp-omnibook-x-flip-2-in-1-14-2k-oled-touchscreen-laptop-amd-ryzen-ai-7-445-24gb-ram-1tb-ssd-backlit-keyboard-deep-espresso?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1466.65
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$1099.99 HP OmniBook X Flip 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 1TB SSD Backlit Keyboard - Deep Espresso"
-  },
-  {
-    "id": 1033,
-    "title": "عرض Slickdeals: Febreze Trash or Febreze Car (2-ct) Air Freshener (various) - $2.69",
-    "store": "Slickdeals",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 5.99,
-    "discountedPrice": 2.69,
-    "currency": "USD",
-    "discountPercentage": 55,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20594625-febreze-trash-or-febreze-car-2-ct-air-freshener-various-2-69?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 5.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Febreze Trash or Febreze Car (2-ct) Air Freshener (various) - $2.69"
-  },
-  {
-    "id": 1034,
-    "title": "عرض Best Buy: $99.99 Beats Solo 4 Wireless On-Ear Headphones (in three colors)",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594568-99-99-beats-solo-4-wireless-on-ear-headphones-in-three-colors?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$99.99 Beats Solo 4 Wireless On-Ear Headphones (in three colors)"
-  },
-  {
-    "id": 1035,
-    "title": "عرض Amazon: Alienware 34\" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor $559.99",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594172-alienware-34-aw3425dw-3440x1440-240hz-qd-oled-curved-gaming-monitor-559-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Alienware 34\" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor $559.99"
-  },
-  {
-    "id": 1006,
-    "title": "عرض Slickdeals: 16-Oz Dawn Limited Edition Powerwash Dish Spray (Frosted Cranberry or Fresh Pine) $1.30 & More + Free Pickup on $10+",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.0,
-    "discountedPrice": 1.3,
-    "currency": "USD",
-    "discountPercentage": 87,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594271-dawn-limited-edition-powerwash-dish-spray-16-0-fl-oz-frosted-cranberry-or-fresh-pine-1-29-and-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "16-Oz Dawn Limited Edition Powerwash Dish Spray (Frosted Cranberry or Fresh Pine) $1.30 & More + Free Pickup on $10+"
-  },
-  {
-    "id": 1007,
-    "title": "عرض Amazon: Bose Quietcomfort Wireless ANC Earbuds (4 Colors) $79 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594223-ac-79-bose-quietcomfort-wireless-anc-earbuds-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Bose Quietcomfort Wireless ANC Earbuds (4 Colors) $79 + Free S&H"
-  },
-  {
-    "id": 1008,
-    "title": "عرض Slickdeals: Renewed Scratch & Dent: Ninja Luxe Café Pro Series Espresso Machine $280 + Free S&H w/ Prime",
-    "store": "Slickdeals",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 373.33,
-    "discountedPrice": 280.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20593896-279-99-renewed-scratch-dent-ninja-luxe-caf-pro-es701-3-in-1-coffee-espresso-machine-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 373.33
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Renewed Scratch & Dent: Ninja Luxe Café Pro Series Espresso Machine $280 + Free S&H w/ Prime"
-  },
-  {
-    "id": 1009,
-    "title": "عرض Nike: Nike Women's One Dri-FIT Skort (Magenta or Crimson) from $9.35 + Free S&H on $49+",
-    "store": "Nike",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 49.0,
-    "discountedPrice": 9.35,
-    "currency": "USD",
-    "discountPercentage": 81,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20589189-nike-women-s-one-dri-fit-skort-select-colors-from-9-33-at-dick-s-sporting-goods-w-free-store-pickup-or-free-shipping-on-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 49.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Nike Women's One Dri-FIT Skort (Magenta or Crimson) from $9.35 + Free S&H on $49+"
-  },
-  {
-    "id": 1010,
-    "title": "عرض Slickdeals: Life is Good Flash Sale: Up to 50% Off + Extra 20% Off + Free S&H on $35+",
-    "store": "Slickdeals",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 50.0,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20590449-life-is-good-flash-sale-up-to-50-off-extra-20-off-free-s-h-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Life is Good Flash Sale: Up to 50% Off + Extra 20% Off + Free S&H on $35+"
-  },
-  {
-    "id": 1011,
-    "title": "عرض Slickdeals: DeWALT Non-Marring Gel Knee Pads (Pair) $25 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 25.0,
-    "discountedPrice": 24.98,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20593542-dewalt-non-marring-gel-knee-pads-24-98-free-store-pickup-at-lowe-s-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 25.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "DeWALT Non-Marring Gel Knee Pads (Pair) $25 + Free S&H"
-  },
-  {
-    "id": 1012,
-    "title": "عرض Nike: Nike Men's Air Force 1 '07 LX Vibram Shoes (Volt/Black/Speed Yellow/Black) $58 + Free S&H",
-    "store": "Nike",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 58.0,
-    "discountedPrice": 57.97,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20593971-nike-men-s-air-force-1-07-lx-vibram-shoes-volt-black-speed-yellow-black-57-97-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 58.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Nike Men's Air Force 1 '07 LX Vibram Shoes (Volt/Black/Speed Yellow/Black) $58 + Free S&H"
-  },
-  {
-    "id": 1013,
-    "title": "عرض Slickdeals: Half-Life 2 (PC Digital Download) $2",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 2.0,
-    "discountedPrice": 1.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20591556-1-99-half-life-2-steam?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 2.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Half-Life 2 (PC Digital Download) $2"
-  },
-  {
-    "id": 1014,
-    "title": "عرض Amazon: 22.6-Oz Campbell's Condensed Cream of Chicken Soup (Cream of Chicken) $1 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 1.08,
-    "discountedPrice": 1.0,
-    "currency": "USD",
-    "discountPercentage": 7,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20592627-22-6-oz-campbell-s-condensed-cream-of-chicken-soup-cream-of-chicken-1-03-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 1.08
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "22.6-Oz Campbell's Condensed Cream of Chicken Soup (Cream of Chicken) $1 w/ S&S"
   }
 ]
