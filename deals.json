@@ -1,5 +1,320 @@
 [
   {
+    "id": 1124,
+    "title": "عرض Walmart: Ozark Trail Men's Performance Beanie $5.95 + Free S&H on $35+",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 5.95,
+    "currency": "USD",
+    "discountPercentage": 83,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20600268-ozark-trail-men-s-performance-beanie-w-pom-reflective-stripe-black-5-95-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Ozark Trail Men's Performance Beanie $5.95 + Free S&H on $35+"
+  },
+  {
+    "id": 1125,
+    "title": "عرض Amazon: Nike Giannis Immortality 5 Basketball Shoes (Black/Volt, Sizes 11-12.5) $47.90 + Free S&H",
+    "store": "Amazon",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 53.99,
+    "discountedPrice": 47.9,
+    "currency": "USD",
+    "discountPercentage": 11,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20599941-nike-giannis-immortality-5-basketball-shoes-black-volt-sizes-11-12-5-47-90-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 53.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Nike Giannis Immortality 5 Basketball Shoes (Black/Volt, Sizes 11-12.5) $47.90 + Free S&H"
+  },
+  {
+    "id": 1126,
+    "title": "عرض Walmart: WORKPRO 6-Pc Magnetic Screwdriver Set w/ Wall-Mount Organizer $7 + Free S&H on $35+",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 35.0,
+    "discountedPrice": 7.0,
+    "currency": "USD",
+    "discountPercentage": 80,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20602605-workpro-6-piece-magnetic-screwdriver-set-w-wall-mount-organizer-6-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 35.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "WORKPRO 6-Pc Magnetic Screwdriver Set w/ Wall-Mount Organizer $7 + Free S&H on $35+"
+  },
+  {
+    "id": 1127,
+    "title": "عرض Adidas: adidas Women's Hyperboost Edge Running Shoes (2 Colors) $67.50 + Free S&H",
+    "store": "Adidas",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 90.0,
+    "discountedPrice": 67.5,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20595408-women-s-adidas-hyperboost-edge-running-shoes-67-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 90.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Adidas لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "adidas Women's Hyperboost Edge Running Shoes (2 Colors) $67.50 + Free S&H"
+  },
+  {
+    "id": 1128,
+    "title": "عرض Slickdeals: Skechers John Deere Respected Swamper Slip-In Boots (Sizes 7 & 7.5 X-Wide) $30.10 + Free S/H for Prime Members",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 33.45,
+    "discountedPrice": 30.1,
+    "currency": "USD",
+    "discountPercentage": 10,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20600265-skechers-john-deere-respected-swamper-slip-in-boots-sizes-7-7-5-x-wide-30-10-free-s-h-for-prime-members?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 33.45
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Skechers John Deere Respected Swamper Slip-In Boots (Sizes 7 & 7.5 X-Wide) $30.10 + Free S/H for Prime Members"
+  },
+  {
+    "id": 1129,
+    "title": "عرض Slickdeals: Pillsbury Ready to Bake! Pre-Cut Cookies (Various) from $1 + Free Pickup (Select Locations)",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20600442-pillsbury-ready-to-bake-pre-cut-cookies-various-from-1-free-pickup-select-locations?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Pillsbury Ready to Bake! Pre-Cut Cookies (Various) from $1 + Free Pickup (Select Locations)"
+  },
+  {
+    "id": 1130,
+    "title": "عرض Slickdeals: Spyder Dado 8\" 12-Tooth Tungsten Carbide-Tipped Steel Dado Miter Saw Blade Set $40 + Free S&H",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 40.0,
+    "currency": "USD",
+    "discountPercentage": 60,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20600421-spyder-dado-8-in-12-tooth-fine-finish-tungsten-carbide-tipped-steel-dado-miter-table-saw-blade-set-13024-39-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Spyder Dado 8\" 12-Tooth Tungsten Carbide-Tipped Steel Dado Miter Saw Blade Set $40 + Free S&H"
+  },
+  {
+    "id": 1131,
+    "title": "عرض Amazon: Fanttik X9 Pro 150 PSI Portable Tire Inflator $30 + Free S&H",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 43.99,
+    "discountedPrice": 30.0,
+    "currency": "USD",
+    "discountPercentage": 32,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20596989-fanttik-x9-pro-portable-tire-inflator-black-or-clear-grey-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 43.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Fanttik X9 Pro 150 PSI Portable Tire Inflator $30 + Free S&H"
+  },
+  {
+    "id": 1132,
+    "title": "عرض Walmart: 6-Pk 27-Gal Sterilite Large Storage Bins (Black/Yellow) $48 + Free S&H",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20601777-6-pack-sterilite-27-gallon-industrial-garage-tote-plastic-storage-bin-with-snap-fit-lid-yellow-and-black-48-free-shipping-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "6-Pk 27-Gal Sterilite Large Storage Bins (Black/Yellow) $48 + Free S&H"
+  },
+  {
+    "id": 1133,
+    "title": "عرض Slickdeals: Costco Members: Greenmade 5-Tier Utility Rack (Black) $25 (In-Warehouse Only)",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 25.0,
+    "discountedPrice": 6.0,
+    "currency": "USD",
+    "discountPercentage": 76,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20602185-costco-members-greenmade-5-tier-utility-rack-black-25-in-warehouse-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 25.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Costco Members: Greenmade 5-Tier Utility Rack (Black) $25 (In-Warehouse Only)"
+  },
+  {
+    "id": 1134,
+    "title": "عرض Best Buy: ASUS V16: 16\" FHD+ IPS 144Hz, Ryzen 7 155, RTX 5050, 16GB DDR5, 512GB SSD $949.99",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1266.65,
+    "discountedPrice": 949.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20602368-asus-v16-16-fhd-ips-144hz-ryzen-7-155-rtx-5050-16gb-ddr5-512gb-ssd-949-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1266.65
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "ASUS V16: 16\" FHD+ IPS 144Hz, Ryzen 7 155, RTX 5050, 16GB DDR5, 512GB SSD $949.99"
+  },
+  {
+    "id": 1135,
+    "title": "عرض Slickdeals: Summer Round Trip Los Angeles - Boston or Vice Versa $246 Nonstop Airfares on American, Delta or JetBlue BE (Travel May - September 2027)",
+    "store": "Slickdeals",
+    "category": "travel",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20599872-summer-round-trip-los-angeles-boston-or-vice-versa-246-nonstop-airfares-on-american-delta-or-jetblue-be-travel-may-september-2027?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Summer Round Trip Los Angeles - Boston or Vice Versa $246 Nonstop Airfares on American, Delta or JetBlue BE (Travel May - September 2027)"
+  },
+  {
     "id": 1110,
     "title": "عرض Amazon: 20-Ct Nespresso Original Espresso Capsules $9.95",
     "store": "Amazon",
@@ -2299,322 +2614,5 @@
       "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "HP OmniBook X Flip Laptop: Ryzen AI 7 445, 14\" 1200p OLED 120Hz, 24GB DDR5, 1TB SSD $1100 + Free S&H"
-  },
-  {
-    "id": 1019,
-    "title": "عرض Slickdeals: Motor Oil/Oil Change Promotions & Rebates: See Thread for Deals",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20591964-motor-oil-oil-change-promotions-rebates-see-thread-for-deals?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Motor Oil/Oil Change Promotions & Rebates: See Thread for Deals"
-  },
-  {
-    "id": 1020,
-    "title": "عرض Nike: Costco Members: Nike Men's Team Club Crew Sweatshirt (Blue or Dark Grey) $29 + Free S&H",
-    "store": "Nike",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 29.0,
-    "discountedPrice": 28.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20586684-costco-members-nike-men-s-team-club-crew-2-colors-28-99-fs?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 29.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Costco Members: Nike Men's Team Club Crew Sweatshirt (Blue or Dark Grey) $29 + Free S&H"
-  },
-  {
-    "id": 1021,
-    "title": "عرض Slickdeals: Ubiquiti Unifi Network Cameras: G5 PTZ Outdoor 2K $149, G5 Pro Indoor/Outdoor 4K $199 & More + Shipping Cost",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 199.0,
-    "discountedPrice": 149.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20592723-unifi-holiday-offer-g5-pro-uvc-g5-pro-199-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 199.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Ubiquiti Unifi Network Cameras: G5 PTZ Outdoor 2K $149, G5 Pro Indoor/Outdoor 4K $199 & More + Shipping Cost"
-  },
-  {
-    "id": 1022,
-    "title": "عرض Amazon: RoomDarkning Blackout Room Divider Curtains (from 100\" x 84\") from $25.05 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 35.79,
-    "discountedPrice": 25.05,
-    "currency": "USD",
-    "discountPercentage": 30,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20580507-roomdarkning-blackout-room-divider-curtains-from-100-x-84-from-25-05-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.79
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "RoomDarkning Blackout Room Divider Curtains (from 100\" x 84\") from $25.05 + Free S&H"
-  },
-  {
-    "id": 1023,
-    "title": "عرض Amazon: 50\" x 60\" HYLEORY Heated Electric Throw Blanket w/ 9 Heat Levels (5 Colors) $30 & More + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 30.0,
-    "discountedPrice": 29.98,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20555442-50-x-60-hyleory-heated-electric-throw-blanket-w-9-heat-levels-5-colors-30-more-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 30.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "50\" x 60\" HYLEORY Heated Electric Throw Blanket w/ 9 Heat Levels (5 Colors) $30 & More + Free S&H"
-  },
-  {
-    "id": 1024,
-    "title": "عرض Amazon: 94-Key wegear Pastel Wireless Tri-Mode Keyboard w/ Media Knob (3 Colors) $10",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 12.99,
-    "discountedPrice": 10.0,
-    "currency": "USD",
-    "discountPercentage": 23,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20498379-wegear-gk290-pastel-94-key-tri-mode-wireless-keyboard-w-number-pad-media-knob-blue-pink-or-green-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 12.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "94-Key wegear Pastel Wireless Tri-Mode Keyboard w/ Media Knob (3 Colors) $10"
-  },
-  {
-    "id": 1025,
-    "title": "عرض Amazon: 12-Ct Mr. Clean Magic Eraser (Upgraded Version) $7.05 w/ S&S",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.6,
-    "discountedPrice": 7.05,
-    "currency": "USD",
-    "discountPercentage": 33,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594799-12-count-mr-clean-magic-eraser-upgraded-version-7-07-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.6
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "12-Ct Mr. Clean Magic Eraser (Upgraded Version) $7.05 w/ S&S"
-  },
-  {
-    "id": 1026,
-    "title": "عرض Newegg: $75 Instacart eGift Card (Email Delivery) $69",
-    "store": "Newegg",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 75.0,
-    "discountedPrice": 69.0,
-    "currency": "USD",
-    "discountPercentage": 8,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20594802-69-instacart-75-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 75.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Newegg لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "$75 Instacart eGift Card (Email Delivery) $69"
-  },
-  {
-    "id": 1027,
-    "title": "عرض Amazon: Lisen 100W GaN 3-Port USB-C Wall Charger $24 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 39.99,
-    "discountedPrice": 24.0,
-    "currency": "USD",
-    "discountPercentage": 40,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20566011-100w-lisen-3-port-gan-foldable-wall-charger-w-240w-usb-c-cable-grey-23-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 39.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Lisen 100W GaN 3-Port USB-C Wall Charger $24 + Free S&H"
-  },
-  {
-    "id": 1028,
-    "title": "عرض Amazon: Uineer Wireless Ergonomic Vertical Mouse w/ Tri-Mode Connectivity $10",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "all",
-    "originalPrice": 19.99,
-    "discountedPrice": 10.0,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20585595-3-device-switching-uineer-a06-wireless-vertical-ergonomic-mouse-w-bluetooth-5-0-4-0-2-4g-black-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 19.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Uineer Wireless Ergonomic Vertical Mouse w/ Tri-Mode Connectivity $10"
-  },
-  {
-    "id": 1029,
-    "title": "عرض Best Buy: Anker Prime 250W GaN Charging Station, 6-Port with Smart Display (Silver) – $99.99 (41% Off)",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 59.0,
-    "currency": "USD",
-    "discountPercentage": 41,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20595414-anker-prime-250w-gan-charging-station-6-port-with-smart-display-silver-99-99-41-off?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Anker Prime 250W GaN Charging Station, 6-Port with Smart Display (Silver) – $99.99 (41% Off)"
-  },
-  {
-    "id": 1030,
-    "title": "عرض Amazon: The North Face Women's Vault Backpack (Various Colors) $36.19 w/ Coupon",
-    "store": "Amazon",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 70.0,
-    "discountedPrice": 36.19,
-    "currency": "USD",
-    "discountPercentage": 48,
-    "couponCode": "AMAZON",
-    "affiliateUrl": "https://slickdeals.net/f/20594895-the-north-face-women-s-vault-backpack-various-colors-36-19-w-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 70.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود AMAZON عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "The North Face Women's Vault Backpack (Various Colors) $36.19 w/ Coupon"
   }
 ]
