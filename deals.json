@@ -1,5 +1,425 @@
 [
   {
+    "id": 1251,
+    "title": "عرض Slickdeals: L.L.Bean Sale on Apparel, Footwear & More Up to 50% Off + Extra 15% Off Sale Styles + Free S&H on $75+",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 150.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20611905-l-l-bean-sale-on-apparel-footwear-more-up-to-50-off-extra-15-off-sale-styles-free-s-h-on-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 150.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "L.L.Bean Sale on Apparel, Footwear & More Up to 50% Off + Extra 15% Off Sale Styles + Free S&H on $75+"
+  },
+  {
+    "id": 1252,
+    "title": "عرض Amazon: furid Men's Full-Grain Leather RFID Slim Pop-Up Card Wallet (Rich Espresso Brown) $15",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 29.99,
+    "discountedPrice": 15.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20608713-furid-men-s-full-grain-leather-rfid-slim-pop-up-card-wallet-w-id-window-money-clip-rich-espresso-brown-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 29.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "furid Men's Full-Grain Leather RFID Slim Pop-Up Card Wallet (Rich Espresso Brown) $15"
+  },
+  {
+    "id": 1253,
+    "title": "عرض eBay: Drop The Lord of the Rings Fellowship Desk Mat (35.4\" x 15.7\", Black & White) $11.40 + Free S&H",
+    "store": "eBay",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20612289-drop-the-lord-of-the-rings-fellowship-desk-mat-35-4-x-15-7-black-white-11-40-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Drop The Lord of the Rings Fellowship Desk Mat (35.4\" x 15.7\", Black & White) $11.40 + Free S&H"
+  },
+  {
+    "id": 1254,
+    "title": "عرض Amazon: 15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand $19",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 19.0,
+    "discountedPrice": 18.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20566839-15w-ugreen-qi-2-in-1-magsafe-compatible-wireless-charging-stand-19?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 19.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand $19"
+  },
+  {
+    "id": 1255,
+    "title": "عرض Amazon: 2-Pk XClifes Furniture Lifter Tool Jack $21.60 + Free S&H",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 21.62,
+    "discountedPrice": 21.6,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20604387-labor-saving-arm-jack-2-pack-furniture-lifter-tool-w-promo-code-21-62-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 21.62
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "2-Pk XClifes Furniture Lifter Tool Jack $21.60 + Free S&H"
+  },
+  {
+    "id": 1256,
+    "title": "عرض Walmart: 1kg Flashforge ASA 1.75mm UV-Resistant Satin Finish 3D Printer Filament 3 for $38 + Free S&H",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 50.67,
+    "discountedPrice": 38.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20609688-3x-1kg-flashforge-asa-1-75mm-filament-satin-black-white-iron-gray-37-98-12-66-kg-free-shipping-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 50.67
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "1kg Flashforge ASA 1.75mm UV-Resistant Satin Finish 3D Printer Filament 3 for $38 + Free S&H"
+  },
+  {
+    "id": 1257,
+    "title": "عرض Slickdeals: 5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament (3 Colors) $62 + Free S&H",
+    "store": "Slickdeals",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20608206-5x-1kg-elegoo-petg-gf-glass-fiber-3d-printer-filament-62-00-free-s-h-black-white-or-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament (3 Colors) $62 + Free S&H"
+  },
+  {
+    "id": 1258,
+    "title": "عرض Amazon: 10.25\" LAMTTO Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display $70 + Free S&H",
+    "store": "Amazon",
+    "category": "software",
+    "region": "usa",
+    "originalPrice": 99.99,
+    "discountedPrice": 70.0,
+    "currency": "USD",
+    "discountPercentage": 30,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20608866-10-25-lamtto-portable-wireless-apple-carplay-android-auto-in-cell-touchscreen-display-69-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 99.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "10.25\" LAMTTO Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display $70 + Free S&H"
+  },
+  {
+    "id": 1259,
+    "title": "عرض Apple: MicroCenter: Apple MacBook Pro: M5 Max, 64GB RAM, 2TB SSD $5000 + Store Pick Up",
+    "store": "Apple",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 5000.0,
+    "discountedPrice": 800.0,
+    "currency": "USD",
+    "discountPercentage": 84,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20608518-micro-center-in-store-apple-macbook-pro-m5-max-16-inch-proled-xdr-touch-64gb-ram-2tb-ssd-late-2026-model-space-black-4999?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5000.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Apple لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "MicroCenter: Apple MacBook Pro: M5 Max, 64GB RAM, 2TB SSD $5000 + Store Pick Up"
+  },
+  {
+    "id": 1260,
+    "title": "عرض Amazon: Scratch & Dent: Shark UV580 Performance UltraLight DuoClean Corded Stick Vacuum $55 & More + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 55.0,
+    "discountedPrice": 6.0,
+    "currency": "USD",
+    "discountPercentage": 89,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20605266-woot-shark-and-ninja-scratch-and-dent-sale-on-home-and-kitchen-items-54-99-189-99-free-shipping-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 55.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Scratch & Dent: Shark UV580 Performance UltraLight DuoClean Corded Stick Vacuum $55 & More + Free S&H w/ Amazon Prime"
+  },
+  {
+    "id": 1261,
+    "title": "عرض Amazon: TOZO HA1 70H Over-Ear Bluetooth 5.4 Wireless Headphones (Black) $14.99",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20612346-tozo-ha1-70h-over-ear-bluetooth-5-4-wireless-headphones-black-14-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "TOZO HA1 70H Over-Ear Bluetooth 5.4 Wireless Headphones (Black) $14.99"
+  },
+  {
+    "id": 1262,
+    "title": "عرض Slickdeals: Vansoet 300W Car Power Inverter, DC12V to AC 110V Cigarette Lighter Charger $16.52-$19.94",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 19.94,
+    "discountedPrice": 16.52,
+    "currency": "USD",
+    "discountPercentage": 17,
+    "couponCode": "JE1YDZPC",
+    "affiliateUrl": "https://slickdeals.net/f/20612043-vansoet-300w-car-power-inverter-dc12v-to-ac-110v-cigarette-lighter-charger-16-52-19-94?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 19.94
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود JE1YDZPC عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Vansoet 300W Car Power Inverter, DC12V to AC 110V Cigarette Lighter Charger $16.52-$19.94"
+  },
+  {
+    "id": 1263,
+    "title": "عرض Slickdeals: Calvin Klein Women's Bikini, 3-pack $15.99 Black or Navy Free Shipping Costco.com",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 15.99,
+    "discountedPrice": 3.0,
+    "currency": "USD",
+    "discountPercentage": 81,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20611524-calvin-klein-women-s-bikini-3-pack-15-99-black-or-navy-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 15.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Calvin Klein Women's Bikini, 3-pack $15.99 Black or Navy Free Shipping Costco.com"
+  },
+  {
+    "id": 1264,
+    "title": "عرض Slickdeals: ecobee Smart Thermostat Premium Bundle with 2 SmartSensors - Black $199.99 free shipping Costco.com",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 199.99,
+    "discountedPrice": 30.0,
+    "currency": "USD",
+    "discountPercentage": 85,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20611500-ecobee-smart-thermostat-premium-bundle-with-2-smartsensors-black-199-99-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 199.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "ecobee Smart Thermostat Premium Bundle with 2 SmartSensors - Black $199.99 free shipping Costco.com"
+  },
+  {
+    "id": 1265,
+    "title": "عرض Amazon: 27L The North Face Vault Laptop Backpack (Anthracite Grey) $39.20 w/ Coupon",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 64.4,
+    "discountedPrice": 39.2,
+    "currency": "USD",
+    "discountPercentage": 39,
+    "couponCode": "AMAZON",
+    "affiliateUrl": "https://slickdeals.net/f/20611383-27l-the-north-face-vault-laptop-backpack-anthracite-grey-39-20-w-coupon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 64.4
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود AMAZON عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "27L The North Face Vault Laptop Backpack (Anthracite Grey) $39.20 w/ Coupon"
+  },
+  {
+    "id": 1266,
+    "title": "عرض Slickdeals: Kenneth Cole Women's Tall Boot $36.99 Black or Brown Free Shipping Costco.com",
+    "store": "Slickdeals",
+    "category": "fashion",
+    "region": "usa",
+    "originalPrice": 36.99,
+    "discountedPrice": 10.0,
+    "currency": "USD",
+    "discountPercentage": 73,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20610378-kenneth-cole-women-s-tall-boot-36-99-black-or-brown-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 36.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Kenneth Cole Women's Tall Boot $36.99 Black or Brown Free Shipping Costco.com"
+  },
+  {
     "id": 1239,
     "title": "عرض Amazon: Woot! Luggage & Travel Sale: Amazon Basics 17\" Softside Carry-On Luggage (Black) $35 & More + Free S&H w/ Prime",
     "store": "Amazon",
@@ -2201,425 +2621,5 @@
       "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
     ],
     "sourceTitle": "Columbia Men's Glennaker Lake II Rain Jacket (Medium or 3X, Select Colors) $28.00"
-  },
-  {
-    "id": 1177,
-    "title": "عرض Walmart: Hamilton Beach 1.2L Electric Kettle, 1500 W, Stainless Steel for $17.97 + Free Shipping w/ Walmart+ or on $35+",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 17.97,
-    "currency": "USD",
-    "discountPercentage": 49,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20604861-hamilton-beach-1-2l-electric-kettle-1500-w-stainless-steel-for-17-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Hamilton Beach 1.2L Electric Kettle, 1500 W, Stainless Steel for $17.97 + Free Shipping w/ Walmart+ or on $35+"
-  },
-  {
-    "id": 1149,
-    "title": "عرض Slickdeals: Energy Connoisseur CR-10 4.5\" Surround Speakers (Pair) $79 + Free S&H",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "europe",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "EUR",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20604075-pair-energy-connoisseur-cr-10-surround-speakers-79-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Energy Connoisseur CR-10 4.5\" Surround Speakers (Pair) $79 + Free S&H"
-  },
-  {
-    "id": 1150,
-    "title": "عرض Amazon: Brooks Men's Hyperion 3 Running Shoes (Various) $80 or less + Free S&H w/ Amazon Prime",
-    "store": "Amazon",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 80.0,
-    "discountedPrice": 79.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20603400-brooks-men-s-hyperion-3-running-shoes-various-79-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 80.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Brooks Men's Hyperion 3 Running Shoes (Various) $80 or less + Free S&H w/ Amazon Prime"
-  },
-  {
-    "id": 1151,
-    "title": "عرض eBay: Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20596008-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-intel-core-ultra-5-16gb-512gb-ssd-650-at-best-buy-via-ebay?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H"
-  },
-  {
-    "id": 1152,
-    "title": "عرض Nike: Nike Men's Dunk Low Shoes (3 Colors) $70 + Free S&H",
-    "store": "Nike",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 70.0,
-    "discountedPrice": 69.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20604060-nike-men-s-dunk-low-3-colors-69-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 70.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Nike لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Nike Men's Dunk Low Shoes (3 Colors) $70 + Free S&H"
-  },
-  {
-    "id": 1153,
-    "title": "عرض Amazon: tomtoc GameOn-G49 Nintendo Switch 2 Protective Sling Crossbody Carrying Bag $28 + Free S&H w/ Prime",
-    "store": "Amazon",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 28.0,
-    "discountedPrice": 27.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20596026-tomtoc-switch-2-sling-carrying-bag-27-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 28.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "tomtoc GameOn-G49 Nintendo Switch 2 Protective Sling Crossbody Carrying Bag $28 + Free S&H w/ Prime"
-  },
-  {
-    "id": 1154,
-    "title": "عرض Slickdeals: PUMA Men's Homura OG+ Shoes (Various, Limited Sizes) $27 + Free S&H",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20597172-puma-men-s-homura-og-shoes-3-colors-27-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "PUMA Men's Homura OG+ Shoes (Various, Limited Sizes) $27 + Free S&H"
-  },
-  {
-    "id": 1155,
-    "title": "عرض Amazon: ATHMILE Men's Memory Foam Moccasin Slippers w/ Fleece Lining & Rubber Sole (various) from $10",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.0,
-    "discountedPrice": 9.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20585580-athmile-men-s-memory-foam-fuzzy-slippers-various-sizes-9-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "ATHMILE Men's Memory Foam Moccasin Slippers w/ Fleece Lining & Rubber Sole (various) from $10"
-  },
-  {
-    "id": 1156,
-    "title": "عرض Slickdeals: Converse Unisex Run Star Trainer Shoes (Shy Flamingo/Vintage White) $27 + Free S&H",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20596917-converse-unisex-run-star-trainer-shoes-shy-flamingo-vintage-white-27-free-standard-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Converse Unisex Run Star Trainer Shoes (Shy Flamingo/Vintage White) $27 + Free S&H"
-  },
-  {
-    "id": 1157,
-    "title": "عرض Slickdeals: 2-ct 3.2-oz Colgate Optic White Toothpaste + $5 ExtraBucks Rewards $6 + Store Pick Up",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 6.0,
-    "discountedPrice": 5.0,
-    "currency": "USD",
-    "discountPercentage": 17,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20594229-cvs-2-x-colgate-optic-white-advanced-teeth-whitening-toothpaste-icy-fresh-3-2-oz-get-5-extra-care-bucks-pay-6ac-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 6.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "2-ct 3.2-oz Colgate Optic White Toothpaste + $5 ExtraBucks Rewards $6 + Store Pick Up"
-  },
-  {
-    "id": 1158,
-    "title": "عرض Walmart: 3-Pk Russell Athletic Men's Runner Tech Long-Sleeve Tees (Various) from $10.40",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 10.94,
-    "discountedPrice": 10.4,
-    "currency": "USD",
-    "discountPercentage": 5,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20603754-russell-athletic-men-s-runner-tech-long-sleeve-tees-3-pack-black-grey-heather-coronet-blue-l-10-94?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 10.94
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "3-Pk Russell Athletic Men's Runner Tech Long-Sleeve Tees (Various) from $10.40"
-  },
-  {
-    "id": 1159,
-    "title": "عرض Amazon: 70W Mokin 3-Port USB-C GaN Charger w/ Smart Display (Color E or A) $17.68 + Free Shipping w/ Prime or on $35+",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 17.68,
-    "currency": "USD",
-    "discountPercentage": 49,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20605368-70w-mokin-3-port-usb-c-gan-charger-w-smart-display-color-e-or-a-17-68-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "70W Mokin 3-Port USB-C GaN Charger w/ Smart Display (Color E or A) $17.68 + Free Shipping w/ Prime or on $35+"
-  },
-  {
-    "id": 1160,
-    "title": "عرض Best Buy: Shokz - OpenRun Pro 2 Mini Wireless Bone Conduction Open-Ear Bluetooth Sports Headphones - Black, Open Box Excellent $76.99",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 124.99,
-    "discountedPrice": 76.99,
-    "currency": "USD",
-    "discountPercentage": 38,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20604786-shokz-openrun-pro-2-mini-wireless-bone-conduction-open-ear-bluetooth-sports-headphones-black-open-box-excellent-76-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 124.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Shokz - OpenRun Pro 2 Mini Wireless Bone Conduction Open-Ear Bluetooth Sports Headphones - Black, Open Box Excellent $76.99"
-  },
-  {
-    "id": 1161,
-    "title": "عرض Walmart: Acer Aspire Go 15.6\" FHD Laptop, AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD $679",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20604537-acer-aspire-go-15-6-fhd-laptop-amd-ryzen-7-7730u-32gb-ram-1tb-ssd-679?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Acer Aspire Go 15.6\" FHD Laptop, AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD $679"
-  },
-  {
-    "id": 1162,
-    "title": "عرض Slickdeals: Merrell Men's Moab Speed 2 Vent 2K Trail Shoes (Navy, 7 or 10 or Talus, 8,9,12,13) $52.19 + Free Shipping $75+",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 75.0,
-    "discountedPrice": 52.19,
-    "currency": "USD",
-    "discountPercentage": 30,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20604528-merrell-men-s-moab-speed-2-vent-2k-trail-shoes-navy-7-or-10-or-talus-8-9-12-13-52-19-free-shipping-75?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 75.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Merrell Men's Moab Speed 2 Vent 2K Trail Shoes (Navy, 7 or 10 or Talus, 8,9,12,13) $52.19 + Free Shipping $75+"
-  },
-  {
-    "id": 1163,
-    "title": "عرض Walmart: 28\" Holiday Time Sequin Decorative Christmas Bow (Silver or Red) $4.22 + Free Shipping w/ Walmart+ or $35+ (YMMV)",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 35.0,
-    "discountedPrice": 4.22,
-    "currency": "USD",
-    "discountPercentage": 88,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20603976-28-holiday-time-sequin-decorative-christmas-bow-silver-or-red-4-22-free-shipping-w-walmart-or-35-ymmv?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 35.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "28\" Holiday Time Sequin Decorative Christmas Bow (Silver or Red) $4.22 + Free Shipping w/ Walmart+ or $35+ (YMMV)"
   }
 ]
