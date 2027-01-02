@@ -1,5 +1,370 @@
 [
   {
+    "id": 1359,
+    "title": "عرض Walmart: 1oz. NIVEA Face and Hand Moisturizing Body Cream + $2 Walmart Cash $1.50 + Free Pickup",
+    "store": "Walmart",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 2.0,
+    "discountedPrice": 1.5,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20617626-2-wm-cash-nivea-face-and-hand-moisturizing-body-cream-travel-size-moisturizer-1-oz-1-47?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 2.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "1oz. NIVEA Face and Hand Moisturizing Body Cream + $2 Walmart Cash $1.50 + Free Pickup"
+  },
+  {
+    "id": 1360,
+    "title": "عرض Amazon: 12-Pk 3.1-Oz M&M's Peanut Chocolate Candy Movie Theater Boxes $8.75",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 8.76,
+    "discountedPrice": 8.75,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20619330-12-pk-3-1-oz-m-m-s-peanut-chocolate-candy-movie-theater-boxes-8-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 8.76
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "12-Pk 3.1-Oz M&M's Peanut Chocolate Candy Movie Theater Boxes $8.75"
+  },
+  {
+    "id": 1361,
+    "title": "عرض Amazon: Eyliden Non-Electric Hand Push Manual Carpet Sweeper (Red) $10",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 19.99,
+    "discountedPrice": 10.0,
+    "currency": "USD",
+    "discountPercentage": 50,
+    "couponCode": "CODE",
+    "affiliateUrl": "https://slickdeals.net/f/20617104-eyliden-non-electric-hand-push-manual-carpet-sweeper-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 19.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": true,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
+      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
+    ],
+    "sourceTitle": "Eyliden Non-Electric Hand Push Manual Carpet Sweeper (Red) $10"
+  },
+  {
+    "id": 1362,
+    "title": "عرض Slickdeals: AMC Theatres Investor Connect Members: 10-Piece Impossible Nuggets Free",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20617761-amc-theatres-investor-connect-free-impossible-nuggets-1-1-27-3-31-27?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "AMC Theatres Investor Connect Members: 10-Piece Impossible Nuggets Free"
+  },
+  {
+    "id": 1363,
+    "title": "عرض Amazon: CELOX Dish Brush w/ Soap Dispenser (Various) $5.85",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 5.85,
+    "discountedPrice": 5.83,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20613768-5-83-celox-dish-brush-w-soap-dispenser-various-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.85
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "CELOX Dish Brush w/ Soap Dispenser (Various) $5.85"
+  },
+  {
+    "id": 1364,
+    "title": "عرض Amazon: Stephen King: Firestarter (Kindle eBook) $3",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 3.0,
+    "discountedPrice": 2.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20615631-stephen-king-firestarter-kindle-ebook-2-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 3.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Stephen King: Firestarter (Kindle eBook) $3"
+  },
+  {
+    "id": 1365,
+    "title": "عرض Amazon: Blade Runner: The Final Cut (1982) (Blu-ray) $5",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20618379-blade-runner-the-final-cut-blu-ray-5-00?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Blade Runner: The Final Cut (1982) (Blu-ray) $5"
+  },
+  {
+    "id": 1366,
+    "title": "عرض Amazon: Night Gallery: The Complete Series (Digital SD TV Show) $5",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 5.0,
+    "discountedPrice": 4.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20615454-night-gallery-complete-tv-series-1972-sd-digital-5-amazon-prime-video?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 5.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Night Gallery: The Complete Series (Digital SD TV Show) $5"
+  },
+  {
+    "id": 1367,
+    "title": "عرض Slickdeals: MLB The Show 26: Deluxe Edition (Switch Digital) $10",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 10.0,
+    "discountedPrice": 9.99,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20617146-nintendo-mlb-the-show-26-digital-deluxe-edition-nintendo-switch-digital-download-9-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 10.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "MLB The Show 26: Deluxe Edition (Switch Digital) $10"
+  },
+  {
+    "id": 1368,
+    "title": "عرض Amazon: 11.36-Oz Red Lobster GF Cheddar Bay Biscuit Mix $2.90 + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 2.91,
+    "discountedPrice": 2.9,
+    "currency": "USD",
+    "discountPercentage": 1,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20614692-11-36-oz-red-lobster-gluten-free-cheddar-bay-biscuit-mix-2-91?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 2.91
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "11.36-Oz Red Lobster GF Cheddar Bay Biscuit Mix $2.90 + Free S&H w/ Amazon Prime"
+  },
+  {
+    "id": 1369,
+    "title": "عرض Slickdeals: YMMV: Alienware 18 Area-51 (2026): 18' QHD+ IPS 300Hz, Intel Core Ultra 9 290HX Plus, RTX 5090, 32GB DDR5, 1TB SSD $3699.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 4933.32,
+    "discountedPrice": 3699.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20619174-ymmv-alienware-18-area-51-2026-18-qhd-ips-300hz-intel-core-ultra-9-290hx-plus-rtx-5090-32gb-ddr5-1tb-ssd-3699-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 4933.32
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "YMMV: Alienware 18 Area-51 (2026): 18' QHD+ IPS 300Hz, Intel Core Ultra 9 290HX Plus, RTX 5090, 32GB DDR5, 1TB SSD $3699.99"
+  },
+  {
+    "id": 1370,
+    "title": "عرض Slickdeals: Alienware 16 Aurora Gaming Laptop: 16\" WQXGA IPS 120Hz, Intel Core 7 240H, RTX 4050, 16GB DDR5, 512GB SSD $899.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1199.99,
+    "discountedPrice": 899.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20619138-alienware-16-aurora-gaming-laptop-16-wqxga-ips-120hz-intel-core-7-240h-rtx-4050-16gb-ddr5-512gb-ssd-899-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1199.99
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Alienware 16 Aurora Gaming Laptop: 16\" WQXGA IPS 120Hz, Intel Core 7 240H, RTX 4050, 16GB DDR5, 512GB SSD $899.99"
+  },
+  {
+    "id": 1371,
+    "title": "عرض Best Buy: $17.99: UGREEN 6-in-1 Multiport USB Adapter with 4K 60Hz HDMI, 4×10Gbps USB A&C, 100W PD at Best Buy",
+    "store": "Best Buy",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 100.0,
+    "discountedPrice": 75.0,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20619111-17-99-ugreen-6-in-1-multiport-usb-adapter-with-4k-60hz-hdmi-4-10gbps-usb-a-c-100w-pd-at-best-buy?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 100.0
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "$17.99: UGREEN 6-in-1 Multiport USB Adapter with 4K 60Hz HDMI, 4×10Gbps USB A&C, 100W PD at Best Buy"
+  },
+  {
+    "id": 1372,
+    "title": "عرض Slickdeals: Cert. Refurb: MSI Crosshair 16 HX: 16\" QHD+ IPS 240Hz, i9-14900HX, RTX 5070, 16GB DDR5, 512GB SSD $1299.99",
+    "store": "Slickdeals",
+    "category": "electronics",
+    "region": "usa",
+    "originalPrice": 1733.32,
+    "discountedPrice": 1299.99,
+    "currency": "USD",
+    "discountPercentage": 25,
+    "couponCode": null,
+    "affiliateUrl": "https://slickdeals.net/f/20618805-cert-refurb-msi-crosshair-16-hx-16-qhd-ips-240hz-i9-14900hx-rtx-5070-16gb-ddr5-512gb-ssd-1299-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
+    "competitorComparison": {
+      "storeName": "السعر المعتاد بالسوق",
+      "price": 1733.32
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
+    "isHotDeal": false,
+    "verifiedAt": "تم التحقق اليوم",
+    "expiresIn": "ينتهي خلال 48 ساعة",
+    "terms": [
+      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
+      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
+    ],
+    "sourceTitle": "Cert. Refurb: MSI Crosshair 16 HX: 16\" QHD+ IPS 240Hz, i9-14900HX, RTX 5070, 16GB DDR5, 512GB SSD $1299.99"
+  },
+  {
     "id": 1344,
     "title": "عرض Amazon: 2-Pk TONYMOLY Squishmallows Key Chain Lip Gloss Duo Holiday Set $7",
     "store": "Amazon",
@@ -2246,374 +2611,5 @@
       "أدخل الكود 5IO2XUV1 عند إتمام الدفع لتفعيل الخصم"
     ],
     "sourceTitle": "Uineer Programmable Bluetooth 5.0/2.4G /Wired 12,800 DPI Wireless Mouse $11"
-  },
-  {
-    "id": 1276,
-    "title": "عرض Slickdeals: Creality SPARKX i7 Multi-Color 3D Printer Color Combo $299 + Free S&H",
-    "store": "Slickdeals",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 319.0,
-    "discountedPrice": 299.0,
-    "currency": "USD",
-    "discountPercentage": 6,
-    "couponCode": "AUTO",
-    "affiliateUrl": "https://slickdeals.net/f/20604531-creality-sparkx-i7-multi-color-fff-3d-printer-combo-299-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 319.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود AUTO عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Creality SPARKX i7 Multi-Color 3D Printer Color Combo $299 + Free S&H"
-  },
-  {
-    "id": 1277,
-    "title": "عرض Amazon: CXK 23g Bluetooth Open Ear Air Conduction Headphones with Noise Reducing Mic and 12H Playtime $39.99 AC",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": "LIP8YKHA",
-    "affiliateUrl": "https://slickdeals.net/f/20613783-cxk-23g-bluetooth-open-ear-air-conduction-headphones-with-noise-reducing-mic-and-12h-playtime-39-99-ac?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود LIP8YKHA عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "CXK 23g Bluetooth Open Ear Air Conduction Headphones with Noise Reducing Mic and 12H Playtime $39.99 AC"
-  },
-  {
-    "id": 1278,
-    "title": "عرض Slickdeals: Kenneth Cole Men's Knit Blazer Black or Blue $41.99 free shipping Costco.com",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 41.99,
-    "discountedPrice": 15.0,
-    "currency": "USD",
-    "discountPercentage": 64,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20613711-kenneth-cole-men-s-knit-blazer-black-or-blue-41-99-free-shipping-costco-com?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 41.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Kenneth Cole Men's Knit Blazer Black or Blue $41.99 free shipping Costco.com"
-  },
-  {
-    "id": 1279,
-    "title": "عرض Amazon: $149.99 | Marshall Milton ANC Wireless On-Ear Noise Cancelling Headphones - Black at Amazon",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20612571-149-99-marshall-milton-anc-wireless-on-ear-noise-cancelling-headphones-black-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "$149.99 | Marshall Milton ANC Wireless On-Ear Noise Cancelling Headphones - Black at Amazon"
-  },
-  {
-    "id": 1280,
-    "title": "عرض Slickdeals: Wireless Mouse, Bluetooth 5.0/2.4G /Wired, 12,800 DPI, Programmable $10.99",
-    "store": "Slickdeals",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 21.98,
-    "discountedPrice": 10.99,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": "5IO2XUV1",
-    "affiliateUrl": "https://slickdeals.net/f/20612325-wireless-mouse-bluetooth-5-0-2-4g-wired-12-800-dpi-programmable-10-99?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 21.98
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود 5IO2XUV1 عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "Wireless Mouse, Bluetooth 5.0/2.4G /Wired, 12,800 DPI, Programmable $10.99"
-  },
-  {
-    "id": 1281,
-    "title": "عرض Best Buy: ASUS Chromebook Plus CX14 14\" FHD Laptop w/ Intel Core 3 N355, 8GB RAM & 128GB eMMC (Hunter Green) $289 + Free Shipping",
-    "store": "Best Buy",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20612301-asus-chromebook-plus-cx14-14-fhd-laptop-w-intel-core-3-n355-8gb-ram-128gb-emmc-hunter-green-289-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Best Buy لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "ASUS Chromebook Plus CX14 14\" FHD Laptop w/ Intel Core 3 N355, 8GB RAM & 128GB eMMC (Hunter Green) $289 + Free Shipping"
-  },
-  {
-    "id": 1251,
-    "title": "عرض Slickdeals: L.L.Bean Sale on Apparel, Footwear & More Up to 50% Off + Extra 15% Off Sale Styles + Free S&H on $75+",
-    "store": "Slickdeals",
-    "category": "fashion",
-    "region": "usa",
-    "originalPrice": 150.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20611905-l-l-bean-sale-on-apparel-footwear-more-up-to-50-off-extra-15-off-sale-styles-free-s-h-on-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 150.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "L.L.Bean Sale on Apparel, Footwear & More Up to 50% Off + Extra 15% Off Sale Styles + Free S&H on $75+"
-  },
-  {
-    "id": 1252,
-    "title": "عرض Amazon: furid Men's Full-Grain Leather RFID Slim Pop-Up Card Wallet (Rich Espresso Brown) $15",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 29.99,
-    "discountedPrice": 15.0,
-    "currency": "USD",
-    "discountPercentage": 50,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20608713-furid-men-s-full-grain-leather-rfid-slim-pop-up-card-wallet-w-id-window-money-clip-rich-espresso-brown-14-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 29.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": true,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "furid Men's Full-Grain Leather RFID Slim Pop-Up Card Wallet (Rich Espresso Brown) $15"
-  },
-  {
-    "id": 1253,
-    "title": "عرض eBay: Drop The Lord of the Rings Fellowship Desk Mat (35.4\" x 15.7\", Black & White) $11.40 + Free S&H",
-    "store": "eBay",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20612289-drop-the-lord-of-the-rings-fellowship-desk-mat-35-4-x-15-7-black-white-11-40-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر eBay لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "Drop The Lord of the Rings Fellowship Desk Mat (35.4\" x 15.7\", Black & White) $11.40 + Free S&H"
-  },
-  {
-    "id": 1254,
-    "title": "عرض Amazon: 15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand $19",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 19.0,
-    "discountedPrice": 18.99,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20566839-15w-ugreen-qi-2-in-1-magsafe-compatible-wireless-charging-stand-19?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 19.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand $19"
-  },
-  {
-    "id": 1255,
-    "title": "عرض Amazon: 2-Pk XClifes Furniture Lifter Tool Jack $21.60 + Free S&H",
-    "store": "Amazon",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 21.62,
-    "discountedPrice": 21.6,
-    "currency": "USD",
-    "discountPercentage": 1,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20604387-labor-saving-arm-jack-2-pack-furniture-lifter-tool-w-promo-code-21-62-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 21.62
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "2-Pk XClifes Furniture Lifter Tool Jack $21.60 + Free S&H"
-  },
-  {
-    "id": 1256,
-    "title": "عرض Walmart: 1kg Flashforge ASA 1.75mm UV-Resistant Satin Finish 3D Printer Filament 3 for $38 + Free S&H",
-    "store": "Walmart",
-    "category": "electronics",
-    "region": "usa",
-    "originalPrice": 50.67,
-    "discountedPrice": 38.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20609688-3x-1kg-flashforge-asa-1-75mm-filament-satin-black-white-iron-gray-37-98-12-66-kg-free-shipping-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 50.67
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Walmart لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "1kg Flashforge ASA 1.75mm UV-Resistant Satin Finish 3D Printer Filament 3 for $38 + Free S&H"
-  },
-  {
-    "id": 1257,
-    "title": "عرض Slickdeals: 5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament (3 Colors) $62 + Free S&H",
-    "store": "Slickdeals",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 100.0,
-    "discountedPrice": 75.0,
-    "currency": "USD",
-    "discountPercentage": 25,
-    "couponCode": null,
-    "affiliateUrl": "https://slickdeals.net/f/20608206-5x-1kg-elegoo-petg-gf-glass-fiber-3d-printer-filament-62-00-free-s-h-black-white-or-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 100.0
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Slickdeals لفترة محدودة حتى نفاد الكمية"
-    ],
-    "sourceTitle": "5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament (3 Colors) $62 + Free S&H"
-  },
-  {
-    "id": 1258,
-    "title": "عرض Amazon: 10.25\" LAMTTO Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display $70 + Free S&H",
-    "store": "Amazon",
-    "category": "software",
-    "region": "usa",
-    "originalPrice": 99.99,
-    "discountedPrice": 70.0,
-    "currency": "USD",
-    "discountPercentage": 30,
-    "couponCode": "CODE",
-    "affiliateUrl": "https://slickdeals.net/f/20608866-10-25-lamtto-portable-wireless-apple-carplay-android-auto-in-cell-touchscreen-display-69-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "competitorComparison": {
-      "storeName": "السعر المعتاد بالسوق",
-      "price": 99.99
-    },
-    "imageUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80",
-    "isHotDeal": false,
-    "verifiedAt": "تم التحقق اليوم",
-    "expiresIn": "ينتهي خلال 48 ساعة",
-    "terms": [
-      "عرض مضاف آلياً — يُرجى مراجعة السعر النهائي في صفحة المتجر",
-      "متاح عبر متجر Amazon لفترة محدودة حتى نفاد الكمية",
-      "أدخل الكود CODE عند إتمام الدفع لتفعيل الخصم"
-    ],
-    "sourceTitle": "10.25\" LAMTTO Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display $70 + Free S&H"
   }
 ]
